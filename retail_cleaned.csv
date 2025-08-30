@@ -1,0 +1,1201 @@
+Date,Store,Product,Category,Price,Quantity,Payment_Method,City,Customer_Age,Customer_Gender,Weekly_Sales,Total_Sales,Month,Year,DayOfWeek,Is_Weekend,Price_per_Quantity,Sale_Flag,Customer_Age_Norm
+2023-02-08,Store B,Vacuum,Home & Kitchen,1509.76,4.972807017543859,Cash,New York,43.0,Female,3727.97,7507.745122807017,2,2023,Wednesday,False,1509.76,High Sale,0.49019607843137253
+2023-06-04,Store D,Football,Sports,813.59,7.0,Online Payment,Chicago,19.0,Male,5997.06,5695.13,6,2023,Sunday,True,813.59,High Sale,0.0196078431372549
+2023-01-10,Store A,Football,Sports,504.67,6.0,Cash,Los Angeles,44.752631578947366,Male,3608.06,3028.02,1,2023,Tuesday,False,504.67,High Sale,0.5245614035087719
+2022-02-14,Store A,Basketball,Sports,389.39,4.0,Debit Card,Chicago,62.0,Female,1431.62,1557.56,2,2022,Monday,False,389.39,High Sale,0.8627450980392157
+2022-10-08,Store C,Microwave,Home & Kitchen,324.65,4.972807017543859,Cash,Los Angeles,31.0,Male,2512.16,1614.421798245614,10,2022,Saturday,True,324.65,High Sale,0.2549019607843137
+2022-09-05,Store D,Cheese,Groceries,1082.21,9.0,Credit Card,Los Angeles,39.0,Female,10408.27,9739.89,9,2022,Monday,False,1082.21,High Sale,0.4117647058823529
+2023-05-05,Store D,Yoga Mat,Sports,172.83,7.0,Credit Card,Houston,52.0,Male,1357.39,1209.8100000000002,5,2023,Friday,False,172.83,High Sale,0.6666666666666666
+2023-05-12,Store A,Football,Sports,1017.36,5.0,Credit Card,Chicago,68.0,Female,6035.83,5086.8,5,2023,Friday,False,1017.36,High Sale,0.9803921568627451
+2022-01-03,Store A,Headphones,Electronics,1632.59,6.0,Online Payment,Houston,42.0,Female,10277.24,9795.539999999999,1,2022,Monday,False,1632.59,High Sale,0.47058823529411764
+2023-07-29,Store B,Smartphone,Electronics,831.94,6.0,Online Payment,Houston,51.0,Female,4684.85,4991.64,7,2023,Saturday,True,831.94,High Sale,0.6470588235294118
+2022-04-10,Store B,T-Shirt,Clothing,1751.99,9.0,Debit Card,Houston,42.0,Male,12637.68,15767.91,4,2022,Sunday,True,1751.99,High Sale,0.47058823529411764
+2022-07-05,Store D,Blender,Home & Kitchen,559.87,8.0,Debit Card,Los Angeles,59.0,Female,4144.23,4478.96,7,2022,Tuesday,False,559.87,High Sale,0.803921568627451
+2023-12-29,Store C,Microwave,Home & Kitchen,990.95,3.0,Debit Card,New York,65.0,Female,3424.51,2972.8500000000004,12,2023,Friday,False,990.9500000000002,High Sale,0.9215686274509803
+2022-02-22,Store B,Milk,Groceries,1608.9,6.0,Online Payment,New York,44.752631578947366,Female,9897.78,9653.400000000001,2,2022,Tuesday,False,1608.9000000000003,High Sale,0.5245614035087719
+2023-01-19,Store D,Coffee Maker,Home & Kitchen,74.65,4.972807017543859,Cash,Phoenix,64.0,Female,85.19,371.22004385964914,1,2023,Thursday,False,74.65,Low Sale,0.9019607843137255
+2023-06-24,Store A,Bread,Groceries,1554.97,1.0,Cash,New York,59.0,Male,1384.16,1554.97,6,2023,Saturday,True,1554.97,High Sale,0.803921568627451
+2023-10-14,Store B,Microwave,Home & Kitchen,720.45,4.972807017543859,Online Payment,Los Angeles,33.0,Female,3645.06,3582.6588157894735,10,2023,Saturday,True,720.45,High Sale,0.29411764705882354
+2023-06-20,Store D,Coffee Maker,Home & Kitchen,708.44,4.0,Cash,Houston,40.0,Male,2438.84,2833.76,6,2023,Tuesday,False,708.44,High Sale,0.43137254901960786
+2023-12-15,Store A,Cheese,Groceries,1247.39,5.0,Online Payment,Houston,47.0,Male,5756.0,6236.950000000001,12,2023,Friday,False,1247.39,High Sale,0.5686274509803921
+2023-03-13,Store C,Tennis Racket,Sports,1083.69,8.0,Debit Card,Los Angeles,50.0,Female,7848.74,8669.52,3,2023,Monday,False,1083.69,High Sale,0.6274509803921569
+2023-02-12,Store D,Bread,Groceries,118.82,6.0,Online Payment,New York,45.0,Female,644.97,712.92,2,2023,Sunday,True,118.82,High Sale,0.5294117647058824
+2023-01-22,Store A,Tennis Racket,Sports,1005.6578684210526,1.0,Cash,Phoenix,28.0,Female,399.86,1005.6578684210526,1,2023,Sunday,True,1005.6578684210526,High Sale,0.19607843137254902
+2022-01-31,Store B,Bread,Groceries,1007.75,9.0,Credit Card,Houston,52.0,Female,7306.64,9069.75,1,2022,Monday,False,1007.75,High Sale,0.6666666666666666
+2023-05-12,Store D,Smartwatch,Electronics,520.57,2.0,Cash,Los Angeles,25.0,Male,1097.81,1041.14,5,2023,Friday,False,520.57,High Sale,0.13725490196078433
+2023-10-24,Store C,Bread,Groceries,52.16,3.0,Cash,Chicago,27.0,Female,163.18,156.48,10,2023,Tuesday,False,52.16,Low Sale,0.17647058823529413
+2023-10-22,Store A,Jeans,Clothing,480.39,1.0,Debit Card,Phoenix,49.0,Male,528.54,480.39,10,2023,Sunday,True,480.39,Low Sale,0.6078431372549019
+2023-01-11,Store C,Cheese,Groceries,571.24,5.0,Online Payment,New York,47.0,Female,2624.55,2856.2,1,2023,Wednesday,False,571.24,High Sale,0.5686274509803921
+2023-12-11,Store B,Microwave,Home & Kitchen,950.95,5.0,Credit Card,Los Angeles,62.0,Male,5697.16,4754.75,12,2023,Monday,False,950.95,High Sale,0.8627450980392157
+2023-02-09,Store B,Blender,Home & Kitchen,43.29,5.0,Cash,Houston,56.0,Male,238.99,216.45,2,2023,Thursday,False,43.29,Low Sale,0.7450980392156863
+2022-10-10,Store C,Bread,Groceries,871.62,5.0,Online Payment,Phoenix,50.0,Male,4362.7,4358.1,10,2022,Monday,False,871.6200000000001,High Sale,0.6274509803921569
+2023-09-12,Store C,Football,Sports,1586.23,2.0,Credit Card,Chicago,33.0,Female,3424.11,3172.46,9,2023,Tuesday,False,1586.23,High Sale,0.29411764705882354
+2022-04-08,Store D,Jeans,Clothing,1275.11,3.0,Cash,New York,55.0,Female,4443.75,3825.33,4,2022,Friday,False,1275.11,High Sale,0.7254901960784313
+2022-07-02,Store B,T-Shirt,Clothing,475.54,4.0,Credit Card,Houston,64.0,Male,1569.31,1902.16,7,2022,Saturday,True,475.54,High Sale,0.9019607843137255
+2023-07-03,Store B,Cheese,Groceries,1569.05,2.0,Online Payment,New York,28.0,Male,3545.73,3138.1,7,2023,Monday,False,1569.05,High Sale,0.19607843137254902
+2022-09-30,Store B,Tennis Racket,Sports,1005.6578684210526,7.0,Credit Card,Phoenix,51.0,Male,4294.97,7039.605078947368,9,2022,Friday,False,1005.6578684210526,High Sale,0.6470588235294118
+2023-12-19,Store B,Coffee Maker,Home & Kitchen,1355.16,4.0,Cash,New York,22.0,Female,5579.87,5420.64,12,2023,Tuesday,False,1355.16,High Sale,0.0784313725490196
+2023-03-28,Store C,Bread,Groceries,1554.76,2.0,Online Payment,Houston,54.0,Male,2612.57,3109.52,3,2023,Tuesday,False,1554.76,High Sale,0.7058823529411765
+2023-05-10,Store A,Smartphone,Electronics,981.31,1.0,Cash,Los Angeles,54.0,Female,1075.76,981.31,5,2023,Wednesday,False,981.31,High Sale,0.7058823529411765
+2022-09-30,Store A,Blender,Home & Kitchen,1070.98,4.0,Credit Card,Los Angeles,36.0,Male,4843.33,4283.92,9,2022,Friday,False,1070.98,High Sale,0.35294117647058826
+2023-08-12,Store B,Eggs,Groceries,1985.2,7.0,Cash,New York,48.0,Female,11769.03,13896.4,8,2023,Saturday,True,1985.2,High Sale,0.5882352941176471
+2023-10-20,Store D,Smartphone,Electronics,1917.2,4.972807017543859,Online Payment,Houston,64.0,Female,1742.31,9533.865614035087,10,2023,Friday,False,1917.2,High Sale,0.9019607843137255
+2023-03-14,Store C,Microwave,Home & Kitchen,1005.6578684210526,6.0,Online Payment,Chicago,56.0,Male,9216.54,6033.947210526316,3,2023,Tuesday,False,1005.6578684210526,High Sale,0.7450980392156863
+2022-01-05,Store A,Jeans,Clothing,693.44,6.0,Cash,Chicago,58.0,Male,3476.14,4160.64,1,2022,Wednesday,False,693.44,High Sale,0.7843137254901961
+2023-10-27,Store B,Jeans,Clothing,10.83,6.0,Online Payment,Houston,59.0,Male,53.17,64.98,10,2023,Friday,False,10.83,Low Sale,0.803921568627451
+2022-10-11,Store B,Tennis Racket,Sports,78.16,5.0,Credit Card,Phoenix,66.0,Female,368.4,390.79999999999995,10,2022,Tuesday,False,78.16,Low Sale,0.9411764705882353
+2023-04-03,Store C,Jeans,Clothing,1618.54,4.0,Online Payment,Houston,39.0,Female,6797.94,6474.16,4,2023,Monday,False,1618.54,High Sale,0.4117647058823529
+2022-09-21,Store A,Bread,Groceries,1688.24,2.0,Debit Card,Phoenix,32.0,Male,3163.62,3376.48,9,2022,Wednesday,False,1688.24,High Sale,0.27450980392156865
+2022-08-04,Store C,Laptop,Electronics,1933.29,3.0,Online Payment,New York,25.0,Male,5244.02,5799.87,8,2022,Thursday,False,1933.29,High Sale,0.13725490196078433
+2022-06-13,Store B,Basketball,Sports,1644.57,2.0,Cash,Phoenix,52.0,Female,3788.2,3289.14,6,2022,Monday,False,1644.57,High Sale,0.6666666666666666
+2022-05-27,Store A,Football,Sports,627.24,3.0,Debit Card,Houston,63.0,Male,1842.82,1881.72,5,2022,Friday,False,627.24,High Sale,0.8823529411764706
+2022-01-11,Store D,Headphones,Electronics,1391.49,1.0,Cash,Los Angeles,28.0,Female,1643.43,1391.49,1,2022,Tuesday,False,1391.49,High Sale,0.19607843137254902
+2022-01-16,Store A,Yoga Mat,Sports,1850.87,7.0,Credit Card,Houston,24.0,Female,13245.3,12956.09,1,2022,Sunday,True,1850.8700000000001,High Sale,0.11764705882352941
+2022-06-03,Store A,Headphones,Electronics,1932.66,6.0,Credit Card,Houston,68.0,Female,13258.09,11595.960000000001,6,2022,Friday,False,1932.66,High Sale,0.9803921568627451
+2022-12-22,Store A,Smartwatch,Electronics,1212.94,1.0,Debit Card,New York,55.0,Female,1376.7,1212.94,12,2022,Thursday,False,1212.94,High Sale,0.7254901960784313
+2023-01-18,Store C,Headphones,Electronics,244.31,2.0,Debit Card,Phoenix,31.0,Female,403.34,488.62,1,2023,Wednesday,False,244.31,Low Sale,0.2549019607843137
+2023-03-15,Store C,Jacket,Clothing,1175.28,1.0,Cash,Chicago,38.0,Female,1286.64,1175.28,3,2023,Wednesday,False,1175.28,High Sale,0.39215686274509803
+2022-06-02,Store D,Blender,Home & Kitchen,50.02,2.0,Online Payment,New York,36.0,Male,115.67,100.04,6,2022,Thursday,False,50.02,Low Sale,0.35294117647058826
+2023-09-02,Store A,Smartwatch,Electronics,750.24,1.0,Debit Card,Phoenix,66.0,Female,604.81,750.24,9,2023,Saturday,True,750.24,High Sale,0.9411764705882353
+2023-09-26,Store D,Bread,Groceries,885.85,7.0,Cash,Chicago,64.0,Male,6314.84,6200.95,9,2023,Tuesday,False,885.85,High Sale,0.9019607843137255
+2023-04-11,Store C,Sneakers,Clothing,983.17,4.972807017543859,Credit Card,New York,50.0,Female,1113.71,4889.114675438595,4,2023,Tuesday,False,983.1699999999998,High Sale,0.6274509803921569
+2023-10-20,Store A,Laptop,Electronics,90.89,5.0,Online Payment,Phoenix,60.0,Male,441.45,454.45,10,2023,Friday,False,90.89,Low Sale,0.8235294117647058
+2023-07-20,Store B,Blender,Home & Kitchen,1393.58,8.0,Online Payment,Los Angeles,64.0,Male,9232.93,11148.64,7,2023,Thursday,False,1393.58,High Sale,0.9019607843137255
+2023-09-18,Store A,Smartwatch,Electronics,1886.44,4.0,Cash,Chicago,63.0,Male,6403.34,7545.76,9,2023,Monday,False,1886.44,High Sale,0.8823529411764706
+2022-03-27,Store C,Bread,Groceries,1005.6578684210526,2.0,Online Payment,Los Angeles,40.0,Male,3367.75,2011.3157368421053,3,2022,Sunday,True,1005.6578684210526,High Sale,0.43137254901960786
+2022-10-04,Store C,Laptop,Electronics,230.32,1.0,Credit Card,Phoenix,58.0,Female,206.36,230.32,10,2022,Tuesday,False,230.32,Low Sale,0.7843137254901961
+2023-01-25,Store C,Coffee Maker,Home & Kitchen,626.59,9.0,Cash,Chicago,33.0,Male,5493.28,5639.31,1,2023,Wednesday,False,626.59,High Sale,0.29411764705882354
+2023-11-03,Store A,Sneakers,Clothing,436.0,2.0,Debit Card,Phoenix,68.0,Male,924.39,872.0,11,2023,Friday,False,436.0,High Sale,0.9803921568627451
+2023-08-17,Store D,Football,Sports,1848.53,9.0,Debit Card,Houston,49.0,Female,15537.34,16636.77,8,2023,Thursday,False,1848.53,High Sale,0.6078431372549019
+2023-10-17,Store D,Football,Sports,407.58,7.0,Debit Card,Los Angeles,32.0,Female,3150.23,2853.06,10,2023,Tuesday,False,407.58,High Sale,0.27450980392156865
+2022-11-10,Store A,Basketball,Sports,75.45,1.0,Online Payment,Los Angeles,37.0,Male,60.69,75.45,11,2022,Thursday,False,75.45,Low Sale,0.37254901960784315
+2022-11-16,Store D,Jeans,Clothing,851.47,1.0,Online Payment,Los Angeles,42.0,Male,781.8,851.47,11,2022,Wednesday,False,851.47,High Sale,0.47058823529411764
+2023-07-10,Store B,Tennis Racket,Sports,551.55,2.0,Online Payment,Chicago,40.0,Female,899.67,1103.1,7,2023,Monday,False,551.55,High Sale,0.43137254901960786
+2023-08-22,Store C,Bread,Groceries,1501.77,4.972807017543859,Debit Card,Houston,35.0,Female,9798.55,7468.012394736841,8,2023,Tuesday,False,1501.77,High Sale,0.3333333333333333
+2023-01-20,Store B,Football,Sports,459.73,9.0,Cash,New York,56.0,Female,4663.89,4137.57,1,2023,Friday,False,459.72999999999996,High Sale,0.7450980392156863
+2023-07-19,Store B,Jacket,Clothing,1889.81,3.0,Online Payment,Phoenix,63.0,Female,5096.47,5669.43,7,2023,Wednesday,False,1889.8100000000002,High Sale,0.8823529411764706
+2022-08-21,Store B,Bread,Groceries,569.19,3.0,Online Payment,Houston,68.0,Male,1601.76,1707.5700000000002,8,2022,Sunday,True,569.19,High Sale,0.9803921568627451
+2023-10-18,Store A,Milk,Groceries,1951.82,4.972807017543859,Credit Card,Los Angeles,45.0,Female,6546.84,9706.024192982455,10,2023,Wednesday,False,1951.82,High Sale,0.5294117647058824
+2022-07-14,Store B,Tennis Racket,Sports,1878.44,1.0,Online Payment,New York,38.0,Female,1900.02,1878.44,7,2022,Thursday,False,1878.44,High Sale,0.39215686274509803
+2022-07-07,Store A,Headphones,Electronics,1192.85,1.0,Online Payment,New York,51.0,Male,1295.41,1192.85,7,2022,Thursday,False,1192.85,High Sale,0.6470588235294118
+2022-10-24,Store A,Cheese,Groceries,1562.5,5.0,Online Payment,New York,46.0,Female,8803.46,7812.5,10,2022,Monday,False,1562.5,High Sale,0.5490196078431373
+2022-03-07,Store C,Football,Sports,713.99,9.0,Online Payment,New York,43.0,Male,6565.29,6425.91,3,2022,Monday,False,713.99,High Sale,0.49019607843137253
+2022-07-05,Store B,Yoga Mat,Sports,1073.7,4.0,Online Payment,Phoenix,30.0,Female,4439.79,4294.8,7,2022,Tuesday,False,1073.7,High Sale,0.23529411764705882
+2022-04-02,Store A,Bread,Groceries,1701.91,9.0,Debit Card,New York,59.0,Male,14300.18,15317.19,4,2022,Saturday,True,1701.91,High Sale,0.803921568627451
+2022-03-01,Store C,Jacket,Clothing,1344.49,9.0,Debit Card,Phoenix,50.0,Female,10142.73,12100.41,3,2022,Tuesday,False,1344.49,High Sale,0.6274509803921569
+2023-10-19,Store D,Yoga Mat,Sports,1584.82,3.0,Online Payment,Los Angeles,59.0,Male,4720.75,4754.46,10,2023,Thursday,False,1584.82,High Sale,0.803921568627451
+2023-07-01,Store C,Milk,Groceries,425.36,9.0,Online Payment,New York,67.0,Female,4277.51,3828.2400000000002,7,2023,Saturday,True,425.36,High Sale,0.9607843137254902
+2022-01-22,Store A,Laptop,Electronics,267.01,3.0,Cash,Chicago,45.0,Female,945.49,801.03,1,2022,Saturday,True,267.01,High Sale,0.5294117647058824
+2023-09-05,Store A,Jacket,Clothing,171.63,7.0,Online Payment,Phoenix,54.0,Male,985.78,1201.4099999999999,9,2023,Tuesday,False,171.62999999999997,High Sale,0.7058823529411765
+2023-07-21,Store A,Eggs,Groceries,1666.71,8.0,Credit Card,New York,24.0,Female,14901.37,13333.68,7,2023,Friday,False,1666.71,High Sale,0.11764705882352941
+2023-03-21,Store C,Smartphone,Electronics,1005.6578684210526,3.0,Credit Card,Los Angeles,66.0,Male,5458.46,3016.973605263158,3,2023,Tuesday,False,1005.6578684210526,High Sale,0.9411764705882353
+2022-09-03,Store A,Smartwatch,Electronics,722.18,7.0,Cash,Chicago,41.0,Female,4893.05,5055.259999999999,9,2022,Saturday,True,722.18,High Sale,0.45098039215686275
+2022-12-04,Store D,Football,Sports,1882.84,9.0,Debit Card,Phoenix,46.0,Female,20201.61,16945.559999999998,12,2022,Sunday,True,1882.8399999999997,High Sale,0.5490196078431373
+2022-03-22,Store B,Microwave,Home & Kitchen,1765.82,8.0,Cash,New York,22.0,Female,12257.12,14126.56,3,2022,Tuesday,False,1765.82,High Sale,0.0784313725490196
+2022-06-30,Store D,Cheese,Groceries,568.53,7.0,Credit Card,Houston,58.0,Female,4665.83,3979.71,6,2022,Thursday,False,568.53,High Sale,0.7843137254901961
+2023-06-19,Store A,Sneakers,Clothing,977.82,4.0,Credit Card,Chicago,52.0,Male,3765.95,3911.28,6,2023,Monday,False,977.82,High Sale,0.6666666666666666
+2023-12-02,Store C,Yoga Mat,Sports,1453.49,3.0,Debit Card,Houston,54.0,Female,3904.08,4360.47,12,2023,Saturday,True,1453.49,High Sale,0.7058823529411765
+2022-05-18,Store C,Basketball,Sports,1853.54,1.0,Credit Card,New York,51.0,Male,1674.3,1853.54,5,2022,Wednesday,False,1853.54,High Sale,0.6470588235294118
+2023-10-08,Store D,Laptop,Electronics,1579.92,6.0,Online Payment,New York,60.0,Female,9636.39,9479.52,10,2023,Sunday,True,1579.92,High Sale,0.8235294117647058
+2023-09-15,Store B,Tennis Racket,Sports,1492.15,1.0,Online Payment,Phoenix,54.0,Female,1530.62,1492.15,9,2023,Friday,False,1492.15,High Sale,0.7058823529411765
+2023-12-28,Store A,Blender,Home & Kitchen,1345.69,3.0,Credit Card,New York,39.0,Female,3981.52,4037.07,12,2023,Thursday,False,1345.69,High Sale,0.4117647058823529
+2023-06-18,Store D,Vacuum,Home & Kitchen,1955.11,3.0,Credit Card,Chicago,48.0,Female,5466.85,5865.33,6,2023,Sunday,True,1955.11,High Sale,0.5882352941176471
+2023-07-24,Store C,Coffee Maker,Home & Kitchen,1433.52,9.0,Credit Card,New York,36.0,Female,12111.51,12901.68,7,2023,Monday,False,1433.52,High Sale,0.35294117647058826
+2022-03-16,Store D,Microwave,Home & Kitchen,1731.69,6.0,Cash,Houston,55.0,Female,12364.55,10390.14,3,2022,Wednesday,False,1731.6899999999998,High Sale,0.7254901960784313
+2023-03-20,Store A,Tennis Racket,Sports,656.67,8.0,Cash,New York,22.0,Female,5820.71,5253.36,3,2023,Monday,False,656.67,High Sale,0.0784313725490196
+2023-03-21,Store C,Milk,Groceries,759.09,7.0,Credit Card,Houston,56.0,Female,5152.57,5313.63,3,2023,Tuesday,False,759.09,High Sale,0.7450980392156863
+2023-05-25,Store B,Laptop,Electronics,124.89,9.0,Online Payment,Houston,27.0,Female,1236.94,1124.01,5,2023,Thursday,False,124.89,High Sale,0.17647058823529413
+2023-03-14,Store B,Smartwatch,Electronics,240.85,6.0,Debit Card,Chicago,50.0,Male,1614.54,1445.1,3,2023,Tuesday,False,240.85,High Sale,0.6274509803921569
+2023-08-11,Store D,Bread,Groceries,230.65,9.0,Debit Card,Chicago,36.0,Male,2233.22,2075.85,8,2023,Friday,False,230.64999999999998,High Sale,0.35294117647058826
+2022-08-17,Store C,Milk,Groceries,1514.3,2.0,Credit Card,Phoenix,26.0,Female,2456.16,3028.6,8,2022,Wednesday,False,1514.3,High Sale,0.1568627450980392
+2023-10-17,Store B,Yoga Mat,Sports,1500.95,4.972807017543859,Online Payment,Los Angeles,19.0,Female,3204.32,7463.934692982456,10,2023,Tuesday,False,1500.95,High Sale,0.0196078431372549
+2023-07-02,Store C,Yoga Mat,Sports,1287.64,2.0,Credit Card,Chicago,37.0,Male,2979.78,2575.28,7,2023,Sunday,True,1287.64,High Sale,0.37254901960784315
+2023-07-01,Store D,Sneakers,Clothing,1693.02,1.0,Online Payment,New York,47.0,Male,1799.83,1693.02,7,2023,Saturday,True,1693.02,High Sale,0.5686274509803921
+2023-11-25,Store A,Jeans,Clothing,685.78,5.0,Credit Card,Houston,34.0,Female,3684.72,3428.8999999999996,11,2023,Saturday,True,685.78,High Sale,0.3137254901960784
+2022-05-30,Store A,Microwave,Home & Kitchen,929.08,7.0,Debit Card,Phoenix,68.0,Female,7634.9,6503.56,5,2022,Monday,False,929.08,High Sale,0.9803921568627451
+2023-10-15,Store B,Coffee Maker,Home & Kitchen,738.23,8.0,Cash,Phoenix,32.0,Female,5854.42,5905.84,10,2023,Sunday,True,738.23,High Sale,0.27450980392156865
+2022-07-21,Store B,Smartphone,Electronics,46.24,2.0,Online Payment,New York,28.0,Male,102.86,92.48,7,2022,Thursday,False,46.24,Low Sale,0.19607843137254902
+2023-05-20,Store A,Bread,Groceries,1406.75,4.0,Cash,New York,21.0,Female,6024.1,5627.0,5,2023,Saturday,True,1406.75,High Sale,0.058823529411764705
+2022-10-03,Store C,Sneakers,Clothing,444.35,1.0,Credit Card,Houston,26.0,Male,486.57,444.35,10,2022,Monday,False,444.35,Low Sale,0.1568627450980392
+2023-11-02,Store D,Basketball,Sports,1609.97,8.0,Online Payment,Chicago,25.0,Male,13129.21,12879.76,11,2023,Thursday,False,1609.97,High Sale,0.13725490196078433
+2023-06-09,Store D,Milk,Groceries,1403.23,4.0,Cash,Los Angeles,47.0,Male,6394.65,5612.92,6,2023,Friday,False,1403.23,High Sale,0.5686274509803921
+2023-11-30,Store B,Cheese,Groceries,1210.6,3.0,Cash,New York,20.0,Male,4057.54,3631.7999999999997,11,2023,Thursday,False,1210.6,High Sale,0.0392156862745098
+2022-08-05,Store B,Vacuum,Home & Kitchen,1796.35,8.0,Credit Card,Phoenix,57.0,Female,13366.51,14370.8,8,2022,Friday,False,1796.35,High Sale,0.7647058823529411
+2023-01-04,Store D,T-Shirt,Clothing,1738.57,2.0,Credit Card,New York,44.0,Male,3409.17,3477.14,1,2023,Wednesday,False,1738.57,High Sale,0.5098039215686274
+2023-08-22,Store D,Football,Sports,1589.39,2.0,Debit Card,Chicago,59.0,Male,3735.24,3178.78,8,2023,Tuesday,False,1589.39,High Sale,0.803921568627451
+2022-03-07,Store A,Milk,Groceries,633.26,8.0,Online Payment,New York,26.0,Female,4193.99,5066.08,3,2022,Monday,False,633.26,High Sale,0.1568627450980392
+2023-02-23,Store B,Jeans,Clothing,158.22,3.0,Debit Card,Phoenix,65.0,Male,423.68,474.65999999999997,2,2023,Thursday,False,158.22,Low Sale,0.9215686274509803
+2023-10-28,Store D,Smartphone,Electronics,1005.6578684210526,6.0,Online Payment,New York,68.0,Male,581.38,6033.947210526316,10,2023,Saturday,True,1005.6578684210526,High Sale,0.9803921568627451
+2023-02-10,Store D,Football,Sports,1574.57,3.0,Online Payment,Houston,51.0,Male,5011.34,4723.71,2,2023,Friday,False,1574.57,High Sale,0.6470588235294118
+2022-07-18,Store D,Vacuum,Home & Kitchen,628.63,8.0,Debit Card,Phoenix,56.0,Female,5897.45,5029.04,7,2022,Monday,False,628.63,High Sale,0.7450980392156863
+2022-11-12,Store B,Coffee Maker,Home & Kitchen,7.69,4.0,Online Payment,New York,27.0,Female,28.0,30.76,11,2022,Saturday,True,7.69,Low Sale,0.17647058823529413
+2022-12-22,Store B,Eggs,Groceries,271.29,4.0,Cash,Houston,52.0,Female,889.76,1085.16,12,2022,Thursday,False,271.29,High Sale,0.6666666666666666
+2022-12-09,Store D,Laptop,Electronics,1626.91,2.0,Credit Card,Los Angeles,44.752631578947366,Female,3534.29,3253.82,12,2022,Friday,False,1626.91,High Sale,0.5245614035087719
+2022-04-05,Store D,T-Shirt,Clothing,1759.16,8.0,Credit Card,Houston,31.0,Female,12042.49,14073.28,4,2022,Tuesday,False,1759.16,High Sale,0.2549019607843137
+2022-05-31,Store B,Sneakers,Clothing,1005.6578684210526,3.0,Cash,New York,44.752631578947366,Male,2684.07,3016.973605263158,5,2022,Tuesday,False,1005.6578684210526,High Sale,0.5245614035087719
+2023-01-22,Store B,Headphones,Electronics,627.34,6.0,Credit Card,Houston,66.0,Male,3357.46,3764.04,1,2023,Sunday,True,627.34,High Sale,0.9411764705882353
+2023-07-29,Store A,Microwave,Home & Kitchen,105.89,4.972807017543859,Debit Card,New York,53.0,Male,94.11,526.5705350877192,7,2023,Saturday,True,105.89,High Sale,0.6862745098039216
+2022-08-03,Store A,Blender,Home & Kitchen,1581.08,2.0,Credit Card,Chicago,43.0,Female,3269.1,3162.16,8,2022,Wednesday,False,1581.08,High Sale,0.49019607843137253
+2022-09-09,Store B,Jeans,Clothing,764.88,7.0,Cash,Houston,55.0,Male,5732.96,5354.16,9,2022,Friday,False,764.88,High Sale,0.7254901960784313
+2023-12-13,Store C,Eggs,Groceries,1653.97,5.0,Credit Card,Chicago,54.0,Female,6942.5,8269.85,12,2023,Wednesday,False,1653.97,High Sale,0.7058823529411765
+2022-07-28,Store C,Basketball,Sports,905.28,4.972807017543859,Debit Card,Chicago,38.0,Male,8458.32,4501.782736842105,7,2022,Thursday,False,905.28,High Sale,0.39215686274509803
+2022-03-09,Store B,Headphones,Electronics,358.28,2.0,Credit Card,Phoenix,23.0,Female,585.12,716.56,3,2022,Wednesday,False,358.28,High Sale,0.09803921568627451
+2023-06-08,Store A,Smartwatch,Electronics,809.05,4.0,Credit Card,Los Angeles,22.0,Female,3091.18,3236.2,6,2023,Thursday,False,809.05,High Sale,0.0784313725490196
+2022-10-27,Store B,T-Shirt,Clothing,458.83,5.0,Credit Card,Chicago,22.0,Male,2140.65,2294.15,10,2022,Thursday,False,458.83000000000004,High Sale,0.0784313725490196
+2022-07-30,Store B,Laptop,Electronics,1809.2,5.0,Cash,Los Angeles,66.0,Female,7652.18,9046.0,7,2022,Saturday,True,1809.2,High Sale,0.9411764705882353
+2023-05-12,Store B,Tennis Racket,Sports,1005.6578684210526,8.0,Online Payment,Los Angeles,61.0,Male,11683.65,8045.262947368421,5,2023,Friday,False,1005.6578684210526,High Sale,0.8431372549019608
+2022-09-08,Store D,Bread,Groceries,1750.03,2.0,Credit Card,Houston,56.0,Female,4114.77,3500.06,9,2022,Thursday,False,1750.03,High Sale,0.7450980392156863
+2023-12-28,Store D,Tennis Racket,Sports,1600.71,1.0,Debit Card,New York,26.0,Female,1590.96,1600.71,12,2023,Thursday,False,1600.71,High Sale,0.1568627450980392
+2022-10-08,Store D,Headphones,Electronics,1005.6578684210526,8.0,Credit Card,Houston,18.0,Male,12000.11,8045.262947368421,10,2022,Saturday,True,1005.6578684210526,High Sale,0.0
+2023-09-19,Store B,Football,Sports,1389.43,4.0,Credit Card,Phoenix,37.0,Female,6038.31,5557.72,9,2023,Tuesday,False,1389.43,High Sale,0.37254901960784315
+2023-06-24,Store C,Microwave,Home & Kitchen,1005.6578684210526,4.972807017543859,Online Payment,Chicago,44.752631578947366,Female,3080.48,5000.942505332409,6,2023,Saturday,True,1005.6578684210526,High Sale,0.5245614035087719
+2022-09-30,Store C,Blender,Home & Kitchen,601.97,1.0,Cash,Los Angeles,66.0,Male,556.75,601.97,9,2022,Friday,False,601.97,High Sale,0.9411764705882353
+2022-01-01,Store B,Eggs,Groceries,782.8,3.0,Credit Card,New York,62.0,Female,2264.82,2348.3999999999996,1,2022,Saturday,True,782.7999999999998,High Sale,0.8627450980392157
+2023-03-26,Store B,Basketball,Sports,1337.4,3.0,Credit Card,Los Angeles,23.0,Male,4232.22,4012.2000000000003,3,2023,Sunday,True,1337.4,High Sale,0.09803921568627451
+2023-03-03,Store A,Microwave,Home & Kitchen,1552.35,3.0,Debit Card,Chicago,25.0,Female,4090.02,4657.049999999999,3,2023,Friday,False,1552.3499999999997,High Sale,0.13725490196078433
+2022-12-17,Store A,Vacuum,Home & Kitchen,716.75,7.0,Credit Card,Phoenix,65.0,Female,4605.98,5017.25,12,2022,Saturday,True,716.75,High Sale,0.9215686274509803
+2023-06-20,Store B,Blender,Home & Kitchen,1451.09,9.0,Cash,Phoenix,55.0,Male,15481.09,13059.81,6,2023,Tuesday,False,1451.09,High Sale,0.7254901960784313
+2022-03-27,Store D,Laptop,Electronics,989.49,4.0,Debit Card,Los Angeles,30.0,Male,3643.18,3957.96,3,2022,Sunday,True,989.49,High Sale,0.23529411764705882
+2022-09-17,Store B,Smartwatch,Electronics,1268.21,8.0,Cash,Phoenix,69.0,Male,11419.86,10145.68,9,2022,Saturday,True,1268.21,High Sale,1.0
+2023-06-05,Store A,Milk,Groceries,279.57,3.0,Credit Card,Los Angeles,53.0,Male,973.99,838.71,6,2023,Monday,False,279.57,High Sale,0.6862745098039216
+2022-08-27,Store B,Cheese,Groceries,1582.09,4.0,Credit Card,New York,35.0,Male,6766.52,6328.36,8,2022,Saturday,True,1582.09,High Sale,0.3333333333333333
+2023-03-28,Store B,Jeans,Clothing,1889.1,6.0,Online Payment,New York,65.0,Male,9997.05,11334.599999999999,3,2023,Tuesday,False,1889.0999999999997,High Sale,0.9215686274509803
+2023-07-27,Store C,Milk,Groceries,524.17,3.0,Debit Card,New York,41.0,Male,1734.94,1572.5099999999998,7,2023,Thursday,False,524.17,High Sale,0.45098039215686275
+2023-05-07,Store A,T-Shirt,Clothing,100.92,1.0,Online Payment,New York,41.0,Female,81.33,100.92,5,2023,Sunday,True,100.92,Low Sale,0.45098039215686275
+2023-08-04,Store A,Yoga Mat,Sports,1662.09,2.0,Credit Card,Chicago,26.0,Female,2824.62,3324.18,8,2023,Friday,False,1662.09,High Sale,0.1568627450980392
+2023-07-02,Store A,T-Shirt,Clothing,1081.99,3.0,Cash,Los Angeles,62.0,Male,3369.42,3245.9700000000003,7,2023,Sunday,True,1081.99,High Sale,0.8627450980392157
+2023-03-09,Store C,Milk,Groceries,1645.88,5.0,Cash,Houston,55.0,Female,9002.72,8229.400000000001,3,2023,Thursday,False,1645.8800000000003,High Sale,0.7254901960784313
+2023-01-04,Store A,Jeans,Clothing,180.96,4.0,Credit Card,Los Angeles,39.0,Female,588.03,723.84,1,2023,Wednesday,False,180.96,High Sale,0.4117647058823529
+2023-12-03,Store D,Smartwatch,Electronics,1977.1,9.0,Cash,Los Angeles,37.0,Female,16033.34,17793.899999999998,12,2023,Sunday,True,1977.0999999999997,High Sale,0.37254901960784315
+2023-10-28,Store D,Laptop,Electronics,31.12,5.0,Debit Card,Houston,58.0,Male,156.54,155.6,10,2023,Saturday,True,31.119999999999997,Low Sale,0.7843137254901961
+2023-10-27,Store A,Football,Sports,1005.6578684210526,7.0,Credit Card,Los Angeles,57.0,Male,5061.34,7039.605078947368,10,2023,Friday,False,1005.6578684210526,High Sale,0.7647058823529411
+2023-11-01,Store B,Cheese,Groceries,861.22,2.0,Cash,New York,65.0,Male,1772.98,1722.44,11,2023,Wednesday,False,861.22,High Sale,0.9215686274509803
+2022-10-27,Store B,Headphones,Electronics,894.42,5.0,Credit Card,New York,26.0,Female,4117.57,4472.099999999999,10,2022,Thursday,False,894.4199999999998,High Sale,0.1568627450980392
+2023-02-26,Store A,Smartwatch,Electronics,1061.67,5.0,Debit Card,Chicago,39.0,Male,6289.99,5308.35,2,2023,Sunday,True,1061.67,High Sale,0.4117647058823529
+2023-01-14,Store D,Sneakers,Clothing,815.89,4.0,Cash,Houston,57.0,Female,2716.16,3263.56,1,2023,Saturday,True,815.89,High Sale,0.7647058823529411
+2023-02-20,Store B,Cheese,Groceries,601.18,8.0,Debit Card,New York,37.0,Female,5670.04,4809.44,2,2023,Monday,False,601.18,High Sale,0.37254901960784315
+2022-09-27,Store A,Football,Sports,502.84,6.0,Online Payment,New York,23.0,Male,2931.22,3017.04,9,2022,Tuesday,False,502.84,High Sale,0.09803921568627451
+2023-12-24,Store D,Milk,Groceries,1225.23,6.0,Online Payment,Chicago,36.0,Male,8565.95,7351.38,12,2023,Sunday,True,1225.23,High Sale,0.35294117647058826
+2023-04-28,Store B,Coffee Maker,Home & Kitchen,335.01,2.0,Debit Card,New York,67.0,Male,799.72,670.02,4,2023,Friday,False,335.01,High Sale,0.9607843137254902
+2023-06-12,Store D,Tennis Racket,Sports,1027.67,1.0,Cash,Phoenix,47.0,Female,1015.09,1027.67,6,2023,Monday,False,1027.67,High Sale,0.5686274509803921
+2022-10-26,Store A,Tennis Racket,Sports,735.4,1.0,Credit Card,New York,19.0,Male,872.36,735.4,10,2022,Wednesday,False,735.4,High Sale,0.0196078431372549
+2023-08-10,Store D,Jacket,Clothing,1513.75,7.0,Credit Card,Chicago,21.0,Female,10470.45,10596.25,8,2023,Thursday,False,1513.75,High Sale,0.058823529411764705
+2023-06-01,Store D,Football,Sports,120.4,7.0,Online Payment,Houston,66.0,Female,972.18,842.8000000000001,6,2023,Thursday,False,120.4,High Sale,0.9411764705882353
+2023-06-14,Store A,T-Shirt,Clothing,1826.04,5.0,Cash,Los Angeles,36.0,Female,7905.29,9130.2,6,2023,Wednesday,False,1826.0400000000002,High Sale,0.35294117647058826
+2023-06-07,Store D,Jeans,Clothing,87.95,3.0,Online Payment,Chicago,55.0,Male,283.83,263.85,6,2023,Wednesday,False,87.95,Low Sale,0.7254901960784313
+2023-10-06,Store D,Smartphone,Electronics,367.95,7.0,Credit Card,Houston,27.0,Male,3035.26,2575.65,10,2023,Friday,False,367.95,High Sale,0.17647058823529413
+2023-09-28,Store A,Smartwatch,Electronics,1659.64,3.0,Online Payment,Chicago,55.0,Male,5721.28,4978.92,9,2023,Thursday,False,1659.64,High Sale,0.7254901960784313
+2023-10-14,Store B,Sneakers,Clothing,389.78,4.972807017543859,Debit Card,Houston,34.0,Male,2465.33,1938.3007192982452,10,2023,Saturday,True,389.78,High Sale,0.3137254901960784
+2022-12-13,Store B,Blender,Home & Kitchen,1005.6578684210526,3.0,Debit Card,New York,69.0,Female,2447.43,3016.973605263158,12,2022,Tuesday,False,1005.6578684210526,High Sale,1.0
+2022-08-09,Store C,Jeans,Clothing,1249.67,6.0,Online Payment,Los Angeles,69.0,Male,7276.33,7498.02,8,2022,Tuesday,False,1249.67,High Sale,1.0
+2023-04-20,Store C,Basketball,Sports,1863.66,1.0,Cash,New York,56.0,Male,2089.66,1863.66,4,2023,Thursday,False,1863.66,High Sale,0.7450980392156863
+2022-01-31,Store C,Milk,Groceries,1652.5,5.0,Debit Card,Los Angeles,44.752631578947366,Female,9067.29,8262.5,1,2022,Monday,False,1652.5,High Sale,0.5245614035087719
+2022-05-11,Store C,Bread,Groceries,1394.1,8.0,Debit Card,New York,56.0,Male,10889.74,11152.8,5,2022,Wednesday,False,1394.1,High Sale,0.7450980392156863
+2023-09-20,Store D,Basketball,Sports,603.36,1.0,Online Payment,Houston,65.0,Female,523.24,603.36,9,2023,Wednesday,False,603.36,High Sale,0.9215686274509803
+2023-11-27,Store B,Smartwatch,Electronics,1424.89,9.0,Credit Card,Chicago,35.0,Female,11383.19,12824.01,11,2023,Monday,False,1424.89,High Sale,0.3333333333333333
+2022-01-26,Store A,Yoga Mat,Sports,428.03,8.0,Cash,Houston,25.0,Male,3302.38,3424.24,1,2022,Wednesday,False,428.03,High Sale,0.13725490196078433
+2022-06-10,Store B,Laptop,Electronics,1772.53,2.0,Debit Card,Los Angeles,47.0,Female,2870.65,3545.06,6,2022,Friday,False,1772.53,High Sale,0.5686274509803921
+2023-06-10,Store D,Smartwatch,Electronics,1448.19,5.0,Cash,Houston,21.0,Female,7472.61,7240.950000000001,6,2023,Saturday,True,1448.19,High Sale,0.058823529411764705
+2023-08-09,Store B,T-Shirt,Clothing,1071.45,2.0,Cash,Houston,62.0,Female,2339.08,2142.9,8,2023,Wednesday,False,1071.45,High Sale,0.8627450980392157
+2022-12-09,Store D,Yoga Mat,Sports,1221.21,5.0,Credit Card,Chicago,31.0,Female,6625.36,6106.05,12,2022,Friday,False,1221.21,High Sale,0.2549019607843137
+2023-02-04,Store C,Cheese,Groceries,825.33,1.0,Credit Card,New York,38.0,Female,977.57,825.33,2,2023,Saturday,True,825.33,High Sale,0.39215686274509803
+2023-03-14,Store B,Smartwatch,Electronics,1168.47,8.0,Credit Card,Los Angeles,37.0,Female,7833.08,9347.76,3,2023,Tuesday,False,1168.47,High Sale,0.37254901960784315
+2023-10-20,Store A,Eggs,Groceries,802.81,4.0,Online Payment,New York,24.0,Female,3626.36,3211.24,10,2023,Friday,False,802.81,High Sale,0.11764705882352941
+2022-05-19,Store A,Laptop,Electronics,156.02,4.972807017543859,Debit Card,Houston,65.0,Male,1574.67,775.857350877193,5,2022,Thursday,False,156.02,High Sale,0.9215686274509803
+2022-08-25,Store A,Football,Sports,888.44,7.0,Debit Card,Chicago,33.0,Female,5495.42,6219.08,8,2022,Thursday,False,888.4399999999999,High Sale,0.29411764705882354
+2023-04-22,Store C,Smartwatch,Electronics,1439.56,7.0,Credit Card,Phoenix,35.0,Male,9826.61,10076.92,4,2023,Saturday,True,1439.56,High Sale,0.3333333333333333
+2023-05-27,Store B,Blender,Home & Kitchen,1106.22,5.0,Cash,Los Angeles,19.0,Female,4916.21,5531.1,5,2023,Saturday,True,1106.22,High Sale,0.0196078431372549
+2022-01-05,Store A,Microwave,Home & Kitchen,1005.6578684210526,9.0,Cash,Houston,67.0,Male,8786.42,9050.920815789474,1,2022,Wednesday,False,1005.6578684210526,High Sale,0.9607843137254902
+2023-04-06,Store B,Coffee Maker,Home & Kitchen,1371.04,3.0,Credit Card,Phoenix,22.0,Female,4643.77,4113.12,4,2023,Thursday,False,1371.04,High Sale,0.0784313725490196
+2022-03-09,Store B,Basketball,Sports,1960.32,9.0,Online Payment,New York,39.0,Male,18021.93,17642.88,3,2022,Wednesday,False,1960.3200000000002,High Sale,0.4117647058823529
+2022-03-07,Store B,Blender,Home & Kitchen,1177.46,2.0,Debit Card,Los Angeles,30.0,Male,2196.66,2354.92,3,2022,Monday,False,1177.46,High Sale,0.23529411764705882
+2022-06-02,Store D,Laptop,Electronics,997.44,7.0,Online Payment,Los Angeles,44.0,Male,5883.32,6982.08,6,2022,Thursday,False,997.4399999999999,High Sale,0.5098039215686274
+2023-05-26,Store A,Cheese,Groceries,185.13,4.972807017543859,Online Payment,Houston,33.0,Female,159.26,920.6157631578947,5,2023,Friday,False,185.13,High Sale,0.29411764705882354
+2022-12-14,Store C,Sneakers,Clothing,492.1,3.0,Online Payment,New York,30.0,Female,1211.25,1476.3000000000002,12,2022,Wednesday,False,492.1000000000001,High Sale,0.23529411764705882
+2023-06-06,Store A,Headphones,Electronics,1530.48,9.0,Credit Card,Houston,23.0,Female,16043.33,13774.32,6,2023,Tuesday,False,1530.48,High Sale,0.09803921568627451
+2022-03-24,Store A,Bread,Groceries,859.17,9.0,Cash,New York,47.0,Male,7087.21,7732.53,3,2022,Thursday,False,859.17,High Sale,0.5686274509803921
+2023-12-29,Store A,Smartphone,Electronics,1411.22,3.0,Cash,Chicago,57.0,Female,4582.84,4233.66,12,2023,Friday,False,1411.22,High Sale,0.7647058823529411
+2023-08-12,Store B,Smartphone,Electronics,161.76,6.0,Credit Card,Houston,43.0,Male,901.49,970.56,8,2023,Saturday,True,161.76,High Sale,0.49019607843137253
+2022-06-22,Store A,Vacuum,Home & Kitchen,90.05,1.0,Credit Card,Houston,38.0,Female,75.99,90.05,6,2022,Wednesday,False,90.05,Low Sale,0.39215686274509803
+2022-03-04,Store D,Coffee Maker,Home & Kitchen,749.84,9.0,Cash,Phoenix,57.0,Female,7505.94,6748.56,3,2022,Friday,False,749.84,High Sale,0.7647058823529411
+2023-05-30,Store C,Headphones,Electronics,1995.26,7.0,Cash,Phoenix,58.0,Male,13741.4,13966.82,5,2023,Tuesday,False,1995.26,High Sale,0.7843137254901961
+2023-04-01,Store D,Basketball,Sports,239.46,9.0,Online Payment,Phoenix,45.0,Male,2365.66,2155.14,4,2023,Saturday,True,239.45999999999998,High Sale,0.5294117647058824
+2022-09-08,Store D,T-Shirt,Clothing,119.5,3.0,Online Payment,Houston,43.0,Male,369.57,358.5,9,2022,Thursday,False,119.5,Low Sale,0.49019607843137253
+2023-07-10,Store D,Bread,Groceries,316.98,4.0,Cash,Chicago,60.0,Male,1031.38,1267.92,7,2023,Monday,False,316.98,High Sale,0.8235294117647058
+2023-04-14,Store A,Coffee Maker,Home & Kitchen,8.75,7.0,Credit Card,Chicago,21.0,Male,49.08,61.25,4,2023,Friday,False,8.75,Low Sale,0.058823529411764705
+2023-01-29,Store C,Microwave,Home & Kitchen,1557.08,9.0,Online Payment,New York,30.0,Male,12133.45,14013.72,1,2023,Sunday,True,1557.08,High Sale,0.23529411764705882
+2022-04-01,Store D,Tennis Racket,Sports,1244.11,6.0,Credit Card,Phoenix,42.0,Male,8384.18,7464.66,4,2022,Friday,False,1244.11,High Sale,0.47058823529411764
+2022-03-10,Store B,T-Shirt,Clothing,158.9,2.0,Online Payment,Chicago,20.0,Male,262.19,317.8,3,2022,Thursday,False,158.9,Low Sale,0.0392156862745098
+2023-05-04,Store C,Milk,Groceries,1372.46,5.0,Debit Card,Houston,56.0,Female,5687.78,6862.3,5,2023,Thursday,False,1372.46,High Sale,0.7450980392156863
+2022-02-08,Store C,Cheese,Groceries,1007.47,6.0,Cash,New York,47.0,Male,5988.82,6044.82,2,2022,Tuesday,False,1007.4699999999999,High Sale,0.5686274509803921
+2022-03-20,Store C,Football,Sports,430.1,3.0,Credit Card,Phoenix,39.0,Female,1487.97,1290.3000000000002,3,2022,Sunday,True,430.1000000000001,High Sale,0.4117647058823529
+2023-03-22,Store D,Smartwatch,Electronics,922.03,3.0,Cash,Los Angeles,61.0,Female,2396.26,2766.09,3,2023,Wednesday,False,922.0300000000001,High Sale,0.8431372549019608
+2023-12-18,Store B,Eggs,Groceries,736.52,8.0,Online Payment,Houston,52.0,Female,6755.31,5892.16,12,2023,Monday,False,736.52,High Sale,0.6666666666666666
+2022-03-25,Store D,Sneakers,Clothing,997.59,4.972807017543859,Online Payment,Houston,65.0,Male,3518.64,4960.822552631579,3,2022,Friday,False,997.5900000000001,High Sale,0.9215686274509803
+2022-12-16,Store A,Smartphone,Electronics,615.57,2.0,Cash,Los Angeles,51.0,Male,1019.89,1231.14,12,2022,Friday,False,615.57,High Sale,0.6470588235294118
+2023-04-27,Store B,Jacket,Clothing,1819.31,1.0,Cash,Los Angeles,54.0,Female,2053.09,1819.31,4,2023,Thursday,False,1819.31,High Sale,0.7058823529411765
+2023-03-26,Store D,Smartwatch,Electronics,1934.27,8.0,Online Payment,Phoenix,49.0,Male,13380.02,15474.16,3,2023,Sunday,True,1934.27,High Sale,0.6078431372549019
+2022-09-28,Store B,Headphones,Electronics,181.54,7.0,Debit Card,Los Angeles,38.0,Male,1281.37,1270.78,9,2022,Wednesday,False,181.54,High Sale,0.39215686274509803
+2023-05-21,Store B,T-Shirt,Clothing,1322.47,2.0,Debit Card,Houston,56.0,Female,2175.42,2644.94,5,2023,Sunday,True,1322.47,High Sale,0.7450980392156863
+2022-12-18,Store A,Headphones,Electronics,970.3,8.0,Cash,New York,44.752631578947366,Male,7165.25,7762.4,12,2022,Sunday,True,970.3,High Sale,0.5245614035087719
+2022-08-30,Store C,Eggs,Groceries,656.29,2.0,Debit Card,Los Angeles,47.0,Female,1330.56,1312.58,8,2022,Tuesday,False,656.29,High Sale,0.5686274509803921
+2022-02-27,Store C,Milk,Groceries,161.52,5.0,Online Payment,Phoenix,26.0,Female,705.63,807.6,2,2022,Sunday,True,161.52,High Sale,0.1568627450980392
+2022-12-12,Store C,T-Shirt,Clothing,1432.07,8.0,Debit Card,Chicago,33.0,Male,10737.33,11456.56,12,2022,Monday,False,1432.07,High Sale,0.29411764705882354
+2022-08-08,Store A,Football,Sports,96.78,1.0,Cash,Phoenix,22.0,Female,89.48,96.78,8,2022,Monday,False,96.78,Low Sale,0.0784313725490196
+2023-10-23,Store A,Blender,Home & Kitchen,288.65,1.0,Online Payment,New York,34.0,Female,284.03,288.65,10,2023,Monday,False,288.65,Low Sale,0.3137254901960784
+2023-12-05,Store A,Football,Sports,101.18,9.0,Credit Card,New York,30.0,Female,1044.09,910.6200000000001,12,2023,Tuesday,False,101.18,High Sale,0.23529411764705882
+2023-12-27,Store B,Bread,Groceries,1048.67,3.0,Cash,Phoenix,69.0,Male,3033.83,3146.01,12,2023,Wednesday,False,1048.67,High Sale,1.0
+2023-11-22,Store D,Milk,Groceries,1542.63,1.0,Debit Card,Houston,42.0,Male,1802.26,1542.63,11,2023,Wednesday,False,1542.63,High Sale,0.47058823529411764
+2023-10-04,Store C,Vacuum,Home & Kitchen,1659.48,5.0,Online Payment,Houston,63.0,Female,8226.03,8297.4,10,2023,Wednesday,False,1659.48,High Sale,0.8823529411764706
+2023-02-28,Store C,Jeans,Clothing,168.61,3.0,Online Payment,Houston,53.0,Female,495.17,505.83000000000004,2,2023,Tuesday,False,168.61,High Sale,0.6862745098039216
+2023-09-06,Store C,Basketball,Sports,1117.78,2.0,Credit Card,Chicago,39.0,Female,2187.59,2235.56,9,2023,Wednesday,False,1117.78,High Sale,0.4117647058823529
+2023-01-08,Store A,Sneakers,Clothing,573.32,3.0,Cash,Los Angeles,47.0,Male,1775.64,1719.96,1,2023,Sunday,True,573.32,High Sale,0.5686274509803921
+2022-12-14,Store C,Yoga Mat,Sports,1995.51,4.0,Online Payment,Phoenix,42.0,Male,7665.01,7982.04,12,2022,Wednesday,False,1995.51,High Sale,0.47058823529411764
+2022-05-31,Store B,Jeans,Clothing,104.79,4.0,Credit Card,Chicago,63.0,Female,337.63,419.16,5,2022,Tuesday,False,104.79,Low Sale,0.8823529411764706
+2022-11-10,Store C,Vacuum,Home & Kitchen,1196.21,2.0,Online Payment,Phoenix,35.0,Male,2270.12,2392.42,11,2022,Thursday,False,1196.21,High Sale,0.3333333333333333
+2022-05-06,Store B,Laptop,Electronics,1903.86,2.0,Online Payment,Los Angeles,64.0,Male,4528.29,3807.72,5,2022,Friday,False,1903.86,High Sale,0.9019607843137255
+2022-07-18,Store B,T-Shirt,Clothing,516.54,1.0,Cash,Los Angeles,48.0,Female,556.15,516.54,7,2022,Monday,False,516.54,High Sale,0.5882352941176471
+2023-02-25,Store C,Eggs,Groceries,922.7,8.0,Credit Card,Houston,53.0,Female,8346.37,7381.6,2,2023,Saturday,True,922.7,High Sale,0.6862745098039216
+2023-09-25,Store B,Milk,Groceries,1644.5,1.0,Credit Card,Phoenix,20.0,Female,1513.5,1644.5,9,2023,Monday,False,1644.5,High Sale,0.0392156862745098
+2023-03-21,Store C,T-Shirt,Clothing,516.84,4.0,Cash,Phoenix,18.0,Male,2004.95,2067.36,3,2023,Tuesday,False,516.84,High Sale,0.0
+2023-03-14,Store C,Headphones,Electronics,942.63,9.0,Online Payment,Chicago,44.752631578947366,Male,9128.43,8483.67,3,2023,Tuesday,False,942.63,High Sale,0.5245614035087719
+2022-06-17,Store D,Vacuum,Home & Kitchen,150.16,2.0,Cash,Houston,46.0,Male,347.4,300.32,6,2022,Friday,False,150.16,Low Sale,0.5490196078431373
+2023-07-28,Store C,Yoga Mat,Sports,1859.11,8.0,Debit Card,Los Angeles,22.0,Female,14733.79,14872.88,7,2023,Friday,False,1859.11,High Sale,0.0784313725490196
+2022-08-19,Store A,Sneakers,Clothing,473.89,3.0,Online Payment,New York,55.0,Female,1367.76,1421.67,8,2022,Friday,False,473.89000000000004,High Sale,0.7254901960784313
+2023-08-07,Store A,Microwave,Home & Kitchen,226.44,2.0,Online Payment,Los Angeles,55.0,Male,363.41,452.88,8,2023,Monday,False,226.44,Low Sale,0.7254901960784313
+2023-03-10,Store B,Smartphone,Electronics,253.61,2.0,Cash,Chicago,61.0,Female,514.78,507.22,3,2023,Friday,False,253.61,High Sale,0.8431372549019608
+2022-03-23,Store C,Cheese,Groceries,406.52,1.0,Cash,Phoenix,37.0,Female,343.9,406.52,3,2022,Wednesday,False,406.52,Low Sale,0.37254901960784315
+2023-01-10,Store D,Sneakers,Clothing,829.0,6.0,Cash,Chicago,64.0,Male,4958.64,4974.0,1,2023,Tuesday,False,829.0,High Sale,0.9019607843137255
+2022-08-12,Store B,Jeans,Clothing,1361.0,5.0,Cash,Los Angeles,36.0,Male,7696.06,6805.0,8,2022,Friday,False,1361.0,High Sale,0.35294117647058826
+2022-05-28,Store A,Coffee Maker,Home & Kitchen,376.91,9.0,Credit Card,Los Angeles,31.0,Male,3011.08,3392.19,5,2022,Saturday,True,376.91,High Sale,0.2549019607843137
+2022-09-08,Store C,Microwave,Home & Kitchen,139.87,2.0,Cash,New York,18.0,Male,304.67,279.74,9,2022,Thursday,False,139.87,Low Sale,0.0
+2022-04-22,Store B,Smartwatch,Electronics,1637.52,4.972807017543859,Debit Card,Phoenix,36.0,Male,5617.0,8143.07094736842,4,2022,Friday,False,1637.52,High Sale,0.35294117647058826
+2023-02-14,Store D,Bread,Groceries,1816.19,9.0,Cash,Phoenix,57.0,Female,18811.95,16345.710000000001,2,2023,Tuesday,False,1816.19,High Sale,0.7647058823529411
+2023-12-31,Store A,Football,Sports,1052.47,8.0,Credit Card,New York,38.0,Male,9028.25,8419.76,12,2023,Sunday,True,1052.47,High Sale,0.39215686274509803
+2022-02-08,Store D,Tennis Racket,Sports,238.21,6.0,Online Payment,Houston,59.0,Female,1333.68,1429.26,2,2022,Tuesday,False,238.21,High Sale,0.803921568627451
+2022-07-26,Store A,Cheese,Groceries,1677.12,6.0,Debit Card,Phoenix,45.0,Male,10810.18,10062.72,7,2022,Tuesday,False,1677.12,High Sale,0.5294117647058824
+2022-06-28,Store C,Jeans,Clothing,665.64,9.0,Credit Card,Houston,44.752631578947366,Female,5788.14,5990.76,6,2022,Tuesday,False,665.64,High Sale,0.5245614035087719
+2022-06-03,Store B,Bread,Groceries,663.78,4.0,Credit Card,Los Angeles,38.0,Male,2675.71,2655.12,6,2022,Friday,False,663.78,High Sale,0.39215686274509803
+2022-10-22,Store B,Laptop,Electronics,1429.0,3.0,Credit Card,Chicago,32.0,Male,4499.81,4287.0,10,2022,Saturday,True,1429.0,High Sale,0.27450980392156865
+2022-07-06,Store A,Jeans,Clothing,63.16,4.0,Cash,Los Angeles,62.0,Female,244.47,252.64,7,2022,Wednesday,False,63.16,Low Sale,0.8627450980392157
+2022-08-12,Store D,Cheese,Groceries,1681.04,5.0,Credit Card,New York,49.0,Male,7068.81,8405.2,8,2022,Friday,False,1681.0400000000002,High Sale,0.6078431372549019
+2022-06-26,Store D,Basketball,Sports,1013.74,7.0,Credit Card,New York,26.0,Male,6334.86,7096.18,6,2022,Sunday,True,1013.74,High Sale,0.1568627450980392
+2022-11-07,Store D,Bread,Groceries,1957.37,2.0,Cash,Los Angeles,64.0,Male,3514.1,3914.74,11,2022,Monday,False,1957.37,High Sale,0.9019607843137255
+2023-06-25,Store D,Blender,Home & Kitchen,1372.17,4.972807017543859,Cash,Houston,68.0,Female,6186.37,6823.536605263158,6,2023,Sunday,True,1372.17,High Sale,0.9803921568627451
+2023-08-25,Store B,Blender,Home & Kitchen,173.09,6.0,Credit Card,New York,25.0,Male,1105.97,1038.54,8,2023,Friday,False,173.09,High Sale,0.13725490196078433
+2023-09-10,Store A,Jacket,Clothing,1480.12,6.0,Online Payment,Houston,67.0,Male,10575.19,8880.72,9,2023,Sunday,True,1480.12,High Sale,0.9607843137254902
+2022-12-26,Store D,Microwave,Home & Kitchen,418.51,8.0,Debit Card,Phoenix,27.0,Female,2972.7,3348.08,12,2022,Monday,False,418.51,High Sale,0.17647058823529413
+2022-02-28,Store B,Sneakers,Clothing,1197.35,4.0,Online Payment,Los Angeles,27.0,Female,5645.23,4789.4,2,2022,Monday,False,1197.35,High Sale,0.17647058823529413
+2023-10-31,Store D,Sneakers,Clothing,1485.25,8.0,Cash,Houston,20.0,Male,12579.89,11882.0,10,2023,Tuesday,False,1485.25,High Sale,0.0392156862745098
+2022-07-20,Store D,Milk,Groceries,629.54,2.0,Debit Card,New York,68.0,Female,1453.57,1259.08,7,2022,Wednesday,False,629.54,High Sale,0.9803921568627451
+2023-08-09,Store C,Tennis Racket,Sports,1047.38,1.0,Credit Card,New York,48.0,Male,939.12,1047.38,8,2023,Wednesday,False,1047.38,High Sale,0.5882352941176471
+2023-03-31,Store B,Cheese,Groceries,1536.3,2.0,Debit Card,Los Angeles,19.0,Male,3136.6,3072.6,3,2023,Friday,False,1536.3,High Sale,0.0196078431372549
+2022-02-12,Store D,T-Shirt,Clothing,1277.19,4.972807017543859,Online Payment,Houston,66.0,Female,2773.09,6351.219394736841,2,2022,Saturday,True,1277.19,High Sale,0.9411764705882353
+2023-10-18,Store D,Laptop,Electronics,768.14,7.0,Debit Card,Houston,44.752631578947366,Male,5160.43,5376.98,10,2023,Wednesday,False,768.14,High Sale,0.5245614035087719
+2022-07-03,Store A,Blender,Home & Kitchen,1907.3,2.0,Debit Card,Phoenix,53.0,Female,3925.39,3814.6,7,2022,Sunday,True,1907.3,High Sale,0.6862745098039216
+2023-11-20,Store B,T-Shirt,Clothing,1962.18,5.0,Cash,Chicago,62.0,Male,9242.98,9810.9,11,2023,Monday,False,1962.1799999999998,High Sale,0.8627450980392157
+2023-07-21,Store B,Coffee Maker,Home & Kitchen,1129.66,4.972807017543859,Online Payment,Houston,62.0,Female,7908.73,5617.581175438597,7,2023,Friday,False,1129.66,High Sale,0.8627450980392157
+2022-07-18,Store C,Smartphone,Electronics,829.15,4.972807017543859,Cash,Phoenix,43.0,Male,8011.19,4123.202938596491,7,2022,Monday,False,829.15,High Sale,0.49019607843137253
+2023-10-08,Store C,Blender,Home & Kitchen,1181.36,6.0,Credit Card,Los Angeles,56.0,Female,7415.41,7088.16,10,2023,Sunday,True,1181.36,High Sale,0.7450980392156863
+2022-11-03,Store B,Basketball,Sports,903.45,9.0,Online Payment,Chicago,34.0,Male,7921.29,8131.05,11,2022,Thursday,False,903.45,High Sale,0.3137254901960784
+2022-04-22,Store C,Bread,Groceries,207.44,3.0,Online Payment,New York,63.0,Female,740.23,622.3199999999999,4,2022,Friday,False,207.43999999999997,High Sale,0.8823529411764706
+2022-07-03,Store B,Smartwatch,Electronics,479.09,6.0,Credit Card,Phoenix,23.0,Female,2722.51,2874.54,7,2022,Sunday,True,479.09,High Sale,0.09803921568627451
+2023-04-08,Store C,Basketball,Sports,1000.28,6.0,Debit Card,Houston,57.0,Female,5306.32,6001.68,4,2023,Saturday,True,1000.2800000000001,High Sale,0.7647058823529411
+2022-09-19,Store C,Vacuum,Home & Kitchen,1513.65,5.0,Cash,New York,44.752631578947366,Male,6930.23,7568.25,9,2022,Monday,False,1513.65,High Sale,0.5245614035087719
+2023-08-11,Store A,Vacuum,Home & Kitchen,761.56,1.0,Cash,Houston,46.0,Male,835.01,761.56,8,2023,Friday,False,761.56,High Sale,0.5490196078431373
+2023-02-19,Store C,Yoga Mat,Sports,445.32,6.0,Cash,New York,45.0,Female,2733.58,2671.92,2,2023,Sunday,True,445.32,High Sale,0.5294117647058824
+2023-01-08,Store C,Tennis Racket,Sports,1005.6578684210526,7.0,Online Payment,Houston,37.0,Female,5654.91,7039.605078947368,1,2023,Sunday,True,1005.6578684210526,High Sale,0.37254901960784315
+2022-06-10,Store A,Blender,Home & Kitchen,611.96,6.0,Debit Card,Phoenix,44.0,Female,2947.79,3671.76,6,2022,Friday,False,611.96,High Sale,0.5098039215686274
+2023-01-05,Store B,Laptop,Electronics,1857.62,9.0,Debit Card,Phoenix,44.752631578947366,Female,14979.78,16718.579999999998,1,2023,Thursday,False,1857.62,High Sale,0.5245614035087719
+2022-05-23,Store D,Milk,Groceries,634.86,4.0,Online Payment,Chicago,61.0,Female,2668.19,2539.44,5,2022,Monday,False,634.86,High Sale,0.8431372549019608
+2023-08-04,Store C,Microwave,Home & Kitchen,1387.38,7.0,Debit Card,Phoenix,62.0,Female,7973.56,9711.66,8,2023,Friday,False,1387.3799999999999,High Sale,0.8627450980392157
+2023-05-31,Store A,Tennis Racket,Sports,1733.44,6.0,Cash,Phoenix,63.0,Male,9819.78,10400.64,5,2023,Wednesday,False,1733.4399999999998,High Sale,0.8823529411764706
+2023-03-08,Store D,Football,Sports,233.93,5.0,Cash,Los Angeles,64.0,Female,981.09,1169.65,3,2023,Wednesday,False,233.93,High Sale,0.9019607843137255
+2022-07-14,Store A,Smartwatch,Electronics,971.36,4.0,Cash,Chicago,54.0,Female,3359.15,3885.44,7,2022,Thursday,False,971.36,High Sale,0.7058823529411765
+2023-01-11,Store A,Jacket,Clothing,1196.87,9.0,Cash,New York,45.0,Male,9970.59,10771.829999999998,1,2023,Wednesday,False,1196.87,High Sale,0.5294117647058824
+2023-12-03,Store D,Headphones,Electronics,1005.6578684210526,4.0,Debit Card,Houston,39.0,Female,4124.59,4022.6314736842105,12,2023,Sunday,True,1005.6578684210526,High Sale,0.4117647058823529
+2022-04-06,Store A,Microwave,Home & Kitchen,1189.0,1.0,Online Payment,Los Angeles,58.0,Male,981.02,1189.0,4,2022,Wednesday,False,1189.0,High Sale,0.7843137254901961
+2022-09-23,Store A,Cheese,Groceries,1645.85,9.0,Credit Card,New York,48.0,Male,14690.32,14812.65,9,2022,Friday,False,1645.85,High Sale,0.5882352941176471
+2023-07-09,Store B,Bread,Groceries,323.28,6.0,Credit Card,Chicago,53.0,Female,1960.63,1939.6799999999998,7,2023,Sunday,True,323.28,High Sale,0.6862745098039216
+2023-08-04,Store A,Eggs,Groceries,1684.66,5.0,Debit Card,Phoenix,22.0,Female,8358.97,8423.300000000001,8,2023,Friday,False,1684.6600000000003,High Sale,0.0784313725490196
+2023-04-30,Store D,Smartphone,Electronics,1217.05,5.0,Cash,Houston,42.0,Female,5964.76,6085.25,4,2023,Sunday,True,1217.05,High Sale,0.47058823529411764
+2023-06-02,Store C,Laptop,Electronics,1384.97,5.0,Cash,Houston,40.0,Female,8309.04,6924.85,6,2023,Friday,False,1384.97,High Sale,0.43137254901960786
+2022-05-18,Store A,Jacket,Clothing,583.01,1.0,Debit Card,Chicago,49.0,Female,529.64,583.01,5,2022,Wednesday,False,583.01,High Sale,0.6078431372549019
+2023-09-14,Store D,Vacuum,Home & Kitchen,184.3,2.0,Credit Card,Phoenix,44.752631578947366,Male,313.68,368.6,9,2023,Thursday,False,184.3,Low Sale,0.5245614035087719
+2022-07-18,Store C,Milk,Groceries,905.33,3.0,Cash,New York,32.0,Female,3064.29,2715.9900000000002,7,2022,Monday,False,905.33,High Sale,0.27450980392156865
+2023-10-24,Store C,Microwave,Home & Kitchen,1005.6578684210526,7.0,Online Payment,Phoenix,27.0,Female,966.97,7039.605078947368,10,2023,Tuesday,False,1005.6578684210526,High Sale,0.17647058823529413
+2023-01-22,Store B,Sneakers,Clothing,414.64,9.0,Credit Card,New York,41.0,Female,4090.25,3731.7599999999998,1,2023,Sunday,True,414.64,High Sale,0.45098039215686275
+2022-03-06,Store B,T-Shirt,Clothing,650.38,2.0,Online Payment,Chicago,54.0,Female,1368.03,1300.76,3,2022,Sunday,True,650.38,High Sale,0.7058823529411765
+2023-12-17,Store A,Smartphone,Electronics,1500.56,3.0,Debit Card,Houston,46.0,Male,4671.66,4501.68,12,2023,Sunday,True,1500.5600000000002,High Sale,0.5490196078431373
+2022-11-20,Store A,T-Shirt,Clothing,1737.76,2.0,Cash,Phoenix,62.0,Male,4002.38,3475.52,11,2022,Sunday,True,1737.76,High Sale,0.8627450980392157
+2023-12-19,Store D,Smartwatch,Electronics,1245.97,4.0,Debit Card,Chicago,35.0,Female,4757.26,4983.88,12,2023,Tuesday,False,1245.97,High Sale,0.3333333333333333
+2022-07-08,Store D,Coffee Maker,Home & Kitchen,1351.2,7.0,Debit Card,Phoenix,28.0,Female,10834.19,9458.4,7,2022,Friday,False,1351.2,High Sale,0.19607843137254902
+2023-11-01,Store B,Basketball,Sports,1271.17,4.0,Debit Card,New York,44.0,Female,6095.67,5084.68,11,2023,Wednesday,False,1271.17,High Sale,0.5098039215686274
+2023-10-21,Store D,Microwave,Home & Kitchen,1008.76,1.0,Online Payment,New York,44.752631578947366,Female,1024.65,1008.76,10,2023,Saturday,True,1008.76,High Sale,0.5245614035087719
+2022-12-02,Store A,Blender,Home & Kitchen,1286.63,1.0,Debit Card,New York,37.0,Female,1475.61,1286.63,12,2022,Friday,False,1286.63,High Sale,0.37254901960784315
+2022-10-04,Store A,Coffee Maker,Home & Kitchen,778.25,4.0,Debit Card,Phoenix,24.0,Male,2925.85,3113.0,10,2022,Tuesday,False,778.25,High Sale,0.11764705882352941
+2022-11-25,Store C,Bread,Groceries,1790.37,5.0,Credit Card,Los Angeles,20.0,Male,7489.07,8951.849999999999,11,2022,Friday,False,1790.3699999999997,High Sale,0.0392156862745098
+2022-02-10,Store C,Football,Sports,596.07,1.0,Credit Card,Los Angeles,18.0,Male,480.58,596.07,2,2022,Thursday,False,596.07,High Sale,0.0
+2023-05-02,Store D,Smartwatch,Electronics,1179.92,4.0,Credit Card,Los Angeles,67.0,Female,3776.98,4719.68,5,2023,Tuesday,False,1179.92,High Sale,0.9607843137254902
+2022-01-08,Store D,Vacuum,Home & Kitchen,137.72,1.0,Cash,Phoenix,33.0,Female,143.61,137.72,1,2022,Saturday,True,137.72,Low Sale,0.29411764705882354
+2023-08-13,Store D,Microwave,Home & Kitchen,1265.87,9.0,Cash,Los Angeles,52.0,Female,11378.1,11392.829999999998,8,2023,Sunday,True,1265.87,High Sale,0.6666666666666666
+2022-01-11,Store A,Smartphone,Electronics,494.48,7.0,Credit Card,Houston,32.0,Male,3106.54,3461.36,1,2022,Tuesday,False,494.48,High Sale,0.27450980392156865
+2023-03-20,Store B,Blender,Home & Kitchen,1886.41,4.972807017543859,Online Payment,New York,59.0,Male,1980.98,9380.752885964912,3,2023,Monday,False,1886.41,High Sale,0.803921568627451
+2022-09-28,Store D,Tennis Racket,Sports,1368.44,1.0,Credit Card,New York,60.0,Male,1507.93,1368.44,9,2022,Wednesday,False,1368.44,High Sale,0.8235294117647058
+2022-11-07,Store B,Vacuum,Home & Kitchen,1156.51,5.0,Online Payment,Houston,48.0,Female,4910.55,5782.55,11,2022,Monday,False,1156.51,High Sale,0.5882352941176471
+2022-06-17,Store C,Milk,Groceries,261.55,5.0,Credit Card,Los Angeles,35.0,Female,1292.92,1307.75,6,2022,Friday,False,261.55,High Sale,0.3333333333333333
+2023-04-13,Store A,Vacuum,Home & Kitchen,1006.23,8.0,Debit Card,Chicago,41.0,Female,8806.61,8049.84,4,2023,Thursday,False,1006.23,High Sale,0.45098039215686275
+2022-07-08,Store B,Bread,Groceries,1156.08,8.0,Online Payment,Los Angeles,60.0,Female,10369.62,9248.64,7,2022,Friday,False,1156.08,High Sale,0.8235294117647058
+2022-02-23,Store B,Tennis Racket,Sports,657.45,4.0,Cash,Phoenix,45.0,Male,2891.08,2629.8,2,2022,Wednesday,False,657.45,High Sale,0.5294117647058824
+2023-12-02,Store A,Vacuum,Home & Kitchen,1853.13,2.0,Cash,Phoenix,60.0,Male,3671.93,3706.26,12,2023,Saturday,True,1853.13,High Sale,0.8235294117647058
+2022-07-29,Store D,Vacuum,Home & Kitchen,1931.84,4.0,Cash,Chicago,47.0,Female,9156.03,7727.36,7,2022,Friday,False,1931.84,High Sale,0.5686274509803921
+2022-03-18,Store B,Tennis Racket,Sports,1651.7,2.0,Credit Card,Chicago,55.0,Female,3631.1,3303.4,3,2022,Friday,False,1651.7,High Sale,0.7254901960784313
+2023-01-03,Store C,Blender,Home & Kitchen,1165.22,5.0,Online Payment,Phoenix,41.0,Male,5934.88,5826.1,1,2023,Tuesday,False,1165.22,High Sale,0.45098039215686275
+2023-10-31,Store D,Smartphone,Electronics,890.28,5.0,Online Payment,Los Angeles,18.0,Female,5276.42,4451.4,10,2023,Tuesday,False,890.28,High Sale,0.0
+2023-06-06,Store D,Sneakers,Clothing,1627.23,8.0,Credit Card,Chicago,31.0,Male,14446.78,13017.84,6,2023,Tuesday,False,1627.23,High Sale,0.2549019607843137
+2022-07-25,Store D,Football,Sports,1198.66,4.0,Online Payment,New York,39.0,Male,4660.98,4794.64,7,2022,Monday,False,1198.66,High Sale,0.4117647058823529
+2023-12-05,Store C,Smartphone,Electronics,1027.77,4.972807017543859,Online Payment,Los Angeles,54.0,Female,7231.6,5110.901868421052,12,2023,Tuesday,False,1027.77,High Sale,0.7058823529411765
+2023-10-24,Store D,Basketball,Sports,117.54,8.0,Cash,Los Angeles,38.0,Male,1065.36,940.32,10,2023,Tuesday,False,117.54,High Sale,0.39215686274509803
+2022-11-12,Store D,Jacket,Clothing,1128.76,9.0,Cash,Phoenix,45.0,Female,8191.95,10158.84,11,2022,Saturday,True,1128.76,High Sale,0.5294117647058824
+2023-04-01,Store D,T-Shirt,Clothing,1511.76,1.0,Cash,Houston,69.0,Male,1577.36,1511.76,4,2023,Saturday,True,1511.76,High Sale,1.0
+2022-09-16,Store A,Tennis Racket,Sports,891.57,5.0,Online Payment,Chicago,48.0,Female,3687.6,4457.85,9,2022,Friday,False,891.57,High Sale,0.5882352941176471
+2023-08-09,Store A,Microwave,Home & Kitchen,1381.11,7.0,Cash,New York,55.0,Male,8031.9,9667.769999999999,8,2023,Wednesday,False,1381.11,High Sale,0.7254901960784313
+2022-01-19,Store B,Football,Sports,356.31,6.0,Online Payment,New York,21.0,Male,2242.48,2137.86,1,2022,Wednesday,False,356.31,High Sale,0.058823529411764705
+2022-07-13,Store D,Blender,Home & Kitchen,138.61,6.0,Credit Card,Los Angeles,57.0,Female,824.76,831.6600000000001,7,2022,Wednesday,False,138.61,High Sale,0.7647058823529411
+2023-03-30,Store D,Smartphone,Electronics,1924.43,5.0,Online Payment,Chicago,62.0,Male,11513.77,9622.15,3,2023,Thursday,False,1924.4299999999998,High Sale,0.8627450980392157
+2023-02-24,Store D,Laptop,Electronics,1347.57,7.0,Debit Card,Chicago,47.0,Male,9593.48,9432.99,2,2023,Friday,False,1347.57,High Sale,0.5686274509803921
+2022-04-23,Store B,Jeans,Clothing,300.43,8.0,Debit Card,Chicago,19.0,Male,1958.21,2403.44,4,2022,Saturday,True,300.43,High Sale,0.0196078431372549
+2022-12-04,Store A,Basketball,Sports,258.81,5.0,Credit Card,Chicago,25.0,Female,1398.82,1294.05,12,2022,Sunday,True,258.81,High Sale,0.13725490196078433
+2022-02-12,Store A,Bread,Groceries,396.51,4.0,Cash,New York,68.0,Female,1618.43,1586.04,2,2022,Saturday,True,396.51,High Sale,0.9803921568627451
+2023-05-09,Store A,Milk,Groceries,919.31,1.0,Online Payment,Houston,39.0,Male,893.07,919.31,5,2023,Tuesday,False,919.31,High Sale,0.4117647058823529
+2023-02-01,Store B,Laptop,Electronics,73.63,4.972807017543859,Credit Card,Los Angeles,60.0,Female,746.45,366.14778070175436,2,2023,Wednesday,False,73.63,Low Sale,0.8235294117647058
+2023-09-22,Store D,Cheese,Groceries,646.38,5.0,Online Payment,Houston,47.0,Female,3674.32,3231.9,9,2023,Friday,False,646.38,High Sale,0.5686274509803921
+2022-05-13,Store B,Jeans,Clothing,1423.76,6.0,Debit Card,New York,19.0,Male,9444.16,8542.56,5,2022,Friday,False,1423.76,High Sale,0.0196078431372549
+2023-06-14,Store A,Jacket,Clothing,1005.6578684210526,6.0,Debit Card,Phoenix,64.0,Female,11459.94,6033.947210526316,6,2023,Wednesday,False,1005.6578684210526,High Sale,0.9019607843137255
+2023-05-24,Store A,Coffee Maker,Home & Kitchen,836.05,6.0,Debit Card,Houston,57.0,Male,4739.75,5016.299999999999,5,2023,Wednesday,False,836.0499999999998,High Sale,0.7647058823529411
+2023-10-24,Store A,Smartwatch,Electronics,1969.42,6.0,Online Payment,Phoenix,19.0,Male,12003.49,11816.52,10,2023,Tuesday,False,1969.42,High Sale,0.0196078431372549
+2023-02-15,Store D,Smartwatch,Electronics,449.9,7.0,Online Payment,New York,44.0,Female,3746.96,3149.2999999999997,2,2023,Wednesday,False,449.9,High Sale,0.5098039215686274
+2022-12-18,Store A,Eggs,Groceries,1692.11,9.0,Cash,Houston,43.0,Male,16866.09,15228.99,12,2022,Sunday,True,1692.11,High Sale,0.49019607843137253
+2023-08-31,Store D,Eggs,Groceries,1178.18,5.0,Cash,Phoenix,32.0,Male,5644.7,5890.900000000001,8,2023,Thursday,False,1178.18,High Sale,0.27450980392156865
+2022-12-17,Store B,Basketball,Sports,1005.6578684210526,7.0,Cash,New York,66.0,Female,12157.86,7039.605078947368,12,2022,Saturday,True,1005.6578684210526,High Sale,0.9411764705882353
+2023-11-15,Store A,Sneakers,Clothing,492.03,6.0,Cash,Phoenix,69.0,Female,2620.08,2952.18,11,2023,Wednesday,False,492.03,High Sale,1.0
+2023-02-26,Store C,Jeans,Clothing,787.83,1.0,Online Payment,New York,26.0,Female,931.32,787.83,2,2023,Sunday,True,787.83,High Sale,0.1568627450980392
+2022-11-07,Store B,Milk,Groceries,990.49,2.0,Online Payment,New York,55.0,Female,2116.29,1980.98,11,2022,Monday,False,990.49,High Sale,0.7254901960784313
+2022-10-07,Store C,Tennis Racket,Sports,664.85,5.0,Cash,Los Angeles,69.0,Female,3420.38,3324.25,10,2022,Friday,False,664.85,High Sale,1.0
+2023-11-06,Store B,Milk,Groceries,351.18,2.0,Credit Card,Houston,35.0,Male,624.71,702.36,11,2023,Monday,False,351.18,High Sale,0.3333333333333333
+2022-03-16,Store A,Basketball,Sports,429.86,6.0,Online Payment,Phoenix,67.0,Female,2700.14,2579.16,3,2022,Wednesday,False,429.85999999999996,High Sale,0.9607843137254902
+2022-01-19,Store C,Laptop,Electronics,1034.99,5.0,Debit Card,Chicago,27.0,Female,4161.68,5174.95,1,2022,Wednesday,False,1034.99,High Sale,0.17647058823529413
+2022-11-10,Store C,Coffee Maker,Home & Kitchen,1005.6578684210526,1.0,Debit Card,Chicago,60.0,Female,1402.93,1005.6578684210526,11,2022,Thursday,False,1005.6578684210526,High Sale,0.8235294117647058
+2023-06-30,Store A,Eggs,Groceries,1986.54,9.0,Online Payment,Chicago,37.0,Male,19745.47,17878.86,6,2023,Friday,False,1986.54,High Sale,0.37254901960784315
+2023-06-05,Store B,Blender,Home & Kitchen,661.46,9.0,Credit Card,Phoenix,41.0,Male,6074.24,5953.14,6,2023,Monday,False,661.46,High Sale,0.45098039215686275
+2022-07-11,Store C,Blender,Home & Kitchen,542.14,5.0,Debit Card,New York,34.0,Female,2366.21,2710.7,7,2022,Monday,False,542.14,High Sale,0.3137254901960784
+2022-03-23,Store B,Milk,Groceries,1410.59,9.0,Cash,Houston,24.0,Male,11194.42,12695.31,3,2022,Wednesday,False,1410.59,High Sale,0.11764705882352941
+2023-07-09,Store D,Smartphone,Electronics,1688.63,1.0,Online Payment,Chicago,66.0,Female,1579.79,1688.63,7,2023,Sunday,True,1688.63,High Sale,0.9411764705882353
+2023-04-25,Store D,Sneakers,Clothing,89.63,4.972807017543859,Online Payment,Phoenix,64.0,Female,762.05,445.7126929824561,4,2023,Tuesday,False,89.63,Low Sale,0.9019607843137255
+2023-05-08,Store B,Jacket,Clothing,1873.61,8.0,Cash,Phoenix,53.0,Male,16398.26,14988.88,5,2023,Monday,False,1873.61,High Sale,0.6862745098039216
+2023-04-17,Store A,Smartwatch,Electronics,686.14,9.0,Debit Card,Houston,41.0,Male,7195.99,6175.26,4,2023,Monday,False,686.14,High Sale,0.45098039215686275
+2023-06-01,Store A,Jeans,Clothing,316.85,4.972807017543859,Debit Card,Chicago,61.0,Female,1319.38,1575.633903508772,6,2023,Thursday,False,316.85,High Sale,0.8431372549019608
+2023-01-28,Store A,Microwave,Home & Kitchen,482.12,8.0,Debit Card,Los Angeles,32.0,Male,4614.97,3856.96,1,2023,Saturday,True,482.12,High Sale,0.27450980392156865
+2023-03-08,Store D,Basketball,Sports,1147.68,5.0,Credit Card,Chicago,44.0,Male,5340.7,5738.400000000001,3,2023,Wednesday,False,1147.68,High Sale,0.5098039215686274
+2023-03-28,Store D,Tennis Racket,Sports,1510.3,7.0,Cash,Houston,67.0,Male,10962.09,10572.1,3,2023,Tuesday,False,1510.3,High Sale,0.9607843137254902
+2022-06-04,Store C,Sneakers,Clothing,1703.55,5.0,Debit Card,New York,28.0,Male,9460.83,8517.75,6,2022,Saturday,True,1703.55,High Sale,0.19607843137254902
+2022-08-28,Store A,Yoga Mat,Sports,1601.01,3.0,Cash,Los Angeles,60.0,Male,5672.32,4803.03,8,2022,Sunday,True,1601.01,High Sale,0.8235294117647058
+2022-07-21,Store D,Coffee Maker,Home & Kitchen,362.83,6.0,Credit Card,Los Angeles,58.0,Male,2218.59,2176.98,7,2022,Thursday,False,362.83,High Sale,0.7843137254901961
+2023-02-23,Store C,Milk,Groceries,684.51,1.0,Credit Card,New York,25.0,Male,575.33,684.51,2,2023,Thursday,False,684.51,High Sale,0.13725490196078433
+2022-08-14,Store A,Vacuum,Home & Kitchen,1422.29,2.0,Debit Card,Phoenix,59.0,Female,2418.15,2844.58,8,2022,Sunday,True,1422.29,High Sale,0.803921568627451
+2022-02-25,Store A,Laptop,Electronics,598.22,7.0,Online Payment,Chicago,26.0,Male,3750.66,4187.54,2,2022,Friday,False,598.22,High Sale,0.1568627450980392
+2023-07-15,Store B,Bread,Groceries,681.19,7.0,Credit Card,Houston,26.0,Female,4614.47,4768.33,7,2023,Saturday,True,681.1899999999999,High Sale,0.1568627450980392
+2022-12-09,Store B,T-Shirt,Clothing,1534.36,2.0,Credit Card,Los Angeles,64.0,Female,3645.73,3068.72,12,2022,Friday,False,1534.36,High Sale,0.9019607843137255
+2022-02-11,Store D,Vacuum,Home & Kitchen,1081.77,3.0,Online Payment,Houston,31.0,Female,3471.58,3245.31,2,2022,Friday,False,1081.77,High Sale,0.2549019607843137
+2022-12-17,Store C,Blender,Home & Kitchen,1146.48,6.0,Cash,Chicago,21.0,Female,7261.64,6878.88,12,2022,Saturday,True,1146.48,High Sale,0.058823529411764705
+2023-04-11,Store C,Milk,Groceries,142.96,8.0,Credit Card,Los Angeles,65.0,Male,1031.39,1143.68,4,2023,Tuesday,False,142.96,High Sale,0.9215686274509803
+2022-01-01,Store D,Yoga Mat,Sports,1593.03,2.0,Online Payment,New York,29.0,Male,2823.49,3186.06,1,2022,Saturday,True,1593.03,High Sale,0.21568627450980393
+2022-05-27,Store A,Jeans,Clothing,388.66,2.0,Online Payment,Chicago,69.0,Male,814.51,777.32,5,2022,Friday,False,388.66,High Sale,1.0
+2022-02-14,Store B,Bread,Groceries,1480.46,2.0,Cash,Phoenix,44.752631578947366,Male,3365.53,2960.92,2,2022,Monday,False,1480.46,High Sale,0.5245614035087719
+2023-05-10,Store C,Bread,Groceries,467.92,7.0,Debit Card,Chicago,67.0,Female,3644.06,3275.44,5,2023,Wednesday,False,467.92,High Sale,0.9607843137254902
+2022-05-21,Store B,Cheese,Groceries,1005.6578684210526,4.0,Debit Card,Houston,66.0,Male,2052.66,4022.6314736842105,5,2022,Saturday,True,1005.6578684210526,High Sale,0.9411764705882353
+2023-10-03,Store B,Vacuum,Home & Kitchen,350.72,1.0,Online Payment,New York,65.0,Male,342.63,350.72,10,2023,Tuesday,False,350.72,Low Sale,0.9215686274509803
+2023-01-17,Store A,Jacket,Clothing,297.14,5.0,Cash,Houston,63.0,Male,1193.35,1485.6999999999998,1,2023,Tuesday,False,297.14,High Sale,0.8823529411764706
+2023-06-10,Store C,Coffee Maker,Home & Kitchen,592.52,1.0,Credit Card,Los Angeles,33.0,Female,622.75,592.52,6,2023,Saturday,True,592.52,High Sale,0.29411764705882354
+2022-06-28,Store B,Smartphone,Electronics,1891.77,4.972807017543859,Cash,Chicago,18.0,Female,12978.33,9407.407131578946,6,2022,Tuesday,False,1891.77,High Sale,0.0
+2022-02-10,Store C,Vacuum,Home & Kitchen,101.04,4.0,Credit Card,New York,63.0,Male,465.15,404.16,2,2022,Thursday,False,101.04,Low Sale,0.8823529411764706
+2022-04-23,Store C,Jacket,Clothing,1293.39,3.0,Online Payment,Chicago,56.0,Male,4146.28,3880.17,4,2022,Saturday,True,1293.39,High Sale,0.7450980392156863
+2022-01-19,Store D,Sneakers,Clothing,1845.59,1.0,Credit Card,Chicago,68.0,Female,2008.84,1845.59,1,2022,Wednesday,False,1845.59,High Sale,0.9803921568627451
+2022-10-06,Store A,Headphones,Electronics,873.99,1.0,Credit Card,Houston,42.0,Female,741.22,873.99,10,2022,Thursday,False,873.99,High Sale,0.47058823529411764
+2022-02-08,Store A,Eggs,Groceries,734.36,4.0,Online Payment,New York,54.0,Male,3141.88,2937.44,2,2022,Tuesday,False,734.36,High Sale,0.7058823529411765
+2022-12-09,Store A,Tennis Racket,Sports,1005.6578684210526,6.0,Online Payment,Los Angeles,58.0,Male,5046.63,6033.947210526316,12,2022,Friday,False,1005.6578684210526,High Sale,0.7843137254901961
+2022-09-18,Store C,Vacuum,Home & Kitchen,1763.49,4.0,Online Payment,Chicago,59.0,Female,5923.01,7053.96,9,2022,Sunday,True,1763.49,High Sale,0.803921568627451
+2022-10-31,Store A,Eggs,Groceries,1396.94,4.0,Online Payment,Houston,44.0,Male,6646.75,5587.76,10,2022,Monday,False,1396.94,High Sale,0.5098039215686274
+2022-03-17,Store A,T-Shirt,Clothing,1343.76,7.0,Cash,Houston,43.0,Female,9591.85,9406.32,3,2022,Thursday,False,1343.76,High Sale,0.49019607843137253
+2022-11-27,Store D,Football,Sports,1005.6578684210526,6.0,Online Payment,Los Angeles,19.0,Male,2885.1,6033.947210526316,11,2022,Sunday,True,1005.6578684210526,High Sale,0.0196078431372549
+2022-09-23,Store D,Jacket,Clothing,1680.43,9.0,Cash,New York,34.0,Female,12334.6,15123.87,9,2022,Friday,False,1680.43,High Sale,0.3137254901960784
+2022-05-18,Store A,Sneakers,Clothing,67.69,4.972807017543859,Online Payment,New York,69.0,Male,195.3,336.6093070175438,5,2022,Wednesday,False,67.69,Low Sale,1.0
+2022-07-06,Store B,Jacket,Clothing,825.32,2.0,Online Payment,Houston,49.0,Female,1729.06,1650.64,7,2022,Wednesday,False,825.32,High Sale,0.6078431372549019
+2022-10-23,Store D,Headphones,Electronics,877.2,4.972807017543859,Online Payment,Chicago,52.0,Male,3816.24,4362.146315789473,10,2022,Sunday,True,877.1999999999999,High Sale,0.6666666666666666
+2023-02-03,Store A,Smartwatch,Electronics,132.27,3.0,Online Payment,Houston,21.0,Male,355.9,396.81000000000006,2,2023,Friday,False,132.27,Low Sale,0.058823529411764705
+2022-01-14,Store A,Smartphone,Electronics,1005.6578684210526,8.0,Debit Card,Houston,39.0,Male,12761.3,8045.262947368421,1,2022,Friday,False,1005.6578684210526,High Sale,0.4117647058823529
+2022-02-22,Store B,Microwave,Home & Kitchen,698.09,3.0,Online Payment,New York,33.0,Female,2125.49,2094.27,2,2022,Tuesday,False,698.09,High Sale,0.29411764705882354
+2022-04-27,Store B,Jeans,Clothing,1578.29,3.0,Cash,New York,66.0,Male,4621.61,4734.87,4,2022,Wednesday,False,1578.29,High Sale,0.9411764705882353
+2022-03-13,Store B,Milk,Groceries,931.87,2.0,Cash,New York,49.0,Male,1848.78,1863.74,3,2022,Sunday,True,931.87,High Sale,0.6078431372549019
+2023-10-15,Store A,Jeans,Clothing,173.95,1.0,Cash,Houston,52.0,Female,164.09,173.95,10,2023,Sunday,True,173.95,Low Sale,0.6666666666666666
+2023-03-09,Store C,Bread,Groceries,162.47,5.0,Online Payment,Los Angeles,34.0,Male,954.08,812.35,3,2023,Thursday,False,162.47,High Sale,0.3137254901960784
+2022-01-06,Store A,Sneakers,Clothing,1108.98,3.0,Credit Card,Houston,22.0,Female,3125.85,3326.94,1,2022,Thursday,False,1108.98,High Sale,0.0784313725490196
+2022-12-10,Store D,Jacket,Clothing,253.25,5.0,Credit Card,Houston,23.0,Male,1411.28,1266.25,12,2022,Saturday,True,253.25,High Sale,0.09803921568627451
+2022-03-06,Store A,Headphones,Electronics,711.98,3.0,Online Payment,Houston,40.0,Male,2280.52,2135.94,3,2022,Sunday,True,711.98,High Sale,0.43137254901960786
+2022-01-14,Store B,Headphones,Electronics,1032.06,9.0,Credit Card,Houston,34.0,Male,9892.75,9288.539999999999,1,2022,Friday,False,1032.06,High Sale,0.3137254901960784
+2023-08-12,Store A,Microwave,Home & Kitchen,821.32,4.0,Debit Card,Houston,39.0,Female,2859.54,3285.28,8,2023,Saturday,True,821.32,High Sale,0.4117647058823529
+2022-08-11,Store D,Milk,Groceries,1946.9,8.0,Cash,Houston,63.0,Male,18321.25,15575.2,8,2022,Thursday,False,1946.9,High Sale,0.8823529411764706
+2022-03-20,Store C,Basketball,Sports,1779.33,7.0,Online Payment,Chicago,49.0,Male,12547.02,12455.31,3,2022,Sunday,True,1779.33,High Sale,0.6078431372549019
+2022-02-13,Store C,Blender,Home & Kitchen,1630.27,1.0,Online Payment,New York,52.0,Male,1890.63,1630.27,2,2022,Sunday,True,1630.27,High Sale,0.6666666666666666
+2023-05-18,Store A,Jeans,Clothing,1005.6578684210526,7.0,Credit Card,Houston,56.0,Male,7545.79,7039.605078947368,5,2023,Thursday,False,1005.6578684210526,High Sale,0.7450980392156863
+2023-04-01,Store D,Yoga Mat,Sports,1111.54,4.0,Online Payment,New York,45.0,Male,4770.94,4446.16,4,2023,Saturday,True,1111.54,High Sale,0.5294117647058824
+2022-11-06,Store D,Eggs,Groceries,954.72,8.0,Online Payment,New York,50.0,Male,8972.32,7637.76,11,2022,Sunday,True,954.72,High Sale,0.6274509803921569
+2022-08-17,Store C,Jacket,Clothing,407.25,3.0,Debit Card,Chicago,31.0,Male,1057.68,1221.75,8,2022,Wednesday,False,407.25,High Sale,0.2549019607843137
+2023-02-19,Store B,Tennis Racket,Sports,1005.6578684210526,5.0,Credit Card,New York,43.0,Male,7362.66,5028.289342105263,2,2023,Sunday,True,1005.6578684210526,High Sale,0.49019607843137253
+2023-01-20,Store A,Cheese,Groceries,509.45,6.0,Online Payment,Chicago,39.0,Female,3543.01,3056.7,1,2023,Friday,False,509.45,High Sale,0.4117647058823529
+2022-04-24,Store A,Bread,Groceries,1005.6578684210526,4.0,Online Payment,New York,60.0,Female,4612.21,4022.6314736842105,4,2022,Sunday,True,1005.6578684210526,High Sale,0.8235294117647058
+2022-05-24,Store B,Cheese,Groceries,1580.29,5.0,Cash,New York,48.0,Female,7883.81,7901.45,5,2022,Tuesday,False,1580.29,High Sale,0.5882352941176471
+2022-11-03,Store D,Vacuum,Home & Kitchen,52.07,8.0,Cash,Houston,25.0,Female,463.75,416.56,11,2022,Thursday,False,52.07,Low Sale,0.13725490196078433
+2023-11-04,Store C,Jeans,Clothing,258.01,5.0,Online Payment,New York,21.0,Female,1380.67,1290.05,11,2023,Saturday,True,258.01,High Sale,0.058823529411764705
+2022-02-23,Store C,Tennis Racket,Sports,936.12,1.0,Debit Card,Chicago,44.752631578947366,Female,938.34,936.12,2,2022,Wednesday,False,936.12,High Sale,0.5245614035087719
+2022-02-22,Store B,Laptop,Electronics,981.46,6.0,Online Payment,Los Angeles,28.0,Female,5281.17,5888.76,2,2022,Tuesday,False,981.46,High Sale,0.19607843137254902
+2023-10-19,Store B,Smartphone,Electronics,1423.22,6.0,Cash,Los Angeles,51.0,Male,7609.39,8539.32,10,2023,Thursday,False,1423.22,High Sale,0.6470588235294118
+2022-12-15,Store A,Microwave,Home & Kitchen,818.93,9.0,Online Payment,Houston,25.0,Female,6550.7,7370.37,12,2022,Thursday,False,818.93,High Sale,0.13725490196078433
+2022-11-14,Store B,Eggs,Groceries,1226.45,7.0,Debit Card,New York,23.0,Male,9137.42,8585.15,11,2022,Monday,False,1226.45,High Sale,0.09803921568627451
+2023-03-18,Store D,Eggs,Groceries,1915.46,9.0,Cash,Los Angeles,47.0,Female,14966.87,17239.14,3,2023,Saturday,True,1915.46,High Sale,0.5686274509803921
+2022-05-30,Store B,Tennis Racket,Sports,290.85,4.0,Credit Card,Phoenix,33.0,Male,1392.1,1163.4,5,2022,Monday,False,290.85,High Sale,0.29411764705882354
+2022-09-21,Store B,Coffee Maker,Home & Kitchen,1989.32,8.0,Debit Card,Houston,44.752631578947366,Male,14607.14,15914.56,9,2022,Wednesday,False,1989.32,High Sale,0.5245614035087719
+2023-08-13,Store C,Yoga Mat,Sports,143.16,9.0,Cash,Houston,67.0,Male,1304.06,1288.44,8,2023,Sunday,True,143.16,High Sale,0.9607843137254902
+2022-11-04,Store B,T-Shirt,Clothing,535.71,5.0,Online Payment,New York,69.0,Male,2665.95,2678.55,11,2022,Friday,False,535.71,High Sale,1.0
+2022-01-12,Store A,Football,Sports,302.24,5.0,Online Payment,Houston,60.0,Female,1357.7,1511.2,1,2022,Wednesday,False,302.24,High Sale,0.8235294117647058
+2023-04-30,Store D,Headphones,Electronics,1208.41,2.0,Online Payment,New York,43.0,Female,1943.66,2416.82,4,2023,Sunday,True,1208.41,High Sale,0.49019607843137253
+2023-03-26,Store C,Football,Sports,170.08,2.0,Online Payment,New York,50.0,Male,347.18,340.16,3,2023,Sunday,True,170.08,Low Sale,0.6274509803921569
+2022-01-20,Store A,T-Shirt,Clothing,1845.68,7.0,Cash,Chicago,55.0,Male,11823.54,12919.76,1,2022,Thursday,False,1845.68,High Sale,0.7254901960784313
+2022-04-26,Store D,T-Shirt,Clothing,1039.9,8.0,Debit Card,Houston,62.0,Male,6745.48,8319.2,4,2022,Tuesday,False,1039.9,High Sale,0.8627450980392157
+2022-04-02,Store C,Jeans,Clothing,1250.36,5.0,Online Payment,Los Angeles,44.752631578947366,Male,5477.42,6251.799999999999,4,2022,Saturday,True,1250.36,High Sale,0.5245614035087719
+2023-04-26,Store B,Smartphone,Electronics,1084.11,8.0,Credit Card,New York,67.0,Male,9374.16,8672.88,4,2023,Wednesday,False,1084.11,High Sale,0.9607843137254902
+2023-04-26,Store D,Cheese,Groceries,1005.6578684210526,5.0,Cash,Phoenix,23.0,Male,2451.25,5028.289342105263,4,2023,Wednesday,False,1005.6578684210526,High Sale,0.09803921568627451
+2022-11-19,Store B,Eggs,Groceries,444.12,6.0,Online Payment,New York,21.0,Male,2909.06,2664.7200000000003,11,2022,Saturday,True,444.12000000000006,High Sale,0.058823529411764705
+2022-10-01,Store B,Football,Sports,1200.92,2.0,Online Payment,Phoenix,50.0,Female,2289.64,2401.84,10,2022,Saturday,True,1200.92,High Sale,0.6274509803921569
+2023-11-22,Store C,Milk,Groceries,128.77,8.0,Credit Card,Los Angeles,65.0,Female,1060.6,1030.16,11,2023,Wednesday,False,128.77,High Sale,0.9215686274509803
+2022-07-29,Store A,Eggs,Groceries,1983.43,1.0,Online Payment,Chicago,33.0,Male,2328.93,1983.43,7,2022,Friday,False,1983.43,High Sale,0.29411764705882354
+2022-12-23,Store A,Microwave,Home & Kitchen,800.02,6.0,Credit Card,Chicago,48.0,Female,5059.51,4800.12,12,2022,Friday,False,800.02,High Sale,0.5882352941176471
+2023-10-27,Store C,Tennis Racket,Sports,461.61,3.0,Online Payment,Phoenix,51.0,Female,1588.9,1384.83,10,2023,Friday,False,461.60999999999996,High Sale,0.6470588235294118
+2023-04-16,Store A,Blender,Home & Kitchen,1606.69,6.0,Online Payment,Houston,69.0,Female,8714.02,9640.14,4,2023,Sunday,True,1606.6899999999998,High Sale,1.0
+2022-10-10,Store A,Smartphone,Electronics,1353.67,1.0,Cash,Chicago,53.0,Female,1446.83,1353.67,10,2022,Monday,False,1353.67,High Sale,0.6862745098039216
+2023-09-07,Store A,T-Shirt,Clothing,1005.6578684210526,6.0,Online Payment,Houston,48.0,Female,209.83,6033.947210526316,9,2023,Thursday,False,1005.6578684210526,High Sale,0.5882352941176471
+2023-10-04,Store A,Cheese,Groceries,144.79,9.0,Online Payment,Houston,64.0,Female,1385.44,1303.11,10,2023,Wednesday,False,144.79,High Sale,0.9019607843137255
+2022-06-16,Store B,Milk,Groceries,1546.38,4.0,Cash,Chicago,44.752631578947366,Female,5160.35,6185.52,6,2022,Thursday,False,1546.38,High Sale,0.5245614035087719
+2022-12-19,Store B,Smartphone,Electronics,1681.7,1.0,Online Payment,Houston,41.0,Male,1929.43,1681.7,12,2022,Monday,False,1681.7,High Sale,0.45098039215686275
+2023-04-27,Store D,Basketball,Sports,1871.11,7.0,Cash,New York,31.0,Female,15409.97,13097.769999999999,4,2023,Thursday,False,1871.11,High Sale,0.2549019607843137
+2023-02-01,Store A,Jacket,Clothing,1416.32,5.0,Cash,Chicago,22.0,Female,7413.57,7081.599999999999,2,2023,Wednesday,False,1416.32,High Sale,0.0784313725490196
+2023-05-24,Store A,Basketball,Sports,77.14,1.0,Debit Card,Chicago,58.0,Male,68.73,77.14,5,2023,Wednesday,False,77.14,Low Sale,0.7843137254901961
+2022-11-23,Store C,Vacuum,Home & Kitchen,1692.47,5.0,Online Payment,New York,59.0,Female,8189.69,8462.35,11,2022,Wednesday,False,1692.47,High Sale,0.803921568627451
+2022-09-15,Store D,Jacket,Clothing,1665.11,7.0,Debit Card,Phoenix,44.0,Female,10225.06,11655.769999999999,9,2022,Thursday,False,1665.11,High Sale,0.5098039215686274
+2022-12-31,Store D,Jacket,Clothing,955.58,9.0,Debit Card,Los Angeles,34.0,Female,7084.76,8600.220000000001,12,2022,Saturday,True,955.5800000000002,High Sale,0.3137254901960784
+2023-05-05,Store B,T-Shirt,Clothing,182.24,6.0,Credit Card,New York,51.0,Female,1120.22,1093.44,5,2023,Friday,False,182.24,High Sale,0.6470588235294118
+2022-11-05,Store C,Smartwatch,Electronics,311.55,2.0,Debit Card,New York,61.0,Male,688.16,623.1,11,2022,Saturday,True,311.55,High Sale,0.8431372549019608
+2022-01-09,Store D,Laptop,Electronics,1117.96,5.0,Debit Card,Phoenix,55.0,Female,4580.72,5589.8,1,2022,Sunday,True,1117.96,High Sale,0.7254901960784313
+2022-09-28,Store B,Smartwatch,Electronics,927.47,9.0,Debit Card,Phoenix,51.0,Female,8893.22,8347.23,9,2022,Wednesday,False,927.4699999999999,High Sale,0.6470588235294118
+2023-06-16,Store C,Milk,Groceries,503.3,2.0,Cash,New York,31.0,Female,1196.3,1006.6,6,2023,Friday,False,503.3,High Sale,0.2549019607843137
+2023-01-16,Store B,Tennis Racket,Sports,916.43,6.0,Debit Card,Phoenix,19.0,Female,5871.36,5498.58,1,2023,Monday,False,916.43,High Sale,0.0196078431372549
+2022-11-01,Store B,Microwave,Home & Kitchen,773.29,4.0,Cash,New York,33.0,Female,3208.94,3093.16,11,2022,Tuesday,False,773.29,High Sale,0.29411764705882354
+2023-08-30,Store A,Football,Sports,763.06,5.0,Online Payment,New York,18.0,Female,3645.48,3815.2999999999997,8,2023,Wednesday,False,763.06,High Sale,0.0
+2023-06-21,Store C,Jacket,Clothing,806.74,8.0,Cash,Chicago,33.0,Female,7096.64,6453.92,6,2023,Wednesday,False,806.74,High Sale,0.29411764705882354
+2022-07-31,Store A,T-Shirt,Clothing,1094.76,2.0,Debit Card,Phoenix,59.0,Female,1979.92,2189.52,7,2022,Sunday,True,1094.76,High Sale,0.803921568627451
+2022-11-10,Store B,Basketball,Sports,1568.75,3.0,Online Payment,Los Angeles,31.0,Female,3841.72,4706.25,11,2022,Thursday,False,1568.75,High Sale,0.2549019607843137
+2022-10-12,Store B,Cheese,Groceries,659.68,7.0,Cash,New York,43.0,Male,4618.83,4617.759999999999,10,2022,Wednesday,False,659.68,High Sale,0.49019607843137253
+2023-03-02,Store A,Jeans,Clothing,1769.33,7.0,Credit Card,Chicago,39.0,Female,12196.28,12385.31,3,2023,Thursday,False,1769.33,High Sale,0.4117647058823529
+2022-03-31,Store A,Laptop,Electronics,641.36,2.0,Credit Card,Phoenix,67.0,Male,1159.94,1282.72,3,2022,Thursday,False,641.36,High Sale,0.9607843137254902
+2022-05-02,Store D,Football,Sports,380.3,8.0,Credit Card,Phoenix,45.0,Female,2863.94,3042.4,5,2022,Monday,False,380.3,High Sale,0.5294117647058824
+2023-08-18,Store D,Bread,Groceries,1257.85,4.0,Online Payment,New York,66.0,Female,5381.63,5031.4,8,2023,Friday,False,1257.85,High Sale,0.9411764705882353
+2022-05-28,Store D,Headphones,Electronics,1292.12,4.0,Cash,Chicago,44.752631578947366,Male,6079.21,5168.48,5,2022,Saturday,True,1292.12,High Sale,0.5245614035087719
+2022-04-19,Store C,Yoga Mat,Sports,1789.06,7.0,Cash,Chicago,32.0,Male,13670.26,12523.42,4,2022,Tuesday,False,1789.06,High Sale,0.27450980392156865
+2022-09-23,Store C,Football,Sports,1006.8,3.0,Online Payment,Los Angeles,45.0,Male,3519.72,3020.3999999999996,9,2022,Friday,False,1006.7999999999998,High Sale,0.5294117647058824
+2023-11-18,Store C,Cheese,Groceries,1743.84,2.0,Credit Card,Phoenix,53.0,Female,2949.86,3487.68,11,2023,Saturday,True,1743.84,High Sale,0.6862745098039216
+2023-09-03,Store C,Smartphone,Electronics,284.27,3.0,Cash,Houston,40.0,Male,839.04,852.81,9,2023,Sunday,True,284.27,High Sale,0.43137254901960786
+2023-08-25,Store D,Eggs,Groceries,1580.04,8.0,Online Payment,New York,45.0,Male,11610.68,12640.32,8,2023,Friday,False,1580.04,High Sale,0.5294117647058824
+2022-09-16,Store D,Coffee Maker,Home & Kitchen,1704.84,2.0,Online Payment,Phoenix,30.0,Male,2749.6,3409.68,9,2022,Friday,False,1704.84,High Sale,0.23529411764705882
+2022-06-26,Store C,Smartwatch,Electronics,111.7,4.972807017543859,Online Payment,Chicago,45.0,Female,1144.89,555.4625438596491,6,2022,Sunday,True,111.70000000000002,High Sale,0.5294117647058824
+2022-06-14,Store C,Smartphone,Electronics,470.29,8.0,Online Payment,Houston,69.0,Male,3573.11,3762.32,6,2022,Tuesday,False,470.29,High Sale,1.0
+2022-07-04,Store D,Basketball,Sports,745.03,6.0,Online Payment,Phoenix,39.0,Male,4301.66,4470.18,7,2022,Monday,False,745.0300000000001,High Sale,0.4117647058823529
+2023-08-11,Store A,Milk,Groceries,1377.62,1.0,Cash,Phoenix,30.0,Female,1157.82,1377.62,8,2023,Friday,False,1377.62,High Sale,0.23529411764705882
+2022-07-12,Store B,Basketball,Sports,1893.56,3.0,Credit Card,Houston,45.0,Male,4602.37,5680.68,7,2022,Tuesday,False,1893.5600000000002,High Sale,0.5294117647058824
+2022-10-10,Store D,Football,Sports,1134.31,8.0,Debit Card,Chicago,63.0,Female,10541.8,9074.48,10,2022,Monday,False,1134.31,High Sale,0.8823529411764706
+2023-03-25,Store A,Sneakers,Clothing,903.68,1.0,Online Payment,Chicago,65.0,Male,947.97,903.68,3,2023,Saturday,True,903.68,High Sale,0.9215686274509803
+2023-12-15,Store A,Sneakers,Clothing,1885.35,2.0,Debit Card,Chicago,37.0,Female,4346.4,3770.7,12,2023,Friday,False,1885.35,High Sale,0.37254901960784315
+2023-06-22,Store D,Blender,Home & Kitchen,1026.0,1.0,Credit Card,New York,34.0,Female,1164.07,1026.0,6,2023,Thursday,False,1026.0,High Sale,0.3137254901960784
+2023-06-28,Store B,Basketball,Sports,239.7,7.0,Cash,Houston,38.0,Male,1991.42,1677.8999999999999,6,2023,Wednesday,False,239.7,High Sale,0.39215686274509803
+2023-01-10,Store C,Headphones,Electronics,874.17,7.0,Online Payment,Los Angeles,44.0,Female,6922.48,6119.19,1,2023,Tuesday,False,874.17,High Sale,0.5098039215686274
+2022-04-03,Store C,Sneakers,Clothing,1643.67,9.0,Online Payment,Houston,58.0,Female,14704.83,14793.03,4,2022,Sunday,True,1643.67,High Sale,0.7843137254901961
+2022-09-13,Store C,Blender,Home & Kitchen,1606.27,3.0,Online Payment,Chicago,34.0,Female,4241.62,4818.8099999999995,9,2022,Tuesday,False,1606.2699999999998,High Sale,0.3137254901960784
+2022-11-02,Store D,Coffee Maker,Home & Kitchen,1705.1,6.0,Cash,Chicago,34.0,Male,12145.66,10230.599999999999,11,2022,Wednesday,False,1705.0999999999997,High Sale,0.3137254901960784
+2023-10-25,Store B,Smartwatch,Electronics,915.74,8.0,Cash,Los Angeles,58.0,Male,6151.27,7325.92,10,2023,Wednesday,False,915.74,High Sale,0.7843137254901961
+2022-04-13,Store D,Laptop,Electronics,841.45,1.0,Online Payment,Phoenix,20.0,Male,878.92,841.45,4,2022,Wednesday,False,841.45,High Sale,0.0392156862745098
+2022-09-04,Store C,Smartwatch,Electronics,100.19,3.0,Online Payment,Chicago,31.0,Female,331.57,300.57,9,2022,Sunday,True,100.19,Low Sale,0.2549019607843137
+2023-12-26,Store D,Yoga Mat,Sports,652.55,7.0,Cash,Chicago,46.0,Female,4683.76,4567.849999999999,12,2023,Tuesday,False,652.55,High Sale,0.5490196078431373
+2023-01-11,Store A,Blender,Home & Kitchen,835.44,5.0,Debit Card,Phoenix,69.0,Male,3741.21,4177.200000000001,1,2023,Wednesday,False,835.4400000000002,High Sale,1.0
+2023-05-16,Store D,T-Shirt,Clothing,541.64,8.0,Cash,Phoenix,34.0,Female,4217.42,4333.12,5,2023,Tuesday,False,541.64,High Sale,0.3137254901960784
+2022-12-31,Store A,Eggs,Groceries,1560.79,6.0,Credit Card,Chicago,58.0,Male,8553.17,9364.74,12,2022,Saturday,True,1560.79,High Sale,0.7843137254901961
+2022-04-28,Store B,Coffee Maker,Home & Kitchen,1643.41,4.0,Cash,Los Angeles,32.0,Male,6460.57,6573.64,4,2022,Thursday,False,1643.41,High Sale,0.27450980392156865
+2023-09-24,Store A,Football,Sports,1711.05,4.972807017543859,Debit Card,Phoenix,20.0,Male,10949.23,8508.72144736842,9,2023,Sunday,True,1711.05,High Sale,0.0392156862745098
+2023-02-03,Store C,Laptop,Electronics,822.76,7.0,Credit Card,Houston,69.0,Female,5924.89,5759.32,2,2023,Friday,False,822.76,High Sale,1.0
+2022-03-19,Store B,Milk,Groceries,927.76,8.0,Online Payment,Phoenix,40.0,Male,6332.87,7422.08,3,2022,Saturday,True,927.76,High Sale,0.43137254901960786
+2022-12-30,Store D,Coffee Maker,Home & Kitchen,101.48,4.0,Credit Card,New York,51.0,Male,357.11,405.92,12,2022,Friday,False,101.48,Low Sale,0.6470588235294118
+2022-01-12,Store D,Coffee Maker,Home & Kitchen,497.97,9.0,Debit Card,Phoenix,63.0,Female,5148.22,4481.7300000000005,1,2022,Wednesday,False,497.97,High Sale,0.8823529411764706
+2022-01-24,Store D,Yoga Mat,Sports,1887.81,6.0,Online Payment,New York,69.0,Female,12390.49,11326.86,1,2022,Monday,False,1887.8100000000002,High Sale,1.0
+2023-04-22,Store B,Tennis Racket,Sports,1939.32,2.0,Online Payment,Phoenix,48.0,Female,3715.97,3878.64,4,2023,Saturday,True,1939.32,High Sale,0.5882352941176471
+2022-03-25,Store B,Jeans,Clothing,1277.56,5.0,Online Payment,Houston,33.0,Female,7416.12,6387.799999999999,3,2022,Friday,False,1277.56,High Sale,0.29411764705882354
+2023-09-04,Store D,Vacuum,Home & Kitchen,1028.39,6.0,Credit Card,Los Angeles,55.0,Male,6768.35,6170.34,9,2023,Monday,False,1028.39,High Sale,0.7254901960784313
+2022-01-28,Store B,Blender,Home & Kitchen,1447.01,9.0,Online Payment,Houston,51.0,Female,14542.62,13023.09,1,2022,Friday,False,1447.01,High Sale,0.6470588235294118
+2023-04-28,Store A,T-Shirt,Clothing,1005.6578684210526,3.0,Cash,Houston,45.0,Female,870.71,3016.973605263158,4,2023,Friday,False,1005.6578684210526,High Sale,0.5294117647058824
+2022-05-06,Store B,Headphones,Electronics,487.47,1.0,Online Payment,Phoenix,59.0,Male,428.33,487.47,5,2022,Friday,False,487.47,Low Sale,0.803921568627451
+2023-03-10,Store C,Coffee Maker,Home & Kitchen,973.75,8.0,Online Payment,New York,62.0,Male,9277.74,7790.0,3,2023,Friday,False,973.75,High Sale,0.8627450980392157
+2022-09-11,Store A,Sneakers,Clothing,413.07,2.0,Debit Card,Chicago,50.0,Female,912.87,826.14,9,2022,Sunday,True,413.07,High Sale,0.6274509803921569
+2023-02-05,Store A,Laptop,Electronics,1375.6,1.0,Credit Card,New York,27.0,Male,1612.3,1375.6,2,2023,Sunday,True,1375.6,High Sale,0.17647058823529413
+2023-07-21,Store A,Tennis Racket,Sports,1459.08,6.0,Credit Card,New York,20.0,Female,8504.81,8754.48,7,2023,Friday,False,1459.08,High Sale,0.0392156862745098
+2022-05-08,Store B,Tennis Racket,Sports,1005.6578684210526,4.0,Cash,Phoenix,54.0,Male,958.91,4022.6314736842105,5,2022,Sunday,True,1005.6578684210526,High Sale,0.7058823529411765
+2022-07-01,Store A,Sneakers,Clothing,1345.76,3.0,Cash,Phoenix,60.0,Male,3556.17,4037.2799999999997,7,2022,Friday,False,1345.76,High Sale,0.8235294117647058
+2022-03-11,Store A,Blender,Home & Kitchen,1005.6578684210526,4.972807017543859,Cash,Chicago,45.0,Female,13439.18,5000.942505332409,3,2022,Friday,False,1005.6578684210526,High Sale,0.5294117647058824
+2022-05-23,Store B,Vacuum,Home & Kitchen,1900.05,4.972807017543859,Online Payment,Phoenix,41.0,Female,8311.22,9448.58197368421,5,2022,Monday,False,1900.05,High Sale,0.45098039215686275
+2023-01-02,Store A,Bread,Groceries,1368.11,8.0,Cash,Phoenix,53.0,Female,8906.46,10944.88,1,2023,Monday,False,1368.11,High Sale,0.6862745098039216
+2023-07-24,Store D,Cheese,Groceries,1369.31,9.0,Cash,New York,43.0,Female,12825.03,12323.789999999999,7,2023,Monday,False,1369.31,High Sale,0.49019607843137253
+2022-11-26,Store D,Football,Sports,420.76,9.0,Cash,New York,63.0,Female,4362.06,3786.84,11,2022,Saturday,True,420.76,High Sale,0.8823529411764706
+2023-12-04,Store D,Laptop,Electronics,216.33,4.972807017543859,Debit Card,Phoenix,64.0,Male,1628.72,1075.7673421052632,12,2023,Monday,False,216.33,High Sale,0.9019607843137255
+2023-12-04,Store A,Sneakers,Clothing,902.32,3.0,Cash,Chicago,31.0,Male,2563.77,2706.96,12,2023,Monday,False,902.32,High Sale,0.2549019607843137
+2023-08-29,Store B,Smartwatch,Electronics,523.04,5.0,Online Payment,Los Angeles,48.0,Female,2343.29,2615.2,8,2023,Tuesday,False,523.04,High Sale,0.5882352941176471
+2022-03-31,Store B,Vacuum,Home & Kitchen,1028.78,1.0,Credit Card,Los Angeles,45.0,Female,877.83,1028.78,3,2022,Thursday,False,1028.78,High Sale,0.5294117647058824
+2023-10-05,Store C,Bread,Groceries,1247.82,8.0,Credit Card,Chicago,43.0,Male,11324.21,9982.56,10,2023,Thursday,False,1247.82,High Sale,0.49019607843137253
+2023-12-05,Store A,Sneakers,Clothing,1017.98,6.0,Credit Card,Houston,19.0,Male,5040.54,6107.88,12,2023,Tuesday,False,1017.98,High Sale,0.0196078431372549
+2023-11-30,Store B,Jeans,Clothing,1776.94,5.0,Cash,Phoenix,63.0,Male,8117.72,8884.7,11,2023,Thursday,False,1776.94,High Sale,0.8823529411764706
+2022-09-19,Store D,Headphones,Electronics,517.38,8.0,Online Payment,New York,51.0,Female,4465.91,4139.04,9,2022,Monday,False,517.38,High Sale,0.6470588235294118
+2023-01-17,Store A,Sneakers,Clothing,1919.93,8.0,Debit Card,Houston,50.0,Male,18346.83,15359.44,1,2023,Tuesday,False,1919.93,High Sale,0.6274509803921569
+2022-12-06,Store D,Smartphone,Electronics,1400.18,9.0,Online Payment,Houston,44.752631578947366,Male,13835.25,12601.62,12,2022,Tuesday,False,1400.18,High Sale,0.5245614035087719
+2022-03-09,Store B,Headphones,Electronics,779.39,1.0,Debit Card,New York,41.0,Male,731.13,779.39,3,2022,Wednesday,False,779.39,High Sale,0.45098039215686275
+2022-12-11,Store D,Smartwatch,Electronics,258.25,9.0,Online Payment,New York,23.0,Female,2013.8,2324.25,12,2022,Sunday,True,258.25,High Sale,0.09803921568627451
+2023-09-14,Store B,Coffee Maker,Home & Kitchen,703.65,8.0,Online Payment,Los Angeles,27.0,Male,4743.44,5629.2,9,2023,Thursday,False,703.65,High Sale,0.17647058823529413
+2022-11-11,Store D,Cheese,Groceries,1005.6578684210526,1.0,Credit Card,Phoenix,65.0,Male,1826.21,1005.6578684210526,11,2022,Friday,False,1005.6578684210526,High Sale,0.9215686274509803
+2023-05-13,Store B,Coffee Maker,Home & Kitchen,36.76,2.0,Debit Card,Los Angeles,67.0,Male,77.14,73.52,5,2023,Saturday,True,36.76,Low Sale,0.9607843137254902
+2023-07-07,Store D,Sneakers,Clothing,1637.32,5.0,Credit Card,Los Angeles,58.0,Male,7679.76,8186.599999999999,7,2023,Friday,False,1637.32,High Sale,0.7843137254901961
+2023-06-07,Store C,Headphones,Electronics,786.76,6.0,Credit Card,Chicago,65.0,Female,3982.06,4720.5599999999995,6,2023,Wednesday,False,786.7599999999999,High Sale,0.9215686274509803
+2022-03-16,Store D,Coffee Maker,Home & Kitchen,1876.67,4.0,Online Payment,Phoenix,58.0,Female,7892.53,7506.68,3,2022,Wednesday,False,1876.67,High Sale,0.7843137254901961
+2022-02-02,Store C,Smartwatch,Electronics,650.6,3.0,Online Payment,Chicago,51.0,Female,1758.58,1951.8000000000002,2,2022,Wednesday,False,650.6,High Sale,0.6470588235294118
+2023-04-23,Store A,Coffee Maker,Home & Kitchen,423.79,3.0,Cash,Los Angeles,39.0,Male,1379.29,1271.3700000000001,4,2023,Sunday,True,423.79,High Sale,0.4117647058823529
+2023-09-27,Store D,Microwave,Home & Kitchen,1005.6578684210526,9.0,Debit Card,Phoenix,59.0,Male,1938.41,9050.920815789474,9,2023,Wednesday,False,1005.6578684210526,High Sale,0.803921568627451
+2022-04-09,Store D,Yoga Mat,Sports,1206.87,4.0,Online Payment,Los Angeles,40.0,Female,5160.61,4827.48,4,2022,Saturday,True,1206.87,High Sale,0.43137254901960786
+2022-01-11,Store D,Headphones,Electronics,1918.35,8.0,Cash,Phoenix,64.0,Female,15858.72,15346.8,1,2022,Tuesday,False,1918.35,High Sale,0.9019607843137255
+2023-04-07,Store C,Cheese,Groceries,141.56,7.0,Debit Card,Phoenix,64.0,Female,995.8,990.9200000000001,4,2023,Friday,False,141.56,High Sale,0.9019607843137255
+2023-11-09,Store C,Jacket,Clothing,1792.29,8.0,Online Payment,Los Angeles,43.0,Female,12378.58,14338.32,11,2023,Thursday,False,1792.29,High Sale,0.49019607843137253
+2023-08-18,Store B,Laptop,Electronics,225.31,5.0,Cash,Houston,44.0,Female,904.83,1126.55,8,2023,Friday,False,225.31,High Sale,0.5098039215686274
+2022-06-21,Store C,Smartwatch,Electronics,407.45,8.0,Cash,Houston,54.0,Female,3663.63,3259.6,6,2022,Tuesday,False,407.45,High Sale,0.7058823529411765
+2023-01-04,Store A,Milk,Groceries,1229.21,1.0,Cash,Chicago,69.0,Male,1463.76,1229.21,1,2023,Wednesday,False,1229.21,High Sale,1.0
+2023-07-26,Store B,Yoga Mat,Sports,632.13,2.0,Online Payment,Chicago,38.0,Female,1426.91,1264.26,7,2023,Wednesday,False,632.13,High Sale,0.39215686274509803
+2022-09-30,Store B,Jeans,Clothing,591.43,8.0,Online Payment,New York,63.0,Male,5527.72,4731.44,9,2022,Friday,False,591.43,High Sale,0.8823529411764706
+2023-06-12,Store A,Coffee Maker,Home & Kitchen,745.47,6.0,Debit Card,New York,50.0,Female,4423.23,4472.82,6,2023,Monday,False,745.4699999999999,High Sale,0.6274509803921569
+2022-10-11,Store D,Smartwatch,Electronics,472.83,7.0,Debit Card,New York,33.0,Female,2694.97,3309.81,10,2022,Tuesday,False,472.83,High Sale,0.29411764705882354
+2023-12-24,Store C,Laptop,Electronics,1290.08,1.0,Cash,New York,45.0,Female,1217.86,1290.08,12,2023,Sunday,True,1290.08,High Sale,0.5294117647058824
+2023-10-25,Store B,Milk,Groceries,38.27,3.0,Debit Card,Los Angeles,45.0,Female,107.2,114.81,10,2023,Wednesday,False,38.27,Low Sale,0.5294117647058824
+2022-05-29,Store D,Blender,Home & Kitchen,254.84,8.0,Credit Card,Los Angeles,49.0,Male,1723.91,2038.72,5,2022,Sunday,True,254.84,High Sale,0.6078431372549019
+2022-03-23,Store C,Football,Sports,294.21,7.0,Online Payment,Los Angeles,36.0,Female,1810.77,2059.47,3,2022,Wednesday,False,294.21,High Sale,0.35294117647058826
+2022-04-13,Store A,Smartphone,Electronics,1594.1,8.0,Credit Card,Houston,44.752631578947366,Female,13256.07,12752.8,4,2022,Wednesday,False,1594.1,High Sale,0.5245614035087719
+2023-05-06,Store A,Milk,Groceries,625.3,5.0,Credit Card,Los Angeles,44.0,Male,3417.98,3126.5,5,2023,Saturday,True,625.3,High Sale,0.5098039215686274
+2022-01-20,Store B,Coffee Maker,Home & Kitchen,1000.44,6.0,Credit Card,New York,49.0,Male,6404.41,6002.64,1,2022,Thursday,False,1000.44,High Sale,0.6078431372549019
+2022-04-12,Store B,Yoga Mat,Sports,1047.28,8.0,Debit Card,Houston,68.0,Female,8181.26,8378.24,4,2022,Tuesday,False,1047.28,High Sale,0.9803921568627451
+2023-11-16,Store A,Basketball,Sports,1561.79,9.0,Debit Card,New York,62.0,Male,12844.71,14056.11,11,2023,Thursday,False,1561.79,High Sale,0.8627450980392157
+2022-04-18,Store D,Blender,Home & Kitchen,1005.6578684210526,8.0,Credit Card,Chicago,20.0,Male,848.76,8045.262947368421,4,2022,Monday,False,1005.6578684210526,High Sale,0.0392156862745098
+2022-09-18,Store D,Microwave,Home & Kitchen,693.66,9.0,Credit Card,Phoenix,69.0,Female,6083.44,6242.94,9,2022,Sunday,True,693.66,High Sale,1.0
+2022-12-16,Store A,Headphones,Electronics,288.56,1.0,Debit Card,Chicago,60.0,Male,311.05,288.56,12,2022,Friday,False,288.56,Low Sale,0.8235294117647058
+2023-01-12,Store A,Microwave,Home & Kitchen,478.27,6.0,Debit Card,New York,65.0,Female,2554.34,2869.62,1,2023,Thursday,False,478.27,High Sale,0.9215686274509803
+2022-10-04,Store D,Smartwatch,Electronics,1265.13,7.0,Credit Card,Houston,58.0,Female,9532.09,8855.91,10,2022,Tuesday,False,1265.1299999999999,High Sale,0.7843137254901961
+2023-05-08,Store A,Milk,Groceries,104.71,1.0,Online Payment,Los Angeles,67.0,Female,89.51,104.71,5,2023,Monday,False,104.71,Low Sale,0.9607843137254902
+2022-02-27,Store A,Jeans,Clothing,29.25,5.0,Debit Card,Chicago,54.0,Female,119.54,146.25,2,2022,Sunday,True,29.25,Low Sale,0.7058823529411765
+2022-12-30,Store D,Yoga Mat,Sports,40.97,4.0,Cash,Houston,40.0,Female,158.01,163.88,12,2022,Friday,False,40.97,Low Sale,0.43137254901960786
+2022-12-29,Store A,Football,Sports,372.82,5.0,Credit Card,Phoenix,38.0,Female,1941.01,1864.1,12,2022,Thursday,False,372.82,High Sale,0.39215686274509803
+2022-02-28,Store C,Laptop,Electronics,1604.64,8.0,Online Payment,Chicago,28.0,Female,15307.48,12837.12,2,2022,Monday,False,1604.64,High Sale,0.19607843137254902
+2023-10-22,Store D,Basketball,Sports,458.22,8.0,Credit Card,Chicago,20.0,Male,3039.17,3665.76,10,2023,Sunday,True,458.22,High Sale,0.0392156862745098
+2022-12-22,Store C,T-Shirt,Clothing,1489.84,7.0,Online Payment,Chicago,61.0,Male,10152.12,10428.88,12,2022,Thursday,False,1489.84,High Sale,0.8431372549019608
+2023-03-03,Store C,Microwave,Home & Kitchen,1883.22,3.0,Debit Card,Chicago,60.0,Male,6373.78,5649.66,3,2023,Friday,False,1883.22,High Sale,0.8235294117647058
+2022-05-20,Store A,Jacket,Clothing,234.1,6.0,Cash,Chicago,53.0,Male,1450.24,1404.6,5,2022,Friday,False,234.1,High Sale,0.6862745098039216
+2022-09-20,Store D,Vacuum,Home & Kitchen,1391.81,3.0,Online Payment,Los Angeles,58.0,Female,4079.76,4175.43,9,2022,Tuesday,False,1391.8100000000002,High Sale,0.7843137254901961
+2023-05-06,Store C,Blender,Home & Kitchen,1180.48,8.0,Debit Card,New York,29.0,Female,8675.54,9443.84,5,2023,Saturday,True,1180.48,High Sale,0.21568627450980393
+2022-06-05,Store C,Yoga Mat,Sports,610.03,3.0,Credit Card,Houston,50.0,Female,1594.2,1830.09,6,2022,Sunday,True,610.03,High Sale,0.6274509803921569
+2022-11-09,Store A,T-Shirt,Clothing,1910.35,8.0,Online Payment,Los Angeles,51.0,Female,16525.48,15282.8,11,2022,Wednesday,False,1910.35,High Sale,0.6470588235294118
+2023-09-11,Store A,Yoga Mat,Sports,544.43,2.0,Debit Card,Chicago,44.752631578947366,Female,1007.56,1088.86,9,2023,Monday,False,544.43,High Sale,0.5245614035087719
+2023-02-26,Store B,Vacuum,Home & Kitchen,1716.58,8.0,Online Payment,Phoenix,31.0,Male,15044.07,13732.64,2,2023,Sunday,True,1716.58,High Sale,0.2549019607843137
+2023-11-02,Store D,T-Shirt,Clothing,513.91,1.0,Debit Card,New York,20.0,Female,598.57,513.91,11,2023,Thursday,False,513.91,High Sale,0.0392156862745098
+2023-04-11,Store C,Smartphone,Electronics,805.88,2.0,Online Payment,Phoenix,28.0,Male,1375.69,1611.76,4,2023,Tuesday,False,805.88,High Sale,0.19607843137254902
+2022-10-11,Store B,Headphones,Electronics,1276.22,2.0,Online Payment,New York,66.0,Female,2436.4,2552.44,10,2022,Tuesday,False,1276.22,High Sale,0.9411764705882353
+2023-05-25,Store B,Yoga Mat,Sports,441.45,7.0,Online Payment,New York,46.0,Male,2810.79,3090.15,5,2023,Thursday,False,441.45,High Sale,0.5490196078431373
+2022-06-11,Store A,Jacket,Clothing,820.42,7.0,Cash,Los Angeles,24.0,Female,6843.13,5742.94,6,2022,Saturday,True,820.42,High Sale,0.11764705882352941
+2022-08-08,Store C,Microwave,Home & Kitchen,107.7,5.0,Cash,Chicago,19.0,Female,505.13,538.5,8,2022,Monday,False,107.7,High Sale,0.0196078431372549
+2023-05-17,Store C,Coffee Maker,Home & Kitchen,38.81,9.0,Credit Card,Houston,49.0,Female,296.23,349.29,5,2023,Wednesday,False,38.81,Low Sale,0.6078431372549019
+2022-12-01,Store A,Microwave,Home & Kitchen,1396.35,9.0,Cash,New York,40.0,Male,11021.89,12567.15,12,2022,Thursday,False,1396.35,High Sale,0.43137254901960786
+2023-07-07,Store B,Jacket,Clothing,1993.83,9.0,Online Payment,Chicago,29.0,Male,21022.73,17944.47,7,2023,Friday,False,1993.8300000000002,High Sale,0.21568627450980393
+2023-08-03,Store A,Blender,Home & Kitchen,835.24,7.0,Online Payment,New York,26.0,Female,6983.69,5846.68,8,2023,Thursday,False,835.24,High Sale,0.1568627450980392
+2022-01-07,Store C,Cheese,Groceries,1268.32,1.0,Credit Card,New York,36.0,Female,1120.12,1268.32,1,2022,Friday,False,1268.32,High Sale,0.35294117647058826
+2023-05-21,Store D,Bread,Groceries,1528.39,8.0,Online Payment,Chicago,63.0,Male,10340.42,12227.12,5,2023,Sunday,True,1528.39,High Sale,0.8823529411764706
+2023-06-12,Store B,Smartwatch,Electronics,1138.34,5.0,Credit Card,New York,64.0,Female,6025.14,5691.7,6,2023,Monday,False,1138.34,High Sale,0.9019607843137255
+2022-03-09,Store A,Yoga Mat,Sports,1431.67,2.0,Credit Card,Chicago,29.0,Male,2779.85,2863.34,3,2022,Wednesday,False,1431.67,High Sale,0.21568627450980393
+2022-04-08,Store C,Coffee Maker,Home & Kitchen,1591.25,6.0,Cash,Phoenix,59.0,Female,11413.05,9547.5,4,2022,Friday,False,1591.25,High Sale,0.803921568627451
+2023-03-13,Store A,Headphones,Electronics,72.17,3.0,Debit Card,Phoenix,44.752631578947366,Male,204.2,216.51,3,2023,Monday,False,72.17,Low Sale,0.5245614035087719
+2023-01-29,Store C,Coffee Maker,Home & Kitchen,849.82,8.0,Credit Card,Los Angeles,65.0,Female,7632.97,6798.56,1,2023,Sunday,True,849.82,High Sale,0.9215686274509803
+2023-11-01,Store B,Milk,Groceries,999.17,8.0,Online Payment,Chicago,41.0,Female,6583.49,7993.36,11,2023,Wednesday,False,999.17,High Sale,0.45098039215686275
+2023-01-02,Store D,Cheese,Groceries,1108.99,5.0,Debit Card,New York,32.0,Female,4469.48,5544.95,1,2023,Monday,False,1108.99,High Sale,0.27450980392156865
+2023-06-08,Store D,Vacuum,Home & Kitchen,1127.69,8.0,Credit Card,Phoenix,46.0,Female,7791.87,9021.52,6,2023,Thursday,False,1127.69,High Sale,0.5490196078431373
+2022-05-04,Store D,Coffee Maker,Home & Kitchen,748.51,8.0,Cash,Phoenix,35.0,Male,6456.86,5988.08,5,2022,Wednesday,False,748.51,High Sale,0.3333333333333333
+2023-04-15,Store B,Headphones,Electronics,529.03,4.0,Debit Card,Chicago,35.0,Male,2495.21,2116.12,4,2023,Saturday,True,529.03,High Sale,0.3333333333333333
+2022-09-16,Store D,Smartwatch,Electronics,108.39,2.0,Cash,Chicago,27.0,Male,212.81,216.78,9,2022,Friday,False,108.39,Low Sale,0.17647058823529413
+2023-09-13,Store C,T-Shirt,Clothing,517.2,7.0,Credit Card,Phoenix,55.0,Female,4160.36,3620.4000000000005,9,2023,Wednesday,False,517.2,High Sale,0.7254901960784313
+2022-04-26,Store B,Blender,Home & Kitchen,674.57,3.0,Debit Card,Phoenix,39.0,Female,1809.19,2023.71,4,2022,Tuesday,False,674.57,High Sale,0.4117647058823529
+2023-04-27,Store A,Yoga Mat,Sports,1248.55,2.0,Credit Card,Phoenix,34.0,Female,2104.15,2497.1,4,2023,Thursday,False,1248.55,High Sale,0.3137254901960784
+2023-08-03,Store B,Cheese,Groceries,478.31,5.0,Online Payment,Phoenix,25.0,Male,2084.31,2391.55,8,2023,Thursday,False,478.31000000000006,High Sale,0.13725490196078433
+2023-04-26,Store C,Yoga Mat,Sports,1568.39,7.0,Cash,Los Angeles,46.0,Female,11082.38,10978.730000000001,4,2023,Wednesday,False,1568.39,High Sale,0.5490196078431373
+2023-08-10,Store A,Sneakers,Clothing,1292.21,5.0,Cash,New York,36.0,Female,5769.01,6461.05,8,2023,Thursday,False,1292.21,High Sale,0.35294117647058826
+2022-04-10,Store A,Jacket,Clothing,1573.48,4.0,Debit Card,Houston,69.0,Female,6002.78,6293.92,4,2022,Sunday,True,1573.48,High Sale,1.0
+2023-11-20,Store B,Blender,Home & Kitchen,1435.94,9.0,Credit Card,New York,21.0,Male,14462.93,12923.460000000001,11,2023,Monday,False,1435.94,High Sale,0.058823529411764705
+2022-04-13,Store A,Cheese,Groceries,1024.63,2.0,Online Payment,New York,45.0,Male,2331.89,2049.26,4,2022,Wednesday,False,1024.63,High Sale,0.5294117647058824
+2022-01-26,Store D,Cheese,Groceries,1637.51,6.0,Credit Card,New York,48.0,Female,8581.46,9825.06,1,2022,Wednesday,False,1637.51,High Sale,0.5882352941176471
+2022-10-19,Store B,Blender,Home & Kitchen,1005.6578684210526,1.0,Debit Card,Houston,25.0,Male,1381.38,1005.6578684210526,10,2022,Wednesday,False,1005.6578684210526,High Sale,0.13725490196078433
+2023-01-20,Store A,Basketball,Sports,1163.03,8.0,Credit Card,Houston,51.0,Female,11164.02,9304.24,1,2023,Friday,False,1163.03,High Sale,0.6470588235294118
+2023-12-11,Store A,Sneakers,Clothing,1023.94,9.0,Credit Card,Los Angeles,59.0,Male,9159.54,9215.460000000001,12,2023,Monday,False,1023.94,High Sale,0.803921568627451
+2022-03-30,Store D,Basketball,Sports,1150.7,3.0,Debit Card,New York,44.752631578947366,Male,4131.16,3452.1000000000004,3,2022,Wednesday,False,1150.7,High Sale,0.5245614035087719
+2023-06-11,Store D,Bread,Groceries,471.21,5.0,Cash,Los Angeles,41.0,Male,2106.95,2356.0499999999997,6,2023,Sunday,True,471.2099999999999,High Sale,0.45098039215686275
+2022-12-14,Store C,Headphones,Electronics,394.04,5.0,Cash,Chicago,41.0,Male,2179.33,1970.2,12,2022,Wednesday,False,394.04,High Sale,0.45098039215686275
+2022-09-28,Store D,Bread,Groceries,1005.6578684210526,3.0,Online Payment,Chicago,29.0,Male,215.25,3016.973605263158,9,2022,Wednesday,False,1005.6578684210526,High Sale,0.21568627450980393
+2022-07-07,Store A,Sneakers,Clothing,1589.42,4.0,Online Payment,Los Angeles,46.0,Male,6109.29,6357.68,7,2022,Thursday,False,1589.42,High Sale,0.5490196078431373
+2023-01-16,Store B,Jeans,Clothing,1624.67,4.0,Credit Card,Houston,26.0,Female,6886.99,6498.68,1,2023,Monday,False,1624.67,High Sale,0.1568627450980392
+2023-01-18,Store D,Vacuum,Home & Kitchen,725.63,5.0,Credit Card,Chicago,20.0,Male,3628.2,3628.15,1,2023,Wednesday,False,725.63,High Sale,0.0392156862745098
+2023-03-17,Store A,Smartwatch,Electronics,695.11,2.0,Debit Card,New York,32.0,Female,1340.78,1390.22,3,2023,Friday,False,695.11,High Sale,0.27450980392156865
+2022-07-07,Store D,Sneakers,Clothing,456.43,3.0,Online Payment,Chicago,58.0,Male,1341.97,1369.29,7,2022,Thursday,False,456.43,High Sale,0.7843137254901961
+2022-12-27,Store A,Yoga Mat,Sports,864.62,4.0,Online Payment,Los Angeles,37.0,Male,3580.06,3458.48,12,2022,Tuesday,False,864.62,High Sale,0.37254901960784315
+2022-11-17,Store B,Cheese,Groceries,1347.33,4.972807017543859,Debit Card,Phoenix,48.0,Male,4687.95,6700.012078947368,11,2022,Thursday,False,1347.33,High Sale,0.5882352941176471
+2023-03-21,Store D,Coffee Maker,Home & Kitchen,1871.97,3.0,Online Payment,Phoenix,31.0,Male,6252.76,5615.91,3,2023,Tuesday,False,1871.97,High Sale,0.2549019607843137
+2023-06-04,Store B,T-Shirt,Clothing,1726.45,7.0,Online Payment,Chicago,66.0,Male,13136.91,12085.15,6,2023,Sunday,True,1726.45,High Sale,0.9411764705882353
+2022-03-20,Store C,Laptop,Electronics,1759.77,9.0,Debit Card,Phoenix,66.0,Female,16219.19,15837.93,3,2022,Sunday,True,1759.77,High Sale,0.9411764705882353
+2023-05-09,Store D,Yoga Mat,Sports,1968.88,2.0,Cash,Phoenix,44.752631578947366,Female,3579.12,3937.76,5,2023,Tuesday,False,1968.88,High Sale,0.5245614035087719
+2023-07-08,Store C,Basketball,Sports,881.48,3.0,Cash,Phoenix,69.0,Male,2148.8,2644.44,7,2023,Saturday,True,881.48,High Sale,1.0
+2022-06-12,Store C,Milk,Groceries,979.64,2.0,Debit Card,Phoenix,22.0,Female,1981.37,1959.28,6,2022,Sunday,True,979.64,High Sale,0.0784313725490196
+2023-03-03,Store B,Yoga Mat,Sports,98.71,2.0,Online Payment,Chicago,45.0,Male,211.03,197.42,3,2023,Friday,False,98.71,Low Sale,0.5294117647058824
+2023-01-02,Store B,Yoga Mat,Sports,521.13,9.0,Cash,Chicago,45.0,Female,4574.58,4690.17,1,2023,Monday,False,521.13,High Sale,0.5294117647058824
+2023-08-24,Store D,Yoga Mat,Sports,1005.6578684210526,5.0,Online Payment,Los Angeles,22.0,Male,6976.06,5028.289342105263,8,2023,Thursday,False,1005.6578684210526,High Sale,0.0784313725490196
+2022-11-04,Store D,Basketball,Sports,1410.84,7.0,Credit Card,Phoenix,44.752631578947366,Female,8542.17,9875.88,11,2022,Friday,False,1410.84,High Sale,0.5245614035087719
+2022-07-14,Store B,Bread,Groceries,1301.98,4.972807017543859,Debit Card,Phoenix,43.0,Male,9521.96,6474.495280701754,7,2022,Thursday,False,1301.98,High Sale,0.49019607843137253
+2023-08-08,Store A,Microwave,Home & Kitchen,185.51,9.0,Cash,New York,55.0,Female,1408.54,1669.59,8,2023,Tuesday,False,185.51,High Sale,0.7254901960784313
+2022-02-11,Store C,Yoga Mat,Sports,1885.03,9.0,Credit Card,Phoenix,53.0,Male,13668.56,16965.27,2,2022,Friday,False,1885.03,High Sale,0.6862745098039216
+2022-10-03,Store B,Basketball,Sports,756.18,1.0,Online Payment,Los Angeles,32.0,Male,650.93,756.18,10,2022,Monday,False,756.18,High Sale,0.27450980392156865
+2023-06-20,Store A,Microwave,Home & Kitchen,1354.55,2.0,Debit Card,Chicago,36.0,Female,2819.79,2709.1,6,2023,Tuesday,False,1354.55,High Sale,0.35294117647058826
+2022-06-07,Store A,Cheese,Groceries,125.15,7.0,Online Payment,Houston,40.0,Female,1049.08,876.0500000000001,6,2022,Tuesday,False,125.15,High Sale,0.43137254901960786
+2022-04-24,Store B,Vacuum,Home & Kitchen,1257.35,7.0,Debit Card,Houston,43.0,Female,9795.75,8801.449999999999,4,2022,Sunday,True,1257.35,High Sale,0.49019607843137253
+2022-08-25,Store D,Jeans,Clothing,112.0,1.0,Online Payment,Chicago,61.0,Male,110.9,112.0,8,2022,Thursday,False,112.0,Low Sale,0.8431372549019608
+2022-08-27,Store A,Blender,Home & Kitchen,739.66,8.0,Debit Card,New York,41.0,Male,5469.26,5917.28,8,2022,Saturday,True,739.66,High Sale,0.45098039215686275
+2022-02-23,Store B,Tennis Racket,Sports,1747.87,3.0,Cash,Chicago,64.0,Female,6064.38,5243.61,2,2022,Wednesday,False,1747.87,High Sale,0.9019607843137255
+2023-10-23,Store A,Sneakers,Clothing,1035.81,3.0,Cash,New York,64.0,Male,2837.08,3107.43,10,2023,Monday,False,1035.81,High Sale,0.9019607843137255
+2022-03-20,Store D,Basketball,Sports,1547.5,6.0,Cash,Phoenix,21.0,Female,7464.81,9285.0,3,2022,Sunday,True,1547.5,High Sale,0.058823529411764705
+2023-07-05,Store B,Smartwatch,Electronics,1864.98,6.0,Online Payment,Chicago,44.752631578947366,Male,9541.18,11189.880000000001,7,2023,Wednesday,False,1864.9800000000002,High Sale,0.5245614035087719
+2023-06-02,Store B,Jeans,Clothing,715.14,7.0,Credit Card,Los Angeles,38.0,Male,5656.37,5005.98,6,2023,Friday,False,715.14,High Sale,0.39215686274509803
+2023-11-10,Store D,T-Shirt,Clothing,1025.8,5.0,Debit Card,Los Angeles,18.0,Male,5428.0,5129.0,11,2023,Friday,False,1025.8,High Sale,0.0
+2023-12-05,Store A,Cheese,Groceries,1589.01,1.0,Online Payment,Los Angeles,37.0,Male,1399.2,1589.01,12,2023,Tuesday,False,1589.01,High Sale,0.37254901960784315
+2022-03-25,Store D,Eggs,Groceries,1946.29,9.0,Debit Card,Chicago,40.0,Female,20794.05,17516.61,3,2022,Friday,False,1946.29,High Sale,0.43137254901960786
+2022-09-04,Store D,Jeans,Clothing,1489.09,4.972807017543859,Credit Card,New York,63.0,Male,5926.3,7404.957201754385,9,2022,Sunday,True,1489.09,High Sale,0.8823529411764706
+2023-03-01,Store D,Vacuum,Home & Kitchen,271.02,2.0,Credit Card,Houston,29.0,Female,594.59,542.04,3,2023,Wednesday,False,271.02,High Sale,0.21568627450980393
+2023-12-11,Store D,Jeans,Clothing,1038.57,3.0,Online Payment,Phoenix,63.0,Male,3664.92,3115.71,12,2023,Monday,False,1038.57,High Sale,0.8823529411764706
+2023-09-12,Store D,Football,Sports,945.22,3.0,Online Payment,Chicago,44.752631578947366,Female,2303.82,2835.66,9,2023,Tuesday,False,945.2199999999999,High Sale,0.5245614035087719
+2023-07-02,Store A,T-Shirt,Clothing,747.18,7.0,Credit Card,Chicago,49.0,Female,5398.77,5230.259999999999,7,2023,Sunday,True,747.18,High Sale,0.6078431372549019
+2022-06-22,Store C,Smartwatch,Electronics,816.76,8.0,Online Payment,Chicago,63.0,Female,6244.99,6534.08,6,2022,Wednesday,False,816.76,High Sale,0.8823529411764706
+2023-01-07,Store C,Cheese,Groceries,1868.06,3.0,Debit Card,Chicago,48.0,Male,6363.78,5604.18,1,2023,Saturday,True,1868.0600000000002,High Sale,0.5882352941176471
+2022-05-21,Store C,Milk,Groceries,847.66,6.0,Debit Card,New York,54.0,Male,4836.38,5085.96,5,2022,Saturday,True,847.66,High Sale,0.7058823529411765
+2023-12-16,Store B,Jeans,Clothing,116.2,5.0,Online Payment,Los Angeles,44.752631578947366,Female,548.56,581.0,12,2023,Saturday,True,116.2,High Sale,0.5245614035087719
+2023-04-02,Store D,Smartphone,Electronics,324.93,5.0,Credit Card,Houston,69.0,Male,1566.87,1624.65,4,2023,Sunday,True,324.93,High Sale,1.0
+2023-06-08,Store C,Coffee Maker,Home & Kitchen,416.64,2.0,Credit Card,Phoenix,44.0,Female,709.54,833.28,6,2023,Thursday,False,416.64,High Sale,0.5098039215686274
+2022-07-26,Store D,Basketball,Sports,524.27,1.0,Online Payment,Houston,44.0,Male,602.75,524.27,7,2022,Tuesday,False,524.27,High Sale,0.5098039215686274
+2023-01-22,Store C,T-Shirt,Clothing,1235.48,1.0,Credit Card,Chicago,25.0,Female,1113.59,1235.48,1,2023,Sunday,True,1235.48,High Sale,0.13725490196078433
+2023-03-21,Store D,Blender,Home & Kitchen,1748.08,6.0,Credit Card,Chicago,60.0,Female,10184.74,10488.48,3,2023,Tuesday,False,1748.08,High Sale,0.8235294117647058
+2022-07-09,Store C,Milk,Groceries,803.44,1.0,Credit Card,Chicago,44.752631578947366,Female,669.39,803.44,7,2022,Saturday,True,803.44,High Sale,0.5245614035087719
+2023-06-30,Store D,Microwave,Home & Kitchen,671.42,4.0,Debit Card,Los Angeles,28.0,Male,3199.54,2685.68,6,2023,Friday,False,671.42,High Sale,0.19607843137254902
+2023-01-25,Store C,Basketball,Sports,497.41,9.0,Credit Card,Chicago,18.0,Female,3729.47,4476.6900000000005,1,2023,Wednesday,False,497.4100000000001,High Sale,0.0
+2022-08-04,Store A,Headphones,Electronics,618.87,2.0,Cash,Houston,50.0,Female,1026.34,1237.74,8,2022,Thursday,False,618.87,High Sale,0.6274509803921569
+2023-06-05,Store A,Laptop,Electronics,18.93,3.0,Debit Card,Los Angeles,37.0,Female,48.2,56.79,6,2023,Monday,False,18.93,Low Sale,0.37254901960784315
+2022-03-12,Store D,Eggs,Groceries,969.05,7.0,Online Payment,Chicago,18.0,Male,7474.08,6783.349999999999,3,2022,Saturday,True,969.05,High Sale,0.0
+2023-12-21,Store C,Smartphone,Electronics,1495.9,5.0,Cash,Phoenix,62.0,Female,7739.04,7479.5,12,2023,Thursday,False,1495.9,High Sale,0.8627450980392157
+2023-03-23,Store C,Basketball,Sports,1107.26,8.0,Cash,Phoenix,50.0,Female,8730.28,8858.08,3,2023,Thursday,False,1107.26,High Sale,0.6274509803921569
+2023-10-20,Store C,Bread,Groceries,292.9,8.0,Online Payment,Phoenix,47.0,Male,1901.55,2343.2,10,2023,Friday,False,292.9,High Sale,0.5686274509803921
+2023-01-26,Store B,Headphones,Electronics,411.14,5.0,Online Payment,Chicago,68.0,Male,1894.49,2055.7,1,2023,Thursday,False,411.14,High Sale,0.9803921568627451
+2022-05-15,Store C,Football,Sports,1443.28,1.0,Cash,Los Angeles,39.0,Female,1467.84,1443.28,5,2022,Sunday,True,1443.28,High Sale,0.4117647058823529
+2022-09-21,Store B,Microwave,Home & Kitchen,203.39,8.0,Online Payment,New York,60.0,Male,1771.78,1627.12,9,2022,Wednesday,False,203.39,High Sale,0.8235294117647058
+2023-10-16,Store D,Vacuum,Home & Kitchen,1807.7,1.0,Debit Card,Houston,44.752631578947366,Male,2000.09,1807.7,10,2023,Monday,False,1807.7,High Sale,0.5245614035087719
+2022-01-12,Store C,Jacket,Clothing,578.83,5.0,Credit Card,Chicago,50.0,Female,2723.93,2894.15,1,2022,Wednesday,False,578.83,High Sale,0.6274509803921569
+2022-09-08,Store D,Smartwatch,Electronics,228.28,2.0,Online Payment,Chicago,54.0,Female,545.44,456.56,9,2022,Thursday,False,228.28,Low Sale,0.7058823529411765
+2023-09-18,Store A,Smartwatch,Electronics,1059.77,7.0,Credit Card,Phoenix,54.0,Male,8379.06,7418.389999999999,9,2023,Monday,False,1059.77,High Sale,0.7058823529411765
+2023-08-21,Store C,Smartphone,Electronics,1785.14,7.0,Online Payment,Houston,65.0,Male,12652.51,12495.980000000001,8,2023,Monday,False,1785.14,High Sale,0.9215686274509803
+2023-12-13,Store B,Smartwatch,Electronics,1119.74,9.0,Debit Card,Los Angeles,27.0,Male,11229.11,10077.66,12,2023,Wednesday,False,1119.74,High Sale,0.17647058823529413
+2022-11-20,Store C,Milk,Groceries,1695.31,1.0,Cash,Los Angeles,69.0,Female,1486.17,1695.31,11,2022,Sunday,True,1695.31,High Sale,1.0
+2022-01-29,Store A,Headphones,Electronics,481.8,6.0,Online Payment,New York,58.0,Female,2360.7,2890.8,1,2022,Saturday,True,481.8,High Sale,0.7843137254901961
+2022-10-03,Store C,Blender,Home & Kitchen,115.17,8.0,Online Payment,New York,54.0,Male,774.3,921.36,10,2022,Monday,False,115.17,High Sale,0.7058823529411765
+2023-03-27,Store D,Vacuum,Home & Kitchen,441.33,6.0,Credit Card,Los Angeles,55.0,Male,2992.97,2647.98,3,2023,Monday,False,441.33,High Sale,0.7254901960784313
+2022-04-24,Store D,Sneakers,Clothing,626.75,6.0,Cash,Phoenix,65.0,Male,4409.53,3760.5,4,2022,Sunday,True,626.75,High Sale,0.9215686274509803
+2022-07-25,Store D,Jeans,Clothing,807.51,8.0,Cash,Chicago,25.0,Male,6929.82,6460.08,7,2022,Monday,False,807.51,High Sale,0.13725490196078433
+2022-08-26,Store D,Headphones,Electronics,1020.37,4.0,Credit Card,Los Angeles,22.0,Female,4158.71,4081.48,8,2022,Friday,False,1020.37,High Sale,0.0784313725490196
+2022-09-03,Store A,Headphones,Electronics,1725.67,6.0,Online Payment,Houston,23.0,Male,9676.14,10354.02,9,2022,Saturday,True,1725.67,High Sale,0.09803921568627451
+2023-02-22,Store A,Laptop,Electronics,1586.95,7.0,Debit Card,Houston,29.0,Female,10116.99,11108.65,2,2023,Wednesday,False,1586.95,High Sale,0.21568627450980393
+2023-09-16,Store A,Sneakers,Clothing,1476.03,8.0,Cash,Houston,46.0,Female,13275.7,11808.24,9,2023,Saturday,True,1476.03,High Sale,0.5490196078431373
+2022-02-02,Store A,Tennis Racket,Sports,131.8,7.0,Cash,New York,44.752631578947366,Male,984.91,922.6000000000001,2,2022,Wednesday,False,131.8,High Sale,0.5245614035087719
+2023-12-17,Store B,Coffee Maker,Home & Kitchen,1203.89,9.0,Cash,Phoenix,45.0,Male,10948.05,10835.01,12,2023,Sunday,True,1203.89,High Sale,0.5294117647058824
+2023-06-01,Store B,Basketball,Sports,1562.62,9.0,Online Payment,Houston,48.0,Female,11578.06,14063.579999999998,6,2023,Thursday,False,1562.62,High Sale,0.5882352941176471
+2022-03-29,Store B,Coffee Maker,Home & Kitchen,1854.59,1.0,Cash,Houston,67.0,Female,2050.76,1854.59,3,2022,Tuesday,False,1854.59,High Sale,0.9607843137254902
+2023-08-04,Store B,Eggs,Groceries,1717.37,2.0,Debit Card,Los Angeles,27.0,Female,3392.18,3434.74,8,2023,Friday,False,1717.37,High Sale,0.17647058823529413
+2022-11-16,Store C,Basketball,Sports,1628.38,7.0,Debit Card,Phoenix,58.0,Male,12076.95,11398.66,11,2022,Wednesday,False,1628.3799999999999,High Sale,0.7843137254901961
+2022-04-23,Store A,Milk,Groceries,1121.89,8.0,Cash,Chicago,41.0,Male,8112.8,8975.12,4,2022,Saturday,True,1121.89,High Sale,0.45098039215686275
+2022-10-14,Store A,Tennis Racket,Sports,1748.41,8.0,Cash,Phoenix,24.0,Male,12592.64,13987.28,10,2022,Friday,False,1748.41,High Sale,0.11764705882352941
+2023-11-20,Store C,Smartphone,Electronics,1677.47,2.0,Debit Card,Los Angeles,38.0,Male,2733.37,3354.94,11,2023,Monday,False,1677.47,High Sale,0.39215686274509803
+2023-11-16,Store C,Coffee Maker,Home & Kitchen,1005.6578684210526,4.972807017543859,Online Payment,Chicago,29.0,Male,546.87,5000.942505332409,11,2023,Thursday,False,1005.6578684210526,High Sale,0.21568627450980393
+2023-09-02,Store B,Milk,Groceries,1208.57,7.0,Online Payment,Phoenix,57.0,Female,9040.83,8459.99,9,2023,Saturday,True,1208.57,High Sale,0.7647058823529411
+2023-07-10,Store A,Bread,Groceries,835.94,7.0,Cash,Los Angeles,50.0,Female,6778.68,5851.58,7,2023,Monday,False,835.9399999999999,High Sale,0.6274509803921569
+2023-02-11,Store A,Laptop,Electronics,1682.2,6.0,Cash,Phoenix,20.0,Male,10263.72,10093.2,2,2023,Saturday,True,1682.2,High Sale,0.0392156862745098
+2023-01-01,Store A,Football,Sports,1005.6578684210526,8.0,Online Payment,Chicago,44.0,Male,3320.03,8045.262947368421,1,2023,Sunday,True,1005.6578684210526,High Sale,0.5098039215686274
+2022-09-18,Store A,Football,Sports,1171.94,7.0,Cash,Chicago,20.0,Female,7393.72,8203.58,9,2022,Sunday,True,1171.94,High Sale,0.0392156862745098
+2022-11-08,Store A,Smartwatch,Electronics,1108.99,9.0,Cash,New York,69.0,Female,9409.55,9980.91,11,2022,Tuesday,False,1108.99,High Sale,1.0
+2022-08-23,Store C,Cheese,Groceries,350.18,4.972807017543859,Online Payment,Phoenix,21.0,Female,2078.21,1741.3775614035087,8,2022,Tuesday,False,350.18,High Sale,0.058823529411764705
+2023-03-25,Store C,Smartphone,Electronics,889.33,8.0,Cash,New York,60.0,Female,5810.31,7114.64,3,2023,Saturday,True,889.33,High Sale,0.8235294117647058
+2023-10-21,Store B,Basketball,Sports,1785.58,6.0,Cash,Chicago,37.0,Female,11172.4,10713.48,10,2023,Saturday,True,1785.58,High Sale,0.37254901960784315
+2023-01-11,Store A,Microwave,Home & Kitchen,153.9,7.0,Debit Card,Phoenix,43.0,Male,1062.73,1077.3,1,2023,Wednesday,False,153.9,High Sale,0.49019607843137253
+2022-02-09,Store A,Jacket,Clothing,1133.64,1.0,Debit Card,New York,57.0,Male,1305.33,1133.64,2,2022,Wednesday,False,1133.64,High Sale,0.7647058823529411
+2023-10-27,Store B,Smartwatch,Electronics,558.14,5.0,Debit Card,Chicago,66.0,Male,3335.13,2790.7,10,2023,Friday,False,558.14,High Sale,0.9411764705882353
+2023-03-05,Store A,Bread,Groceries,1093.25,8.0,Credit Card,Phoenix,19.0,Male,8899.84,8746.0,3,2023,Sunday,True,1093.25,High Sale,0.0196078431372549
+2022-10-15,Store C,Coffee Maker,Home & Kitchen,490.72,8.0,Debit Card,Chicago,26.0,Female,3573.93,3925.76,10,2022,Saturday,True,490.72,High Sale,0.1568627450980392
+2023-04-16,Store C,Eggs,Groceries,95.67,8.0,Credit Card,Los Angeles,25.0,Male,733.07,765.36,4,2023,Sunday,True,95.67,High Sale,0.13725490196078433
+2023-08-22,Store B,Bread,Groceries,654.74,6.0,Online Payment,Chicago,39.0,Male,4277.39,3928.44,8,2023,Tuesday,False,654.74,High Sale,0.4117647058823529
+2023-10-26,Store A,Smartphone,Electronics,1355.95,3.0,Debit Card,Chicago,68.0,Male,4301.0,4067.8500000000004,10,2023,Thursday,False,1355.95,High Sale,0.9803921568627451
+2022-10-06,Store B,Eggs,Groceries,1901.88,7.0,Debit Card,New York,50.0,Female,12039.99,13313.16,10,2022,Thursday,False,1901.8799999999999,High Sale,0.6274509803921569
+2022-11-24,Store A,Tennis Racket,Sports,1040.57,6.0,Online Payment,Phoenix,42.0,Female,7277.92,6243.42,11,2022,Thursday,False,1040.57,High Sale,0.47058823529411764
+2022-11-24,Store A,Bread,Groceries,419.04,7.0,Online Payment,Phoenix,33.0,Male,2354.17,2933.28,11,2022,Thursday,False,419.04,High Sale,0.29411764705882354
+2023-10-19,Store D,Cheese,Groceries,1894.76,4.972807017543859,Cash,Phoenix,48.0,Female,17679.63,9422.275824561402,10,2023,Thursday,False,1894.76,High Sale,0.5882352941176471
+2022-12-13,Store C,Jacket,Clothing,1488.47,1.0,Online Payment,Chicago,39.0,Male,1350.91,1488.47,12,2022,Tuesday,False,1488.47,High Sale,0.4117647058823529
+2022-10-14,Store D,Laptop,Electronics,347.8,9.0,Online Payment,New York,69.0,Female,2772.1,3130.2000000000003,10,2022,Friday,False,347.8,High Sale,1.0
+2023-09-14,Store A,Bread,Groceries,376.71,7.0,Debit Card,New York,68.0,Female,3080.87,2636.97,9,2023,Thursday,False,376.71,High Sale,0.9803921568627451
+2022-02-06,Store C,T-Shirt,Clothing,481.0,7.0,Online Payment,Houston,58.0,Female,3704.87,3367.0,2,2022,Sunday,True,481.0,High Sale,0.7843137254901961
+2023-04-23,Store D,Laptop,Electronics,1000.88,2.0,Debit Card,Los Angeles,55.0,Male,1777.83,2001.76,4,2023,Sunday,True,1000.88,High Sale,0.7254901960784313
+2022-08-03,Store C,Smartphone,Electronics,839.58,6.0,Cash,New York,41.0,Male,5241.2,5037.4800000000005,8,2022,Wednesday,False,839.58,High Sale,0.45098039215686275
+2023-08-17,Store C,Blender,Home & Kitchen,189.11,4.972807017543859,Debit Card,Houston,68.0,Male,1664.88,940.4075350877193,8,2023,Thursday,False,189.11,High Sale,0.9803921568627451
+2022-11-17,Store B,Jacket,Clothing,1223.49,3.0,Online Payment,New York,34.0,Female,4038.65,3670.4700000000003,11,2022,Thursday,False,1223.49,High Sale,0.3137254901960784
+2023-09-05,Store B,Sneakers,Clothing,187.71,1.0,Online Payment,Phoenix,66.0,Female,160.44,187.71,9,2023,Tuesday,False,187.71,Low Sale,0.9411764705882353
+2023-03-03,Store D,Smartwatch,Electronics,980.25,6.0,Debit Card,Los Angeles,62.0,Male,5033.74,5881.5,3,2023,Friday,False,980.25,High Sale,0.8627450980392157
+2023-11-24,Store C,Basketball,Sports,1824.11,3.0,Debit Card,New York,47.0,Male,4783.82,5472.33,11,2023,Friday,False,1824.11,High Sale,0.5686274509803921
+2023-06-12,Store C,Milk,Groceries,1365.09,1.0,Cash,Houston,33.0,Female,1365.43,1365.09,6,2023,Monday,False,1365.09,High Sale,0.29411764705882354
+2023-03-09,Store B,Basketball,Sports,1574.51,4.0,Debit Card,Houston,32.0,Male,6871.25,6298.04,3,2023,Thursday,False,1574.51,High Sale,0.27450980392156865
+2022-08-01,Store A,Milk,Groceries,1087.23,8.0,Credit Card,Los Angeles,48.0,Male,9258.03,8697.84,8,2022,Monday,False,1087.23,High Sale,0.5882352941176471
+2023-12-20,Store D,T-Shirt,Clothing,1005.6578684210526,8.0,Credit Card,Chicago,40.0,Male,8550.73,8045.262947368421,12,2023,Wednesday,False,1005.6578684210526,High Sale,0.43137254901960786
+2022-07-20,Store C,Smartwatch,Electronics,1169.51,5.0,Debit Card,Los Angeles,49.0,Male,5896.84,5847.55,7,2022,Wednesday,False,1169.51,High Sale,0.6078431372549019
+2023-01-23,Store A,Bread,Groceries,652.07,1.0,Cash,Los Angeles,39.0,Male,711.64,652.07,1,2023,Monday,False,652.07,High Sale,0.4117647058823529
+2023-06-09,Store D,Eggs,Groceries,761.29,8.0,Debit Card,New York,31.0,Female,6914.38,6090.32,6,2023,Friday,False,761.29,High Sale,0.2549019607843137
+2022-11-29,Store A,Basketball,Sports,1608.61,4.0,Credit Card,Houston,46.0,Male,7714.08,6434.44,11,2022,Tuesday,False,1608.61,High Sale,0.5490196078431373
+2022-03-16,Store D,Eggs,Groceries,1861.63,7.0,Credit Card,Houston,58.0,Male,12792.59,13031.41,3,2022,Wednesday,False,1861.6299999999999,High Sale,0.7843137254901961
+2022-06-11,Store C,Cheese,Groceries,747.23,2.0,Credit Card,Houston,44.752631578947366,Female,1274.12,1494.46,6,2022,Saturday,True,747.23,High Sale,0.5245614035087719
+2022-09-25,Store A,Eggs,Groceries,1065.3,1.0,Debit Card,Phoenix,62.0,Female,1021.32,1065.3,9,2022,Sunday,True,1065.3,High Sale,0.8627450980392157
+2023-05-31,Store D,Blender,Home & Kitchen,1702.38,8.0,Debit Card,Los Angeles,68.0,Male,15780.47,13619.04,5,2023,Wednesday,False,1702.38,High Sale,0.9803921568627451
+2022-07-14,Store D,Microwave,Home & Kitchen,511.0,5.0,Online Payment,Chicago,31.0,Female,2720.39,2555.0,7,2022,Thursday,False,511.0,High Sale,0.2549019607843137
+2022-02-17,Store D,Basketball,Sports,126.85,4.0,Cash,Los Angeles,69.0,Female,569.55,507.4,2,2022,Thursday,False,126.85,High Sale,1.0
+2023-06-01,Store A,Smartphone,Electronics,1589.45,4.972807017543859,Online Payment,Chicago,23.0,Female,6273.32,7904.028114035087,6,2023,Thursday,False,1589.45,High Sale,0.09803921568627451
+2022-06-13,Store B,T-Shirt,Clothing,829.28,5.0,Debit Card,Chicago,21.0,Male,3433.4,4146.4,6,2022,Monday,False,829.28,High Sale,0.058823529411764705
+2022-12-10,Store B,Bread,Groceries,1635.3,7.0,Online Payment,Phoenix,26.0,Female,10918.32,11447.1,12,2022,Saturday,True,1635.3,High Sale,0.1568627450980392
+2022-04-13,Store C,Laptop,Electronics,175.27,4.0,Online Payment,Houston,57.0,Male,676.22,701.08,4,2022,Wednesday,False,175.27,High Sale,0.7647058823529411
+2022-10-22,Store B,Sneakers,Clothing,541.36,1.0,Cash,New York,38.0,Female,626.97,541.36,10,2022,Saturday,True,541.36,High Sale,0.39215686274509803
+2023-07-23,Store B,Milk,Groceries,1005.6578684210526,5.0,Online Payment,Phoenix,41.0,Female,9950.78,5028.289342105263,7,2023,Sunday,True,1005.6578684210526,High Sale,0.45098039215686275
+2023-04-09,Store B,Laptop,Electronics,952.84,4.0,Online Payment,Los Angeles,67.0,Female,4203.06,3811.36,4,2023,Sunday,True,952.84,High Sale,0.9607843137254902
+2022-03-09,Store B,Football,Sports,1981.4,3.0,Online Payment,New York,60.0,Female,5806.99,5944.200000000001,3,2022,Wednesday,False,1981.4000000000003,High Sale,0.8235294117647058
+2023-12-22,Store B,Yoga Mat,Sports,390.35,2.0,Debit Card,Los Angeles,67.0,Female,772.12,780.7,12,2023,Friday,False,390.35,High Sale,0.9607843137254902
+2023-04-06,Store A,Laptop,Electronics,534.02,1.0,Cash,Chicago,61.0,Female,633.44,534.02,4,2023,Thursday,False,534.02,High Sale,0.8431372549019608
+2023-09-16,Store C,T-Shirt,Clothing,962.69,7.0,Online Payment,Chicago,19.0,Female,7426.56,6738.83,9,2023,Saturday,True,962.6899999999999,High Sale,0.0196078431372549
+2023-05-22,Store A,Headphones,Electronics,742.12,2.0,Credit Card,Chicago,45.0,Male,1580.23,1484.24,5,2023,Monday,False,742.12,High Sale,0.5294117647058824
+2022-11-15,Store C,Bread,Groceries,158.73,6.0,Cash,Houston,44.752631578947366,Male,1026.82,952.3799999999999,11,2022,Tuesday,False,158.73,High Sale,0.5245614035087719
+2022-01-20,Store A,Tennis Racket,Sports,108.14,1.0,Credit Card,Los Angeles,22.0,Female,91.79,108.14,1,2022,Thursday,False,108.14,Low Sale,0.0784313725490196
+2023-03-18,Store A,Yoga Mat,Sports,1128.97,5.0,Debit Card,Chicago,42.0,Female,6467.72,5644.85,3,2023,Saturday,True,1128.97,High Sale,0.47058823529411764
+2023-03-03,Store C,Football,Sports,1397.91,4.0,Cash,Phoenix,26.0,Male,5708.77,5591.64,3,2023,Friday,False,1397.91,High Sale,0.1568627450980392
+2022-12-21,Store A,Basketball,Sports,307.13,4.0,Cash,Phoenix,44.752631578947366,Female,1284.74,1228.52,12,2022,Wednesday,False,307.13,High Sale,0.5245614035087719
+2022-06-21,Store D,Eggs,Groceries,1881.21,5.0,Credit Card,Los Angeles,54.0,Female,10848.92,9406.05,6,2022,Tuesday,False,1881.2099999999998,High Sale,0.7058823529411765
+2023-02-06,Store D,Football,Sports,453.11,9.0,Cash,Phoenix,44.752631578947366,Male,3875.71,4077.9900000000002,2,2023,Monday,False,453.11,High Sale,0.5245614035087719
+2023-01-19,Store B,Jacket,Clothing,1524.54,5.0,Cash,Phoenix,49.0,Male,8738.97,7622.7,1,2023,Thursday,False,1524.54,High Sale,0.6078431372549019
+2023-09-07,Store A,Jacket,Clothing,78.83,8.0,Cash,New York,51.0,Female,562.53,630.64,9,2023,Thursday,False,78.83,High Sale,0.6470588235294118
+2022-01-01,Store C,T-Shirt,Clothing,1908.33,4.0,Online Payment,Houston,49.0,Male,6804.78,7633.32,1,2022,Saturday,True,1908.33,High Sale,0.6078431372549019
+2022-02-28,Store A,Tennis Racket,Sports,802.72,3.0,Debit Card,Los Angeles,20.0,Male,2294.94,2408.16,2,2022,Monday,False,802.7199999999999,High Sale,0.0392156862745098
+2023-02-20,Store A,Vacuum,Home & Kitchen,1782.26,3.0,Debit Card,Phoenix,45.0,Female,4752.99,5346.78,2,2023,Monday,False,1782.26,High Sale,0.5294117647058824
+2022-12-05,Store C,Tennis Racket,Sports,862.04,5.0,Debit Card,Chicago,30.0,Female,4686.83,4310.2,12,2022,Monday,False,862.04,High Sale,0.23529411764705882
+2023-06-09,Store C,Coffee Maker,Home & Kitchen,167.78,7.0,Credit Card,Los Angeles,18.0,Male,1175.17,1174.46,6,2023,Friday,False,167.78,High Sale,0.0
+2023-11-07,Store B,Blender,Home & Kitchen,1939.79,3.0,Debit Card,Phoenix,46.0,Female,5684.42,5819.37,11,2023,Tuesday,False,1939.79,High Sale,0.5490196078431373
+2023-03-05,Store B,Blender,Home & Kitchen,1161.3,4.0,Credit Card,Phoenix,55.0,Female,5239.19,4645.2,3,2023,Sunday,True,1161.3,High Sale,0.7254901960784313
+2022-09-25,Store A,Smartphone,Electronics,1005.6578684210526,1.0,Debit Card,Houston,22.0,Male,1525.8,1005.6578684210526,9,2022,Sunday,True,1005.6578684210526,High Sale,0.0784313725490196
+2023-05-18,Store C,Smartphone,Electronics,856.58,7.0,Credit Card,Phoenix,44.752631578947366,Male,4869.8,5996.06,5,2023,Thursday,False,856.58,High Sale,0.5245614035087719
+2022-10-30,Store C,Yoga Mat,Sports,124.59,6.0,Online Payment,Houston,44.0,Female,634.51,747.54,10,2022,Sunday,True,124.58999999999999,High Sale,0.5098039215686274
+2022-12-15,Store C,Football,Sports,969.17,8.0,Cash,Houston,64.0,Female,7041.97,7753.36,12,2022,Thursday,False,969.17,High Sale,0.9019607843137255
+2022-03-29,Store B,Smartwatch,Electronics,694.99,7.0,Online Payment,Los Angeles,49.0,Female,5023.96,4864.93,3,2022,Tuesday,False,694.99,High Sale,0.6078431372549019
+2023-01-22,Store D,Jeans,Clothing,1788.5,1.0,Credit Card,Phoenix,22.0,Female,1952.66,1788.5,1,2023,Sunday,True,1788.5,High Sale,0.0784313725490196
+2023-10-04,Store B,Vacuum,Home & Kitchen,1340.86,5.0,Credit Card,New York,20.0,Male,6090.58,6704.299999999999,10,2023,Wednesday,False,1340.86,High Sale,0.0392156862745098
+2023-01-20,Store A,Sneakers,Clothing,148.81,8.0,Online Payment,Phoenix,37.0,Female,1002.56,1190.48,1,2023,Friday,False,148.81,High Sale,0.37254901960784315
+2022-08-24,Store D,Cheese,Groceries,1057.49,2.0,Debit Card,Los Angeles,48.0,Female,1833.65,2114.98,8,2022,Wednesday,False,1057.49,High Sale,0.5882352941176471
+2022-12-07,Store C,Jeans,Clothing,695.91,9.0,Credit Card,Chicago,69.0,Male,6397.98,6263.19,12,2022,Wednesday,False,695.91,High Sale,1.0
+2022-12-12,Store C,Sneakers,Clothing,1894.83,8.0,Cash,Chicago,64.0,Female,15194.35,15158.64,12,2022,Monday,False,1894.83,High Sale,0.9019607843137255
+2023-06-02,Store D,Headphones,Electronics,1799.8,2.0,Online Payment,Chicago,23.0,Male,3231.51,3599.6,6,2023,Friday,False,1799.8,High Sale,0.09803921568627451
+2023-08-29,Store A,Jacket,Clothing,1514.51,6.0,Credit Card,Los Angeles,44.752631578947366,Male,7947.87,9087.06,8,2023,Tuesday,False,1514.51,High Sale,0.5245614035087719
+2022-11-09,Store A,Jeans,Clothing,1594.38,7.0,Debit Card,Phoenix,67.0,Male,10325.23,11160.66,11,2022,Wednesday,False,1594.3799999999999,High Sale,0.9607843137254902
+2022-01-02,Store B,Blender,Home & Kitchen,1522.05,1.0,Cash,Houston,67.0,Female,1646.3,1522.05,1,2022,Sunday,True,1522.05,High Sale,0.9607843137254902
+2023-03-06,Store C,Tennis Racket,Sports,343.61,4.0,Debit Card,Chicago,60.0,Female,1476.37,1374.44,3,2023,Monday,False,343.61,High Sale,0.8235294117647058
+2023-10-25,Store B,Milk,Groceries,284.47,2.0,Online Payment,Chicago,26.0,Female,528.56,568.94,10,2023,Wednesday,False,284.47,High Sale,0.1568627450980392
+2023-05-29,Store D,Vacuum,Home & Kitchen,1479.04,3.0,Online Payment,Los Angeles,29.0,Female,4718.82,4437.12,5,2023,Monday,False,1479.04,High Sale,0.21568627450980393
+2022-05-09,Store C,Coffee Maker,Home & Kitchen,808.39,4.0,Online Payment,New York,68.0,Male,3469.21,3233.56,5,2022,Monday,False,808.39,High Sale,0.9803921568627451
+2023-02-16,Store A,Coffee Maker,Home & Kitchen,833.17,3.0,Cash,Phoenix,44.752631578947366,Male,2625.14,2499.5099999999998,2,2023,Thursday,False,833.17,High Sale,0.5245614035087719
+2022-10-29,Store B,Vacuum,Home & Kitchen,1458.34,7.0,Online Payment,Los Angeles,39.0,Female,8904.14,10208.38,10,2022,Saturday,True,1458.34,High Sale,0.4117647058823529
+2023-08-27,Store B,Basketball,Sports,1329.75,6.0,Online Payment,Chicago,50.0,Male,7719.78,7978.5,8,2023,Sunday,True,1329.75,High Sale,0.6274509803921569
+2023-03-24,Store A,Headphones,Electronics,337.63,1.0,Online Payment,Chicago,53.0,Female,342.15,337.63,3,2023,Friday,False,337.63,Low Sale,0.6862745098039216
+2023-10-26,Store D,Smartwatch,Electronics,1243.22,5.0,Cash,New York,22.0,Female,6790.02,6216.1,10,2023,Thursday,False,1243.22,High Sale,0.0784313725490196
+2023-05-14,Store B,Basketball,Sports,814.99,5.0,Credit Card,New York,31.0,Male,3638.14,4074.95,5,2023,Sunday,True,814.99,High Sale,0.2549019607843137
+2023-05-23,Store D,Coffee Maker,Home & Kitchen,1586.74,4.0,Credit Card,New York,26.0,Female,5779.39,6346.96,5,2023,Tuesday,False,1586.74,High Sale,0.1568627450980392
+2023-09-01,Store A,Vacuum,Home & Kitchen,1876.44,7.0,Credit Card,Chicago,48.0,Male,14426.09,13135.08,9,2023,Friday,False,1876.44,High Sale,0.5882352941176471
+2022-02-15,Store C,Laptop,Electronics,1484.55,4.972807017543859,Cash,Houston,66.0,Female,13515.53,7382.380657894736,2,2022,Tuesday,False,1484.55,High Sale,0.9411764705882353
+2022-04-20,Store B,Smartphone,Electronics,1797.03,4.0,Cash,Chicago,42.0,Female,7195.5,7188.12,4,2022,Wednesday,False,1797.03,High Sale,0.47058823529411764
+2022-04-06,Store B,Jeans,Clothing,1392.55,5.0,Cash,Los Angeles,60.0,Male,6264.5,6962.75,4,2022,Wednesday,False,1392.55,High Sale,0.8235294117647058
+2022-02-09,Store B,Smartphone,Electronics,746.08,5.0,Online Payment,Phoenix,29.0,Female,3714.57,3730.4,2,2022,Wednesday,False,746.08,High Sale,0.21568627450980393
+2022-10-25,Store C,Cheese,Groceries,519.59,9.0,Online Payment,Chicago,18.0,Male,4707.43,4676.31,10,2022,Tuesday,False,519.59,High Sale,0.0
+2023-06-14,Store D,Basketball,Sports,617.41,7.0,Credit Card,New York,43.0,Female,4630.44,4321.87,6,2023,Wednesday,False,617.41,High Sale,0.49019607843137253
+2023-07-07,Store D,Headphones,Electronics,954.56,2.0,Debit Card,Phoenix,44.752631578947366,Female,2011.77,1909.12,7,2023,Friday,False,954.56,High Sale,0.5245614035087719
+2022-08-17,Store D,Football,Sports,1572.92,7.0,Debit Card,New York,46.0,Female,13135.55,11010.44,8,2022,Wednesday,False,1572.92,High Sale,0.5490196078431373
+2023-06-20,Store A,Smartphone,Electronics,575.84,1.0,Cash,Los Angeles,44.752631578947366,Female,465.09,575.84,6,2023,Tuesday,False,575.84,High Sale,0.5245614035087719
+2022-08-15,Store B,Coffee Maker,Home & Kitchen,378.89,9.0,Credit Card,Houston,36.0,Female,3845.21,3410.0099999999998,8,2022,Monday,False,378.89,High Sale,0.35294117647058826
+2022-11-26,Store C,Smartphone,Electronics,957.45,7.0,Cash,New York,44.752631578947366,Female,6769.86,6702.150000000001,11,2022,Saturday,True,957.45,High Sale,0.5245614035087719
+2023-04-26,Store D,Laptop,Electronics,541.25,8.0,Cash,Chicago,62.0,Female,3891.56,4330.0,4,2023,Wednesday,False,541.25,High Sale,0.8627450980392157
+2022-04-03,Store D,Football,Sports,1000.3,4.972807017543859,Online Payment,Houston,45.0,Female,10210.53,4974.298859649122,4,2022,Sunday,True,1000.3,High Sale,0.5294117647058824
+2022-05-01,Store C,Microwave,Home & Kitchen,842.16,6.0,Credit Card,Chicago,68.0,Male,4474.29,5052.96,5,2022,Sunday,True,842.16,High Sale,0.9803921568627451
+2023-11-25,Store B,Basketball,Sports,660.5,6.0,Online Payment,New York,19.0,Male,4087.84,3963.0,11,2023,Saturday,True,660.5,High Sale,0.0196078431372549
+2022-05-05,Store B,Jacket,Clothing,897.17,6.0,Credit Card,New York,18.0,Female,5716.18,5383.0199999999995,5,2022,Thursday,False,897.17,High Sale,0.0
+2023-09-20,Store C,Yoga Mat,Sports,172.86,8.0,Cash,Houston,52.0,Male,1540.72,1382.88,9,2023,Wednesday,False,172.86,High Sale,0.6666666666666666
+2023-07-06,Store B,Eggs,Groceries,1399.2,9.0,Online Payment,New York,60.0,Male,11373.25,12592.800000000001,7,2023,Thursday,False,1399.2,High Sale,0.8235294117647058
+2023-11-17,Store D,T-Shirt,Clothing,1387.92,2.0,Credit Card,Phoenix,57.0,Male,2266.4,2775.84,11,2023,Friday,False,1387.92,High Sale,0.7647058823529411
+2022-09-26,Store A,Basketball,Sports,1534.22,6.0,Debit Card,Chicago,21.0,Female,8480.01,9205.32,9,2022,Monday,False,1534.22,High Sale,0.058823529411764705
+2022-08-31,Store A,T-Shirt,Clothing,1665.62,1.0,Online Payment,Chicago,63.0,Female,1441.5,1665.62,8,2022,Wednesday,False,1665.62,High Sale,0.8823529411764706
+2022-10-08,Store A,T-Shirt,Clothing,813.27,2.0,Cash,Los Angeles,35.0,Female,1822.92,1626.54,10,2022,Saturday,True,813.27,High Sale,0.3333333333333333
+2022-07-20,Store A,T-Shirt,Clothing,1247.35,9.0,Credit Card,New York,19.0,Male,10142.12,11226.15,7,2022,Wednesday,False,1247.35,High Sale,0.0196078431372549
+2023-05-23,Store A,Tennis Racket,Sports,1727.48,3.0,Online Payment,Houston,44.0,Male,5811.55,5182.4400000000005,5,2023,Tuesday,False,1727.4800000000002,High Sale,0.5098039215686274
+2023-10-23,Store B,Football,Sports,761.71,5.0,Online Payment,Phoenix,43.0,Female,3557.49,3808.55,10,2023,Monday,False,761.71,High Sale,0.49019607843137253
+2022-11-10,Store A,Smartphone,Electronics,1518.21,3.0,Debit Card,Houston,46.0,Female,4866.45,4554.63,11,2022,Thursday,False,1518.21,High Sale,0.5490196078431373
+2022-07-01,Store D,Coffee Maker,Home & Kitchen,554.2,3.0,Debit Card,Chicago,18.0,Female,1827.39,1662.6000000000001,7,2022,Friday,False,554.2,High Sale,0.0
+2022-11-06,Store B,Coffee Maker,Home & Kitchen,123.06,3.0,Debit Card,Phoenix,61.0,Male,353.82,369.18,11,2022,Sunday,True,123.06,Low Sale,0.8431372549019608
+2023-02-11,Store A,Vacuum,Home & Kitchen,864.57,5.0,Online Payment,Phoenix,28.0,Female,5011.1,4322.85,2,2023,Saturday,True,864.57,High Sale,0.19607843137254902
+2022-10-09,Store A,Smartphone,Electronics,1027.01,5.0,Credit Card,Los Angeles,66.0,Male,5678.96,5135.05,10,2022,Sunday,True,1027.01,High Sale,0.9411764705882353
+2023-01-28,Store D,Football,Sports,1249.37,5.0,Cash,Los Angeles,59.0,Female,7023.8,6246.849999999999,1,2023,Saturday,True,1249.37,High Sale,0.803921568627451
+2023-03-04,Store A,Microwave,Home & Kitchen,1375.64,7.0,Debit Card,Phoenix,33.0,Female,8154.29,9629.480000000001,3,2023,Saturday,True,1375.64,High Sale,0.29411764705882354
+2023-12-14,Store A,Milk,Groceries,491.77,3.0,Debit Card,Phoenix,45.0,Female,1745.67,1475.31,12,2023,Thursday,False,491.77,High Sale,0.5294117647058824
+2023-09-09,Store B,Microwave,Home & Kitchen,1143.67,9.0,Credit Card,Los Angeles,26.0,Female,9958.28,10293.03,9,2023,Saturday,True,1143.67,High Sale,0.1568627450980392
+2023-02-23,Store C,Sneakers,Clothing,27.78,1.0,Credit Card,Phoenix,21.0,Male,33.01,27.78,2,2023,Thursday,False,27.78,Low Sale,0.058823529411764705
+2022-08-15,Store C,Jeans,Clothing,325.92,2.0,Credit Card,Phoenix,32.0,Female,639.66,651.84,8,2022,Monday,False,325.92,High Sale,0.27450980392156865
+2022-09-26,Store A,Coffee Maker,Home & Kitchen,920.95,5.0,Online Payment,Phoenix,22.0,Female,4060.0,4604.75,9,2022,Monday,False,920.95,High Sale,0.0784313725490196
+2023-07-12,Store D,Eggs,Groceries,273.48,1.0,Credit Card,Los Angeles,51.0,Female,309.75,273.48,7,2023,Wednesday,False,273.48,Low Sale,0.6470588235294118
+2022-01-05,Store A,Jacket,Clothing,1124.75,7.0,Credit Card,Houston,43.0,Male,6425.94,7873.25,1,2022,Wednesday,False,1124.75,High Sale,0.49019607843137253
+2023-06-27,Store B,Sneakers,Clothing,823.74,4.972807017543859,Cash,Phoenix,37.0,Male,3950.33,4096.300052631579,6,2023,Tuesday,False,823.7400000000001,High Sale,0.37254901960784315
+2023-08-03,Store C,Football,Sports,164.53,4.0,Online Payment,Los Angeles,23.0,Male,642.2,658.12,8,2023,Thursday,False,164.53,High Sale,0.09803921568627451
+2023-02-08,Store B,Laptop,Electronics,1259.39,4.0,Credit Card,New York,68.0,Male,5047.32,5037.56,2,2023,Wednesday,False,1259.39,High Sale,0.9803921568627451
+2023-11-18,Store D,Smartwatch,Electronics,846.32,2.0,Online Payment,Los Angeles,35.0,Male,1771.66,1692.64,11,2023,Saturday,True,846.32,High Sale,0.3333333333333333
+2022-04-02,Store D,Bread,Groceries,1619.69,7.0,Credit Card,Houston,67.0,Male,9550.1,11337.83,4,2022,Saturday,True,1619.69,High Sale,0.9607843137254902
+2023-12-28,Store B,Smartphone,Electronics,1449.59,6.0,Credit Card,Chicago,29.0,Male,10369.47,8697.539999999999,12,2023,Thursday,False,1449.59,High Sale,0.21568627450980393
+2022-03-14,Store A,Yoga Mat,Sports,189.12,9.0,Debit Card,Houston,60.0,Male,1829.93,1702.08,3,2022,Monday,False,189.12,High Sale,0.8235294117647058
+2023-11-11,Store B,Tennis Racket,Sports,1875.27,6.0,Online Payment,Houston,61.0,Male,9702.73,11251.619999999999,11,2023,Saturday,True,1875.2699999999998,High Sale,0.8431372549019608
+2022-11-17,Store A,Blender,Home & Kitchen,1911.12,4.972807017543859,Debit Card,Houston,57.0,Female,10930.25,9503.63094736842,11,2022,Thursday,False,1911.12,High Sale,0.7647058823529411
+2023-11-29,Store C,Sneakers,Clothing,48.72,4.0,Debit Card,Chicago,60.0,Male,201.91,194.88,11,2023,Wednesday,False,48.72,Low Sale,0.8235294117647058
+2023-11-16,Store B,Headphones,Electronics,1677.02,5.0,Online Payment,New York,19.0,Female,7993.14,8385.1,11,2023,Thursday,False,1677.02,High Sale,0.0196078431372549
+2023-04-04,Store B,Jeans,Clothing,1982.56,3.0,Debit Card,Phoenix,44.752631578947366,Female,6193.25,5947.68,4,2023,Tuesday,False,1982.5600000000002,High Sale,0.5245614035087719
+2023-12-17,Store D,Smartphone,Electronics,807.88,9.0,Cash,Phoenix,43.0,Female,5817.13,7270.92,12,2023,Sunday,True,807.88,High Sale,0.49019607843137253
+2022-12-17,Store D,Smartwatch,Electronics,1043.93,2.0,Debit Card,Chicago,57.0,Female,1777.27,2087.86,12,2022,Saturday,True,1043.93,High Sale,0.7647058823529411
+2023-07-01,Store A,Laptop,Electronics,951.5,5.0,Online Payment,Chicago,27.0,Female,4792.29,4757.5,7,2023,Saturday,True,951.5,High Sale,0.17647058823529413
+2023-09-24,Store A,Sneakers,Clothing,947.14,6.0,Debit Card,Phoenix,50.0,Female,6710.62,5682.84,9,2023,Sunday,True,947.14,High Sale,0.6274509803921569
+2022-04-13,Store C,Jacket,Clothing,1272.65,9.0,Credit Card,Los Angeles,55.0,Female,10472.02,11453.85,4,2022,Wednesday,False,1272.65,High Sale,0.7254901960784313
+2022-12-23,Store A,Football,Sports,199.73,4.0,Debit Card,New York,35.0,Female,666.87,798.92,12,2022,Friday,False,199.73,High Sale,0.3333333333333333
+2022-07-08,Store A,Smartphone,Electronics,1971.68,8.0,Cash,New York,42.0,Male,16186.17,15773.44,7,2022,Friday,False,1971.68,High Sale,0.47058823529411764
+2023-05-16,Store B,Jacket,Clothing,1005.6578684210526,4.972807017543859,Credit Card,Phoenix,29.0,Male,4842.84,5000.942505332409,5,2023,Tuesday,False,1005.6578684210526,High Sale,0.21568627450980393
+2022-04-28,Store C,Smartwatch,Electronics,1286.92,4.972807017543859,Cash,Houston,64.0,Male,1357.73,6399.604807017544,4,2022,Thursday,False,1286.92,High Sale,0.9019607843137255
+2023-03-29,Store A,Sneakers,Clothing,464.22,3.0,Debit Card,Houston,34.0,Male,1432.77,1392.66,3,2023,Wednesday,False,464.22,High Sale,0.3137254901960784
+2023-04-10,Store A,Jeans,Clothing,1731.83,2.0,Online Payment,New York,64.0,Female,3385.32,3463.66,4,2023,Monday,False,1731.83,High Sale,0.9019607843137255
+2023-12-11,Store C,Blender,Home & Kitchen,72.59,1.0,Cash,Los Angeles,39.0,Male,68.59,72.59,12,2023,Monday,False,72.59,Low Sale,0.4117647058823529
+2023-03-29,Store C,Vacuum,Home & Kitchen,1886.25,2.0,Online Payment,Los Angeles,65.0,Male,4480.96,3772.5,3,2023,Wednesday,False,1886.25,High Sale,0.9215686274509803
+2023-06-07,Store C,Smartwatch,Electronics,522.55,2.0,Online Payment,New York,37.0,Female,987.85,1045.1,6,2023,Wednesday,False,522.55,High Sale,0.37254901960784315
+2023-12-27,Store D,Eggs,Groceries,1774.99,1.0,Cash,Los Angeles,20.0,Female,1691.87,1774.99,12,2023,Wednesday,False,1774.99,High Sale,0.0392156862745098
+2022-04-28,Store C,Football,Sports,1565.12,4.972807017543859,Online Payment,Phoenix,63.0,Female,7098.11,7783.039719298245,4,2022,Thursday,False,1565.12,High Sale,0.8823529411764706
+2022-07-10,Store B,Laptop,Electronics,614.87,7.0,Online Payment,New York,35.0,Male,3905.49,4304.09,7,2022,Sunday,True,614.87,High Sale,0.3333333333333333
+2023-10-17,Store C,Blender,Home & Kitchen,1387.88,9.0,Debit Card,Houston,27.0,Male,14709.6,12490.920000000002,10,2023,Tuesday,False,1387.88,High Sale,0.17647058823529413
+2022-10-05,Store A,Basketball,Sports,1734.21,9.0,Credit Card,Chicago,28.0,Female,18420.18,15607.89,10,2022,Wednesday,False,1734.21,High Sale,0.19607843137254902
+2022-04-29,Store A,Eggs,Groceries,1549.11,1.0,Online Payment,New York,44.0,Male,1562.31,1549.11,4,2022,Friday,False,1549.11,High Sale,0.5098039215686274
+2023-06-06,Store D,T-Shirt,Clothing,1420.79,3.0,Credit Card,Houston,44.752631578947366,Male,4299.11,4262.37,6,2023,Tuesday,False,1420.79,High Sale,0.5245614035087719
+2022-06-23,Store D,Tennis Racket,Sports,1875.63,8.0,Cash,Phoenix,55.0,Male,13463.6,15005.04,6,2022,Thursday,False,1875.63,High Sale,0.7254901960784313
+2022-06-10,Store C,Bread,Groceries,1135.95,5.0,Credit Card,Phoenix,61.0,Male,5543.11,5679.75,6,2022,Friday,False,1135.95,High Sale,0.8431372549019608
+2022-06-10,Store B,Vacuum,Home & Kitchen,211.43,2.0,Cash,Chicago,21.0,Male,491.7,422.86,6,2022,Friday,False,211.43,Low Sale,0.058823529411764705
+2023-07-20,Store D,Headphones,Electronics,1056.82,5.0,Credit Card,New York,41.0,Male,4985.48,5284.099999999999,7,2023,Thursday,False,1056.82,High Sale,0.45098039215686275
+2023-05-21,Store B,Tennis Racket,Sports,1873.3,7.0,Cash,Phoenix,44.752631578947366,Male,14641.09,13113.1,5,2023,Sunday,True,1873.3,High Sale,0.5245614035087719
+2023-09-14,Store D,Vacuum,Home & Kitchen,1286.94,2.0,Credit Card,Los Angeles,43.0,Male,2536.3,2573.88,9,2023,Thursday,False,1286.94,High Sale,0.49019607843137253
+2022-02-25,Store D,Microwave,Home & Kitchen,1014.32,8.0,Debit Card,Houston,30.0,Female,6788.6,8114.56,2,2022,Friday,False,1014.32,High Sale,0.23529411764705882
+2023-12-25,Store C,Cheese,Groceries,280.34,7.0,Credit Card,Houston,46.0,Female,2344.92,1962.3799999999999,12,2023,Monday,False,280.34,High Sale,0.5490196078431373
+2022-09-05,Store B,Smartwatch,Electronics,363.3,9.0,Online Payment,Los Angeles,35.0,Female,2925.22,3269.7000000000003,9,2022,Monday,False,363.3,High Sale,0.3333333333333333
+2023-04-29,Store A,Tennis Racket,Sports,140.33,1.0,Online Payment,Chicago,18.0,Male,155.54,140.33,4,2023,Saturday,True,140.33,Low Sale,0.0
+2022-04-23,Store B,Laptop,Electronics,134.46,4.0,Debit Card,Phoenix,20.0,Female,483.38,537.84,4,2022,Saturday,True,134.46,High Sale,0.0392156862745098
+2023-04-18,Store D,Cheese,Groceries,1194.99,1.0,Debit Card,Chicago,28.0,Female,1168.42,1194.99,4,2023,Tuesday,False,1194.99,High Sale,0.19607843137254902
+2023-02-04,Store B,Jacket,Clothing,341.87,4.972807017543859,Debit Card,New York,33.0,Male,278.3,1700.0535350877192,2,2023,Saturday,True,341.87,High Sale,0.29411764705882354
+2023-11-20,Store B,Cheese,Groceries,1035.56,6.0,Online Payment,New York,25.0,Female,7093.51,6213.36,11,2023,Monday,False,1035.56,High Sale,0.13725490196078433
+2022-03-10,Store B,Jeans,Clothing,513.05,8.0,Credit Card,Houston,54.0,Male,3952.39,4104.4,3,2022,Thursday,False,513.05,High Sale,0.7058823529411765
+2023-09-15,Store B,Bread,Groceries,899.98,4.0,Debit Card,New York,43.0,Female,4003.69,3599.92,9,2023,Friday,False,899.98,High Sale,0.49019607843137253
+2023-03-06,Store A,Football,Sports,939.74,4.0,Online Payment,Houston,56.0,Male,3647.97,3758.96,3,2023,Monday,False,939.74,High Sale,0.7450980392156863
+2022-08-21,Store D,Cheese,Groceries,701.67,3.0,Cash,Phoenix,50.0,Female,2405.04,2105.0099999999998,8,2022,Sunday,True,701.67,High Sale,0.6274509803921569
+2023-06-03,Store D,Cheese,Groceries,1005.64,8.0,Online Payment,Phoenix,41.0,Male,7068.94,8045.12,6,2023,Saturday,True,1005.64,High Sale,0.45098039215686275
+2023-01-11,Store C,Milk,Groceries,83.34,3.0,Online Payment,Phoenix,49.0,Male,282.87,250.02,1,2023,Wednesday,False,83.34,Low Sale,0.6078431372549019
+2023-05-01,Store B,Microwave,Home & Kitchen,1971.94,2.0,Online Payment,Houston,55.0,Male,3715.03,3943.88,5,2023,Monday,False,1971.94,High Sale,0.7254901960784313
+2023-07-27,Store A,Eggs,Groceries,1959.4,4.972807017543859,Credit Card,Phoenix,62.0,Female,4764.16,9743.718070175439,7,2023,Thursday,False,1959.4,High Sale,0.8627450980392157
+2022-05-19,Store D,Yoga Mat,Sports,418.58,1.0,Cash,Houston,39.0,Female,457.86,418.58,5,2022,Thursday,False,418.58,Low Sale,0.4117647058823529
+2023-04-12,Store A,Coffee Maker,Home & Kitchen,1005.6578684210526,6.0,Credit Card,New York,45.0,Female,7982.19,6033.947210526316,4,2023,Wednesday,False,1005.6578684210526,High Sale,0.5294117647058824
+2022-12-23,Store C,Laptop,Electronics,1005.6578684210526,3.0,Credit Card,Chicago,68.0,Male,3255.2,3016.973605263158,12,2022,Friday,False,1005.6578684210526,High Sale,0.9803921568627451
+2022-08-17,Store C,Smartphone,Electronics,1022.75,9.0,Debit Card,Chicago,21.0,Female,9252.24,9204.75,8,2022,Wednesday,False,1022.75,High Sale,0.058823529411764705
+2022-12-15,Store D,Microwave,Home & Kitchen,1005.6578684210526,4.0,Credit Card,Chicago,36.0,Male,5541.36,4022.6314736842105,12,2022,Thursday,False,1005.6578684210526,High Sale,0.35294117647058826
+2023-07-25,Store D,Smartwatch,Electronics,343.91,9.0,Credit Card,Los Angeles,34.0,Female,2905.72,3095.19,7,2023,Tuesday,False,343.91,High Sale,0.3137254901960784
+2023-01-31,Store C,Cheese,Groceries,270.9,1.0,Credit Card,New York,40.0,Male,266.03,270.9,1,2023,Tuesday,False,270.9,Low Sale,0.43137254901960786
+2023-04-22,Store C,Microwave,Home & Kitchen,951.06,4.0,Credit Card,Chicago,59.0,Male,4328.54,3804.24,4,2023,Saturday,True,951.06,High Sale,0.803921568627451
+2022-10-03,Store D,Headphones,Electronics,1436.16,3.0,Cash,Houston,25.0,Female,4147.81,4308.4800000000005,10,2022,Monday,False,1436.16,High Sale,0.13725490196078433
+2023-03-01,Store A,Basketball,Sports,987.27,1.0,Online Payment,Houston,23.0,Female,973.03,987.27,3,2023,Wednesday,False,987.27,High Sale,0.09803921568627451
+2023-02-01,Store C,Laptop,Electronics,1299.12,4.0,Online Payment,Houston,44.752631578947366,Female,5453.2,5196.48,2,2023,Wednesday,False,1299.12,High Sale,0.5245614035087719
+2023-06-07,Store A,Sneakers,Clothing,1901.79,9.0,Debit Card,Los Angeles,36.0,Male,15733.49,17116.11,6,2023,Wednesday,False,1901.79,High Sale,0.35294117647058826
+2023-02-15,Store D,Bread,Groceries,6.19,1.0,Debit Card,Phoenix,64.0,Female,7.31,6.19,2,2023,Wednesday,False,6.19,Low Sale,0.9019607843137255
+2023-12-28,Store D,Jeans,Clothing,1375.45,7.0,Debit Card,New York,63.0,Female,10357.64,9628.15,12,2023,Thursday,False,1375.45,High Sale,0.8823529411764706
+2023-01-26,Store C,Eggs,Groceries,439.41,3.0,Cash,Houston,49.0,Female,1356.95,1318.23,1,2023,Thursday,False,439.41,High Sale,0.6078431372549019
+2023-11-04,Store B,Eggs,Groceries,1266.63,3.0,Cash,Chicago,37.0,Male,4053.14,3799.8900000000003,11,2023,Saturday,True,1266.63,High Sale,0.37254901960784315
+2023-03-28,Store A,Blender,Home & Kitchen,1964.19,4.0,Online Payment,Chicago,31.0,Male,8395.67,7856.76,3,2023,Tuesday,False,1964.19,High Sale,0.2549019607843137
+2022-11-23,Store D,Coffee Maker,Home & Kitchen,1192.79,4.972807017543859,Credit Card,Houston,44.752631578947366,Male,8105.02,5931.514482456139,11,2022,Wednesday,False,1192.79,High Sale,0.5245614035087719
+2022-12-21,Store A,Coffee Maker,Home & Kitchen,11.27,7.0,Cash,Los Angeles,48.0,Female,65.71,78.89,12,2022,Wednesday,False,11.27,Low Sale,0.5882352941176471
+2022-11-18,Store D,Microwave,Home & Kitchen,1711.82,3.0,Cash,New York,23.0,Male,4810.16,5135.46,11,2022,Friday,False,1711.82,High Sale,0.09803921568627451
+2023-12-29,Store D,Coffee Maker,Home & Kitchen,1930.03,7.0,Online Payment,New York,45.0,Female,14294.61,13510.21,12,2023,Friday,False,1930.03,High Sale,0.5294117647058824
+2022-06-24,Store B,Coffee Maker,Home & Kitchen,1057.66,6.0,Online Payment,Phoenix,55.0,Female,6195.59,6345.960000000001,6,2022,Friday,False,1057.66,High Sale,0.7254901960784313
+2022-10-10,Store A,Eggs,Groceries,1187.58,9.0,Online Payment,Los Angeles,33.0,Female,10244.93,10688.22,10,2022,Monday,False,1187.58,High Sale,0.29411764705882354
+2022-12-08,Store C,T-Shirt,Clothing,137.0,5.0,Credit Card,Phoenix,25.0,Female,753.34,685.0,12,2022,Thursday,False,137.0,High Sale,0.13725490196078433
+2022-06-07,Store D,Laptop,Electronics,1791.63,4.0,Credit Card,Chicago,19.0,Female,6659.1,7166.52,6,2022,Tuesday,False,1791.63,High Sale,0.0196078431372549
+2023-03-10,Store C,Tennis Racket,Sports,660.47,7.0,Credit Card,Phoenix,30.0,Male,3940.37,4623.29,3,2023,Friday,False,660.47,High Sale,0.23529411764705882
+2023-05-13,Store D,Microwave,Home & Kitchen,99.16,6.0,Credit Card,New York,25.0,Male,559.21,594.96,5,2023,Saturday,True,99.16000000000001,High Sale,0.13725490196078433
+2022-03-09,Store D,Smartphone,Electronics,1984.31,4.0,Cash,Phoenix,43.0,Female,9089.48,7937.24,3,2022,Wednesday,False,1984.31,High Sale,0.49019607843137253
+2022-10-24,Store C,Jeans,Clothing,1851.51,7.0,Debit Card,Phoenix,43.0,Male,11005.14,12960.57,10,2022,Monday,False,1851.51,High Sale,0.49019607843137253
+2023-01-02,Store A,Football,Sports,1964.6,7.0,Online Payment,Chicago,22.0,Female,14238.65,13752.199999999999,1,2023,Monday,False,1964.6,High Sale,0.0784313725490196
+2023-06-14,Store B,T-Shirt,Clothing,1310.42,1.0,Cash,Houston,48.0,Female,1346.7,1310.42,6,2023,Wednesday,False,1310.42,High Sale,0.5882352941176471
+2022-10-01,Store C,Tennis Racket,Sports,1475.51,6.0,Online Payment,Los Angeles,57.0,Female,9365.94,8853.06,10,2022,Saturday,True,1475.51,High Sale,0.7647058823529411
+2022-04-05,Store C,Cheese,Groceries,1005.6578684210526,8.0,Cash,Chicago,42.0,Male,5606.09,8045.262947368421,4,2022,Tuesday,False,1005.6578684210526,High Sale,0.47058823529411764
+2022-01-22,Store A,Laptop,Electronics,1243.73,2.0,Debit Card,Chicago,46.0,Male,2857.13,2487.46,1,2022,Saturday,True,1243.73,High Sale,0.5490196078431373
+2022-07-03,Store A,Coffee Maker,Home & Kitchen,1933.28,7.0,Online Payment,Los Angeles,66.0,Female,12953.26,13532.96,7,2022,Sunday,True,1933.28,High Sale,0.9411764705882353
+2023-11-30,Store D,Microwave,Home & Kitchen,747.38,4.0,Debit Card,Houston,43.0,Female,3427.69,2989.52,11,2023,Thursday,False,747.38,High Sale,0.49019607843137253
+2022-02-03,Store B,Tennis Racket,Sports,719.53,8.0,Online Payment,Los Angeles,20.0,Female,4656.07,5756.24,2,2022,Thursday,False,719.53,High Sale,0.0392156862745098
+2023-03-02,Store B,Cheese,Groceries,1400.13,4.0,Online Payment,Chicago,26.0,Female,6679.85,5600.52,3,2023,Thursday,False,1400.13,High Sale,0.1568627450980392
+2023-10-21,Store C,Headphones,Electronics,1953.72,4.0,Debit Card,Phoenix,44.752631578947366,Female,6308.17,7814.88,10,2023,Saturday,True,1953.72,High Sale,0.5245614035087719
+2022-09-24,Store C,Cheese,Groceries,1248.64,9.0,Debit Card,Phoenix,53.0,Male,10823.71,11237.76,9,2022,Saturday,True,1248.64,High Sale,0.6862745098039216
+2022-07-24,Store B,T-Shirt,Clothing,1394.77,5.0,Cash,Phoenix,41.0,Female,5906.02,6973.85,7,2022,Sunday,True,1394.77,High Sale,0.45098039215686275
+2022-01-20,Store A,Sneakers,Clothing,598.1,6.0,Online Payment,Houston,52.0,Male,3869.66,3588.6000000000004,1,2022,Thursday,False,598.1,High Sale,0.6666666666666666
+2023-06-17,Store A,Jeans,Clothing,512.25,4.972807017543859,Credit Card,Houston,37.0,Male,3467.53,2547.320394736842,6,2023,Saturday,True,512.25,High Sale,0.37254901960784315
+2022-07-26,Store C,Microwave,Home & Kitchen,1567.41,6.0,Credit Card,Los Angeles,61.0,Female,10224.28,9404.460000000001,7,2022,Tuesday,False,1567.41,High Sale,0.8431372549019608
+2022-10-03,Store D,Bread,Groceries,698.28,5.0,Cash,Chicago,59.0,Male,4155.25,3491.3999999999996,10,2022,Monday,False,698.28,High Sale,0.803921568627451
+2022-12-29,Store C,Milk,Groceries,1066.57,2.0,Credit Card,Phoenix,32.0,Female,2088.27,2133.14,12,2022,Thursday,False,1066.57,High Sale,0.27450980392156865
+2023-05-27,Store C,Smartphone,Electronics,796.58,3.0,Credit Card,Chicago,19.0,Male,2234.88,2389.7400000000002,5,2023,Saturday,True,796.58,High Sale,0.0196078431372549
+2022-05-07,Store A,T-Shirt,Clothing,309.32,9.0,Online Payment,Chicago,57.0,Female,2699.4,2783.88,5,2022,Saturday,True,309.32,High Sale,0.7647058823529411
+2023-11-19,Store C,Smartphone,Electronics,308.45,4.0,Credit Card,Los Angeles,44.752631578947366,Male,1381.16,1233.8,11,2023,Sunday,True,308.45,High Sale,0.5245614035087719
+2023-05-08,Store C,Jacket,Clothing,245.08,2.0,Online Payment,Houston,20.0,Female,467.43,490.16,5,2023,Monday,False,245.08,Low Sale,0.0392156862745098
+2022-01-26,Store C,Vacuum,Home & Kitchen,973.15,9.0,Credit Card,Houston,22.0,Male,9876.74,8758.35,1,2022,Wednesday,False,973.1500000000001,High Sale,0.0784313725490196
+2023-11-26,Store C,Jacket,Clothing,1238.96,5.0,Debit Card,Los Angeles,21.0,Female,7422.93,6194.8,11,2023,Sunday,True,1238.96,High Sale,0.058823529411764705
+2023-04-19,Store A,Tennis Racket,Sports,759.74,9.0,Credit Card,Phoenix,63.0,Female,6406.14,6837.66,4,2023,Wednesday,False,759.74,High Sale,0.8823529411764706
+2022-01-21,Store D,Bread,Groceries,1819.5,5.0,Debit Card,New York,22.0,Male,9601.6,9097.5,1,2022,Friday,False,1819.5,High Sale,0.0784313725490196
+2023-07-16,Store D,Laptop,Electronics,1326.73,2.0,Debit Card,Phoenix,21.0,Female,2574.02,2653.46,7,2023,Sunday,True,1326.73,High Sale,0.058823529411764705
+2022-03-19,Store C,Smartwatch,Electronics,372.68,5.0,Online Payment,Chicago,48.0,Female,1549.76,1863.4,3,2022,Saturday,True,372.68,High Sale,0.5882352941176471
+2023-11-20,Store A,Football,Sports,1116.82,6.0,Cash,Houston,66.0,Male,5589.5,6700.92,11,2023,Monday,False,1116.82,High Sale,0.9411764705882353
+2022-10-31,Store D,Coffee Maker,Home & Kitchen,1931.01,5.0,Credit Card,Phoenix,26.0,Female,11201.47,9655.05,10,2022,Monday,False,1931.0099999999998,High Sale,0.1568627450980392
+2022-10-06,Store D,Milk,Groceries,1634.36,6.0,Cash,New York,35.0,Male,11161.78,9806.16,10,2022,Thursday,False,1634.36,High Sale,0.3333333333333333
+2023-11-19,Store C,Yoga Mat,Sports,1654.17,3.0,Cash,Los Angeles,32.0,Female,5950.3,4962.51,11,2023,Sunday,True,1654.17,High Sale,0.27450980392156865
+2022-02-28,Store A,Jeans,Clothing,1302.4,3.0,Debit Card,New York,32.0,Female,4188.88,3907.2000000000003,2,2022,Monday,False,1302.4,High Sale,0.27450980392156865
+2022-03-14,Store D,Laptop,Electronics,650.13,6.0,Debit Card,Houston,66.0,Female,3674.53,3900.7799999999997,3,2022,Monday,False,650.13,High Sale,0.9411764705882353
+2023-08-14,Store A,Jacket,Clothing,1005.6578684210526,9.0,Online Payment,Phoenix,49.0,Female,3848.4,9050.920815789474,8,2023,Monday,False,1005.6578684210526,High Sale,0.6078431372549019
+2022-01-03,Store A,T-Shirt,Clothing,1579.25,4.0,Cash,New York,28.0,Female,6706.68,6317.0,1,2022,Monday,False,1579.25,High Sale,0.19607843137254902
+2023-01-02,Store C,Cheese,Groceries,1843.42,8.0,Online Payment,Phoenix,61.0,Male,16665.76,14747.36,1,2023,Monday,False,1843.42,High Sale,0.8431372549019608
+2022-01-02,Store C,Vacuum,Home & Kitchen,1333.56,5.0,Credit Card,Chicago,38.0,Male,6245.53,6667.799999999999,1,2022,Sunday,True,1333.56,High Sale,0.39215686274509803
+2022-12-20,Store D,Football,Sports,826.86,4.972807017543859,Credit Card,New York,64.0,Male,5110.81,4111.815210526315,12,2022,Tuesday,False,826.86,High Sale,0.9019607843137255
+2022-11-25,Store A,Milk,Groceries,766.97,2.0,Online Payment,Los Angeles,21.0,Male,1233.55,1533.94,11,2022,Friday,False,766.97,High Sale,0.058823529411764705
+2023-10-29,Store D,T-Shirt,Clothing,1290.75,4.0,Debit Card,Phoenix,58.0,Female,4776.47,5163.0,10,2023,Sunday,True,1290.75,High Sale,0.7843137254901961
+2022-01-28,Store A,Blender,Home & Kitchen,519.98,5.0,Credit Card,Chicago,29.0,Male,2089.31,2599.9,1,2022,Friday,False,519.98,High Sale,0.21568627450980393
+2023-09-08,Store D,Vacuum,Home & Kitchen,1744.89,4.0,Cash,Los Angeles,54.0,Female,8148.64,6979.56,9,2023,Friday,False,1744.89,High Sale,0.7058823529411765
+2022-09-24,Store D,Football,Sports,710.15,6.0,Online Payment,New York,45.0,Male,3631.4,4260.9,9,2022,Saturday,True,710.15,High Sale,0.5294117647058824
+2023-02-04,Store B,Football,Sports,1518.64,3.0,Online Payment,Houston,59.0,Female,4434.12,4555.92,2,2023,Saturday,True,1518.64,High Sale,0.803921568627451
+2022-08-03,Store D,T-Shirt,Clothing,1701.01,9.0,Online Payment,Los Angeles,44.0,Female,18008.86,15309.09,8,2022,Wednesday,False,1701.01,High Sale,0.5098039215686274
+2022-05-27,Store A,T-Shirt,Clothing,1189.64,9.0,Cash,Phoenix,52.0,Male,10125.83,10706.76,5,2022,Friday,False,1189.64,High Sale,0.6666666666666666
+2023-07-02,Store D,Laptop,Electronics,362.29,9.0,Cash,Phoenix,50.0,Female,3529.23,3260.61,7,2023,Sunday,True,362.29,High Sale,0.6274509803921569
+2022-12-24,Store D,Jacket,Clothing,105.2,2.0,Online Payment,Chicago,48.0,Male,228.08,210.4,12,2022,Saturday,True,105.2,Low Sale,0.5882352941176471
+2023-07-31,Store B,Cheese,Groceries,218.91,3.0,Debit Card,Houston,69.0,Male,559.62,656.73,7,2023,Monday,False,218.91,High Sale,1.0
+2022-06-06,Store C,Football,Sports,1082.02,4.0,Online Payment,Los Angeles,48.0,Female,4712.85,4328.08,6,2022,Monday,False,1082.02,High Sale,0.5882352941176471
+2022-02-09,Store D,Blender,Home & Kitchen,1016.57,1.0,Online Payment,Houston,44.752631578947366,Female,826.83,1016.57,2,2022,Wednesday,False,1016.57,High Sale,0.5245614035087719
+2023-08-01,Store C,Laptop,Electronics,49.06,7.0,Credit Card,New York,65.0,Male,308.03,343.42,8,2023,Tuesday,False,49.06,Low Sale,0.9215686274509803
+2023-10-26,Store A,Tennis Racket,Sports,19.15,6.0,Debit Card,New York,44.752631578947366,Male,131.36,114.89999999999999,10,2023,Thursday,False,19.15,Low Sale,0.5245614035087719
+2022-04-23,Store B,Basketball,Sports,925.03,4.972807017543859,Credit Card,Houston,28.0,Male,5757.0,4599.995675438596,4,2022,Saturday,True,925.03,High Sale,0.19607843137254902
+2022-06-19,Store C,Yoga Mat,Sports,752.73,3.0,Debit Card,Los Angeles,26.0,Male,2609.03,2258.19,6,2022,Sunday,True,752.73,High Sale,0.1568627450980392
+2023-10-03,Store D,Bread,Groceries,993.51,8.0,Online Payment,Los Angeles,20.0,Female,7740.88,7948.08,10,2023,Tuesday,False,993.51,High Sale,0.0392156862745098
+2022-05-01,Store D,Headphones,Electronics,524.17,6.0,Online Payment,Los Angeles,44.752631578947366,Female,2656.76,3145.0199999999995,5,2022,Sunday,True,524.17,High Sale,0.5245614035087719
+2022-06-06,Store B,Bread,Groceries,307.59,1.0,Credit Card,Los Angeles,50.0,Female,333.06,307.59,6,2022,Monday,False,307.59,Low Sale,0.6274509803921569
+2023-05-19,Store A,T-Shirt,Clothing,1611.83,6.0,Cash,Houston,28.0,Female,8248.98,9670.98,5,2023,Friday,False,1611.83,High Sale,0.19607843137254902
+2022-10-02,Store C,Football,Sports,406.92,6.0,Debit Card,New York,51.0,Female,2119.0,2441.52,10,2022,Sunday,True,406.92,High Sale,0.6470588235294118
+2023-06-11,Store D,Football,Sports,1608.93,4.0,Cash,Los Angeles,35.0,Male,7184.13,6435.72,6,2023,Sunday,True,1608.93,High Sale,0.3333333333333333
+2023-08-15,Store B,Jeans,Clothing,1618.61,1.0,Debit Card,Phoenix,44.0,Female,1490.72,1618.61,8,2023,Tuesday,False,1618.61,High Sale,0.5098039215686274
+2023-05-09,Store B,Yoga Mat,Sports,1851.72,3.0,Debit Card,Phoenix,58.0,Female,6239.21,5555.16,5,2023,Tuesday,False,1851.72,High Sale,0.7843137254901961
+2022-06-21,Store B,Sneakers,Clothing,91.61,7.0,Cash,Chicago,45.0,Male,676.66,641.27,6,2022,Tuesday,False,91.61,High Sale,0.5294117647058824
+2022-03-15,Store D,Eggs,Groceries,1881.29,5.0,Debit Card,Los Angeles,50.0,Male,10816.45,9406.45,3,2022,Tuesday,False,1881.2900000000002,High Sale,0.6274509803921569
+2023-07-13,Store C,Jeans,Clothing,395.7,8.0,Credit Card,Los Angeles,23.0,Male,3191.17,3165.6,7,2023,Thursday,False,395.7,High Sale,0.09803921568627451
+2023-01-29,Store B,Eggs,Groceries,1579.4,2.0,Online Payment,Los Angeles,51.0,Male,2636.87,3158.8,1,2023,Sunday,True,1579.4,High Sale,0.6470588235294118
+2023-11-20,Store D,Eggs,Groceries,225.4,8.0,Online Payment,Phoenix,54.0,Male,1649.74,1803.2,11,2023,Monday,False,225.4,High Sale,0.7058823529411765
+2022-09-08,Store A,Sneakers,Clothing,1334.71,7.0,Online Payment,New York,36.0,Male,9125.59,9342.970000000001,9,2022,Thursday,False,1334.7100000000003,High Sale,0.35294117647058826
+2022-11-13,Store A,Jacket,Clothing,1414.42,6.0,Cash,New York,48.0,Male,8808.25,8486.52,11,2022,Sunday,True,1414.42,High Sale,0.5882352941176471
+2023-07-05,Store C,Smartphone,Electronics,1926.37,8.0,Cash,Phoenix,57.0,Female,12816.22,15410.96,7,2023,Wednesday,False,1926.37,High Sale,0.7647058823529411
+2023-11-03,Store B,Basketball,Sports,1329.26,4.0,Credit Card,Houston,38.0,Male,4525.84,5317.04,11,2023,Friday,False,1329.26,High Sale,0.39215686274509803
+2023-03-15,Store C,Basketball,Sports,1898.8,5.0,Debit Card,New York,58.0,Female,9243.56,9494.0,3,2023,Wednesday,False,1898.8,High Sale,0.7843137254901961
+2022-12-22,Store A,Eggs,Groceries,1239.13,6.0,Cash,Houston,62.0,Male,6510.55,7434.780000000001,12,2022,Thursday,False,1239.13,High Sale,0.8627450980392157
+2023-04-30,Store A,Cheese,Groceries,1085.58,6.0,Online Payment,Houston,57.0,Female,6217.02,6513.48,4,2023,Sunday,True,1085.58,High Sale,0.7647058823529411
+2022-08-03,Store A,Football,Sports,120.88,8.0,Online Payment,Houston,20.0,Male,902.72,967.04,8,2022,Wednesday,False,120.88,High Sale,0.0392156862745098
+2022-07-14,Store C,Laptop,Electronics,1749.26,4.972807017543859,Credit Card,Chicago,38.0,Female,3641.17,8698.732403508771,7,2022,Thursday,False,1749.26,High Sale,0.39215686274509803
+2022-08-26,Store A,Tennis Racket,Sports,1655.97,4.972807017543859,Online Payment,Phoenix,34.0,Male,9150.54,8234.819236842104,8,2022,Friday,False,1655.97,High Sale,0.3137254901960784
+2022-07-18,Store B,Vacuum,Home & Kitchen,971.96,9.0,Online Payment,Phoenix,69.0,Female,8686.76,8747.64,7,2022,Monday,False,971.9599999999999,High Sale,1.0
+2022-10-03,Store B,Coffee Maker,Home & Kitchen,1005.6578684210526,4.0,Cash,Houston,52.0,Male,3183.72,4022.6314736842105,10,2022,Monday,False,1005.6578684210526,High Sale,0.6666666666666666
+2023-07-05,Store A,Smartphone,Electronics,989.63,3.0,Cash,New York,62.0,Male,2910.22,2968.89,7,2023,Wednesday,False,989.63,High Sale,0.8627450980392157
+2023-10-17,Store C,Tennis Racket,Sports,412.31,6.0,Online Payment,New York,46.0,Female,2429.5,2473.86,10,2023,Tuesday,False,412.31,High Sale,0.5490196078431373
+2022-02-01,Store C,Bread,Groceries,1470.03,3.0,Cash,Phoenix,44.752631578947366,Male,3704.75,4410.09,2,2022,Tuesday,False,1470.03,High Sale,0.5245614035087719
+2022-05-14,Store C,Football,Sports,286.85,7.0,Online Payment,Houston,38.0,Female,1851.07,2007.9500000000003,5,2022,Saturday,True,286.85,High Sale,0.39215686274509803
+2023-02-09,Store C,Blender,Home & Kitchen,1777.49,5.0,Cash,Phoenix,65.0,Female,9349.74,8887.45,2,2023,Thursday,False,1777.4900000000002,High Sale,0.9215686274509803
+2023-08-03,Store B,Vacuum,Home & Kitchen,704.07,1.0,Debit Card,Chicago,69.0,Female,642.57,704.07,8,2023,Thursday,False,704.07,High Sale,1.0
+2023-10-19,Store D,Cheese,Groceries,1248.92,6.0,Credit Card,New York,25.0,Male,7448.61,7493.52,10,2023,Thursday,False,1248.92,High Sale,0.13725490196078433
+2022-07-26,Store A,Sneakers,Clothing,1771.81,9.0,Online Payment,Chicago,18.0,Female,17421.75,15946.289999999999,7,2022,Tuesday,False,1771.81,High Sale,0.0
+2022-10-19,Store B,Jeans,Clothing,1696.62,4.0,Debit Card,New York,19.0,Female,7189.1,6786.48,10,2022,Wednesday,False,1696.62,High Sale,0.0196078431372549
+2023-10-09,Store A,Smartphone,Electronics,224.73,1.0,Credit Card,Houston,41.0,Male,181.19,224.73,10,2023,Monday,False,224.73,Low Sale,0.45098039215686275
+2022-07-30,Store C,Tennis Racket,Sports,22.19,8.0,Online Payment,Chicago,36.0,Male,186.9,177.52,7,2022,Saturday,True,22.19,Low Sale,0.35294117647058826
+2022-09-08,Store D,Cheese,Groceries,1648.09,5.0,Debit Card,New York,42.0,Female,8288.12,8240.449999999999,9,2022,Thursday,False,1648.0899999999997,High Sale,0.47058823529411764
+2023-01-13,Store A,Sneakers,Clothing,560.52,4.0,Cash,Los Angeles,32.0,Female,2532.44,2242.08,1,2023,Friday,False,560.52,High Sale,0.27450980392156865
+2022-02-24,Store A,Headphones,Electronics,1976.31,9.0,Online Payment,New York,27.0,Female,15504.13,17786.79,2,2022,Thursday,False,1976.3100000000002,High Sale,0.17647058823529413
+2022-12-08,Store C,T-Shirt,Clothing,1460.04,6.0,Credit Card,New York,58.0,Male,9572.23,8760.24,12,2022,Thursday,False,1460.04,High Sale,0.7843137254901961
+2023-05-05,Store B,T-Shirt,Clothing,1645.65,5.0,Online Payment,Phoenix,30.0,Male,7960.36,8228.25,5,2023,Friday,False,1645.65,High Sale,0.23529411764705882
+2023-06-01,Store A,Blender,Home & Kitchen,1466.73,5.0,Online Payment,New York,67.0,Male,6067.43,7333.65,6,2023,Thursday,False,1466.73,High Sale,0.9607843137254902
+2023-03-17,Store B,Yoga Mat,Sports,1246.72,3.0,Cash,Houston,57.0,Female,3211.99,3740.16,3,2023,Friday,False,1246.72,High Sale,0.7647058823529411
+2022-12-01,Store D,Jeans,Clothing,1289.6,8.0,Online Payment,Los Angeles,39.0,Male,10636.02,10316.8,12,2022,Thursday,False,1289.6,High Sale,0.4117647058823529
+2023-10-15,Store A,Football,Sports,5.88,4.0,Debit Card,Phoenix,44.0,Male,21.53,23.52,10,2023,Sunday,True,5.88,Low Sale,0.5098039215686274
+2023-02-28,Store A,Eggs,Groceries,1097.21,9.0,Online Payment,Chicago,65.0,Female,9118.35,9874.89,2,2023,Tuesday,False,1097.21,High Sale,0.9215686274509803
+2022-04-16,Store D,Headphones,Electronics,1257.92,5.0,Online Payment,Houston,32.0,Male,6486.38,6289.6,4,2022,Saturday,True,1257.92,High Sale,0.27450980392156865
+2022-07-07,Store A,Tennis Racket,Sports,1318.79,1.0,Debit Card,Houston,57.0,Male,1501.27,1318.79,7,2022,Thursday,False,1318.79,High Sale,0.7647058823529411
+2022-02-10,Store D,Laptop,Electronics,523.6,6.0,Online Payment,Houston,37.0,Male,2553.89,3141.6000000000004,2,2022,Thursday,False,523.6,High Sale,0.37254901960784315
+2022-07-12,Store A,Football,Sports,1177.32,5.0,Credit Card,Los Angeles,42.0,Female,5632.93,5886.599999999999,7,2022,Tuesday,False,1177.32,High Sale,0.47058823529411764
+2023-07-17,Store A,Football,Sports,741.72,9.0,Online Payment,New York,32.0,Male,6538.8,6675.4800000000005,7,2023,Monday,False,741.72,High Sale,0.27450980392156865
+2022-07-13,Store C,Headphones,Electronics,1116.3,6.0,Credit Card,Los Angeles,48.0,Male,6209.38,6697.799999999999,7,2022,Wednesday,False,1116.3,High Sale,0.5882352941176471
+2022-08-29,Store C,Headphones,Electronics,1005.6578684210526,8.0,Debit Card,New York,53.0,Female,5861.62,8045.262947368421,8,2022,Monday,False,1005.6578684210526,High Sale,0.6862745098039216
+2022-03-28,Store C,Vacuum,Home & Kitchen,1005.6578684210526,5.0,Debit Card,Los Angeles,54.0,Female,1796.31,5028.289342105263,3,2022,Monday,False,1005.6578684210526,High Sale,0.7058823529411765
+2023-04-08,Store A,Tennis Racket,Sports,775.64,1.0,Credit Card,Los Angeles,59.0,Female,852.37,775.64,4,2023,Saturday,True,775.64,High Sale,0.803921568627451
+2023-12-12,Store D,Smartwatch,Electronics,1982.38,8.0,Debit Card,New York,68.0,Male,18667.56,15859.04,12,2023,Tuesday,False,1982.38,High Sale,0.9803921568627451
+2022-03-27,Store C,Sneakers,Clothing,1005.6578684210526,8.0,Cash,Los Angeles,52.0,Female,3951.65,8045.262947368421,3,2022,Sunday,True,1005.6578684210526,High Sale,0.6666666666666666
+2022-02-12,Store C,Smartwatch,Electronics,5.06,3.0,Debit Card,Phoenix,44.752631578947366,Female,14.31,15.18,2,2022,Saturday,True,5.06,Low Sale,0.5245614035087719
+2022-06-03,Store B,Microwave,Home & Kitchen,1865.84,3.0,Credit Card,Los Angeles,22.0,Female,5726.05,5597.5199999999995,6,2022,Friday,False,1865.84,High Sale,0.0784313725490196
+2023-07-08,Store C,Coffee Maker,Home & Kitchen,998.14,6.0,Debit Card,Chicago,44.752631578947366,Female,5682.05,5988.84,7,2023,Saturday,True,998.14,High Sale,0.5245614035087719
+2022-01-27,Store A,Jeans,Clothing,1822.05,4.0,Credit Card,New York,19.0,Female,7970.1,7288.2,1,2022,Thursday,False,1822.05,High Sale,0.0196078431372549
+2022-05-10,Store D,Bread,Groceries,491.2,5.0,Online Payment,Houston,60.0,Female,2402.84,2456.0,5,2022,Tuesday,False,491.2,High Sale,0.8235294117647058
+2022-01-14,Store C,Microwave,Home & Kitchen,594.37,4.972807017543859,Online Payment,New York,47.0,Male,5708.81,2955.687307017544,1,2022,Friday,False,594.37,High Sale,0.5686274509803921
+2022-08-25,Store B,Cheese,Groceries,433.75,1.0,Debit Card,Los Angeles,68.0,Female,448.44,433.75,8,2022,Thursday,False,433.75,Low Sale,0.9803921568627451
+2022-06-02,Store B,Blender,Home & Kitchen,1657.09,7.0,Cash,Houston,59.0,Female,13700.62,11599.63,6,2022,Thursday,False,1657.09,High Sale,0.803921568627451
+2022-05-23,Store C,Coffee Maker,Home & Kitchen,863.54,5.0,Online Payment,Los Angeles,44.752631578947366,Female,4674.52,4317.7,5,2022,Monday,False,863.54,High Sale,0.5245614035087719
+2022-02-25,Store C,Football,Sports,188.88,6.0,Online Payment,New York,65.0,Male,1003.95,1133.28,2,2022,Friday,False,188.88,High Sale,0.9215686274509803
+2022-09-28,Store B,Coffee Maker,Home & Kitchen,94.7,7.0,Cash,Phoenix,26.0,Male,753.08,662.9,9,2022,Wednesday,False,94.7,High Sale,0.1568627450980392
+2023-01-09,Store C,Smartphone,Electronics,1622.05,1.0,Credit Card,Houston,42.0,Female,1542.08,1622.05,1,2023,Monday,False,1622.05,High Sale,0.47058823529411764
+2022-01-26,Store C,Coffee Maker,Home & Kitchen,599.66,9.0,Online Payment,New York,56.0,Female,4503.28,5396.94,1,2022,Wednesday,False,599.66,High Sale,0.7450980392156863
+2023-06-21,Store B,Sneakers,Clothing,190.6,4.0,Online Payment,Los Angeles,22.0,Female,829.29,762.4,6,2023,Wednesday,False,190.6,High Sale,0.0784313725490196
+2022-06-24,Store D,T-Shirt,Clothing,1005.6578684210526,5.0,Debit Card,Chicago,41.0,Female,1944.25,5028.289342105263,6,2022,Friday,False,1005.6578684210526,High Sale,0.45098039215686275
+2023-12-04,Store B,Football,Sports,727.78,2.0,Cash,Houston,27.0,Female,1201.85,1455.56,12,2023,Monday,False,727.78,High Sale,0.17647058823529413
+2022-03-07,Store A,Microwave,Home & Kitchen,1005.6578684210526,4.0,Debit Card,New York,42.0,Female,6911.38,4022.6314736842105,3,2022,Monday,False,1005.6578684210526,High Sale,0.47058823529411764
+2023-08-22,Store B,Sneakers,Clothing,1242.38,3.0,Debit Card,Houston,51.0,Female,3917.48,3727.1400000000003,8,2023,Tuesday,False,1242.38,High Sale,0.6470588235294118
+2022-01-12,Store D,Smartwatch,Electronics,307.79,1.0,Online Payment,New York,19.0,Female,362.44,307.79,1,2022,Wednesday,False,307.79,Low Sale,0.0196078431372549
+2022-01-29,Store D,Sneakers,Clothing,1535.54,5.0,Online Payment,Houston,61.0,Male,7615.61,7677.7,1,2022,Saturday,True,1535.54,High Sale,0.8431372549019608
+2022-11-25,Store D,Coffee Maker,Home & Kitchen,1521.65,8.0,Credit Card,Chicago,48.0,Female,12689.84,12173.2,11,2022,Friday,False,1521.65,High Sale,0.5882352941176471
+2023-01-02,Store A,Laptop,Electronics,278.42,3.0,Online Payment,Phoenix,41.0,Male,766.41,835.26,1,2023,Monday,False,278.42,High Sale,0.45098039215686275
+2022-12-04,Store D,T-Shirt,Clothing,973.8,3.0,Debit Card,New York,50.0,Male,3098.98,2921.3999999999996,12,2022,Sunday,True,973.7999999999998,High Sale,0.6274509803921569
+2022-09-19,Store D,Milk,Groceries,1818.19,7.0,Debit Card,Chicago,33.0,Female,11891.48,12727.33,9,2022,Monday,False,1818.19,High Sale,0.29411764705882354
+2022-09-28,Store D,Tennis Racket,Sports,1590.65,4.0,Online Payment,Houston,37.0,Female,7227.78,6362.6,9,2022,Wednesday,False,1590.65,High Sale,0.37254901960784315
+2023-10-03,Store C,Headphones,Electronics,1561.53,4.0,Credit Card,Houston,61.0,Female,6909.49,6246.12,10,2023,Tuesday,False,1561.53,High Sale,0.8431372549019608
+2022-02-20,Store C,Jeans,Clothing,125.23,5.0,Credit Card,New York,31.0,Male,620.94,626.15,2,2022,Sunday,True,125.22999999999999,High Sale,0.2549019607843137
+2022-12-20,Store A,Laptop,Electronics,896.88,6.0,Debit Card,Los Angeles,52.0,Female,4793.06,5381.28,12,2022,Tuesday,False,896.88,High Sale,0.6666666666666666
+2022-04-22,Store C,Bread,Groceries,436.1,4.972807017543859,Online Payment,New York,56.0,Male,998.49,2168.6411403508773,4,2022,Friday,False,436.1000000000001,High Sale,0.7450980392156863
+2022-05-17,Store C,Football,Sports,903.26,1.0,Credit Card,Los Angeles,63.0,Female,802.27,903.26,5,2022,Tuesday,False,903.26,High Sale,0.8823529411764706
+2023-06-21,Store B,Cheese,Groceries,1005.6578684210526,1.0,Online Payment,Houston,42.0,Male,1262.8,1005.6578684210526,6,2023,Wednesday,False,1005.6578684210526,High Sale,0.47058823529411764
+2022-12-06,Store D,Yoga Mat,Sports,739.85,8.0,Credit Card,Los Angeles,23.0,Male,4808.79,5918.8,12,2022,Tuesday,False,739.85,High Sale,0.09803921568627451
+2022-02-14,Store C,Eggs,Groceries,799.02,4.0,Debit Card,Chicago,46.0,Male,3706.76,3196.08,2,2022,Monday,False,799.02,High Sale,0.5490196078431373
+2022-07-23,Store A,Eggs,Groceries,39.24,5.0,Online Payment,Los Angeles,47.0,Male,194.12,196.20000000000002,7,2022,Saturday,True,39.24,Low Sale,0.5686274509803921
+2023-01-14,Store B,Football,Sports,152.72,7.0,Cash,Phoenix,26.0,Female,1133.64,1069.04,1,2023,Saturday,True,152.72,High Sale,0.1568627450980392
+2022-11-10,Store D,Coffee Maker,Home & Kitchen,1005.6578684210526,7.0,Debit Card,New York,55.0,Female,7444.5,7039.605078947368,11,2022,Thursday,False,1005.6578684210526,High Sale,0.7254901960784313
+2022-01-31,Store A,T-Shirt,Clothing,1777.87,7.0,Cash,Houston,53.0,Male,14271.7,12445.09,1,2022,Monday,False,1777.8700000000001,High Sale,0.6862745098039216
+2022-07-07,Store C,Coffee Maker,Home & Kitchen,800.68,4.0,Debit Card,New York,47.0,Male,3403.79,3202.72,7,2022,Thursday,False,800.68,High Sale,0.5686274509803921
+2023-05-13,Store D,T-Shirt,Clothing,1599.83,3.0,Cash,Houston,36.0,Male,4362.06,4799.49,5,2023,Saturday,True,1599.83,High Sale,0.35294117647058826
+2023-06-04,Store D,T-Shirt,Clothing,1861.14,4.0,Cash,Houston,29.0,Female,7295.84,7444.56,6,2023,Sunday,True,1861.14,High Sale,0.21568627450980393
+2022-08-12,Store B,Microwave,Home & Kitchen,1034.58,3.0,Online Payment,Chicago,51.0,Male,3506.83,3103.74,8,2022,Friday,False,1034.58,High Sale,0.6470588235294118
+2023-12-19,Store D,Bread,Groceries,1458.91,1.0,Online Payment,Chicago,24.0,Male,1555.23,1458.91,12,2023,Tuesday,False,1458.91,High Sale,0.11764705882352941
+2022-09-14,Store C,Coffee Maker,Home & Kitchen,28.78,3.0,Online Payment,New York,33.0,Male,99.11,86.34,9,2022,Wednesday,False,28.78,Low Sale,0.29411764705882354
+2023-09-26,Store C,Microwave,Home & Kitchen,1152.25,7.0,Credit Card,Houston,35.0,Male,8080.13,8065.75,9,2023,Tuesday,False,1152.25,High Sale,0.3333333333333333
+2023-03-01,Store D,Jeans,Clothing,1377.83,1.0,Online Payment,Los Angeles,57.0,Male,1565.7,1377.83,3,2023,Wednesday,False,1377.83,High Sale,0.7647058823529411
+2022-05-09,Store D,Jacket,Clothing,882.92,2.0,Cash,Chicago,42.0,Female,1543.08,1765.84,5,2022,Monday,False,882.92,High Sale,0.47058823529411764
+2022-06-01,Store C,Football,Sports,710.08,5.0,Debit Card,Phoenix,53.0,Female,3269.29,3550.4,6,2022,Wednesday,False,710.08,High Sale,0.6862745098039216
+2023-09-01,Store D,Coffee Maker,Home & Kitchen,1139.02,1.0,Credit Card,Phoenix,48.0,Female,1360.76,1139.02,9,2023,Friday,False,1139.02,High Sale,0.5882352941176471
+2022-03-04,Store C,Smartwatch,Electronics,1005.6578684210526,9.0,Credit Card,Houston,41.0,Female,1476.16,9050.920815789474,3,2022,Friday,False,1005.6578684210526,High Sale,0.45098039215686275
+2022-12-24,Store A,Cheese,Groceries,777.61,5.0,Cash,Chicago,55.0,Male,3797.9,3888.05,12,2022,Saturday,True,777.61,High Sale,0.7254901960784313
+2022-06-10,Store B,Milk,Groceries,1016.93,4.0,Debit Card,Phoenix,60.0,Female,4859.51,4067.72,6,2022,Friday,False,1016.93,High Sale,0.8235294117647058
+2022-07-19,Store B,Smartphone,Electronics,1847.71,3.0,Online Payment,Chicago,55.0,Female,4888.6,5543.13,7,2022,Tuesday,False,1847.71,High Sale,0.7254901960784313
+2022-08-27,Store A,Yoga Mat,Sports,799.58,9.0,Credit Card,Chicago,18.0,Male,6725.21,7196.22,8,2022,Saturday,True,799.58,High Sale,0.0
+2023-11-01,Store C,Bread,Groceries,385.42,8.0,Debit Card,Chicago,68.0,Female,3191.22,3083.36,11,2023,Wednesday,False,385.42,High Sale,0.9803921568627451
+2023-07-18,Store C,Jacket,Clothing,59.36,1.0,Credit Card,New York,64.0,Female,58.36,59.36,7,2023,Tuesday,False,59.36,Low Sale,0.9019607843137255
+2022-09-25,Store A,Sneakers,Clothing,336.24,3.0,Cash,Los Angeles,60.0,Female,953.48,1008.72,9,2022,Sunday,True,336.24,High Sale,0.8235294117647058
+2023-04-26,Store C,Microwave,Home & Kitchen,1547.9,9.0,Credit Card,Houston,29.0,Female,14534.7,13931.1,4,2023,Wednesday,False,1547.9,High Sale,0.21568627450980393
+2022-09-26,Store C,Football,Sports,63.19,7.0,Cash,Houston,47.0,Female,363.23,442.33,9,2022,Monday,False,63.19,Low Sale,0.5686274509803921
+2023-05-24,Store D,Jeans,Clothing,1724.07,1.0,Cash,Chicago,26.0,Male,1400.54,1724.07,5,2023,Wednesday,False,1724.07,High Sale,0.1568627450980392
+2023-10-01,Store B,Yoga Mat,Sports,1005.6578684210526,7.0,Online Payment,New York,51.0,Male,4174.42,7039.605078947368,10,2023,Sunday,True,1005.6578684210526,High Sale,0.6470588235294118
+2022-01-19,Store D,Laptop,Electronics,1467.65,7.0,Debit Card,Phoenix,24.0,Male,11782.44,10273.550000000001,1,2022,Wednesday,False,1467.65,High Sale,0.11764705882352941
+2022-02-28,Store D,Smartphone,Electronics,1372.88,7.0,Cash,Houston,19.0,Male,8194.8,9610.16,2,2022,Monday,False,1372.8799999999999,High Sale,0.0196078431372549
+2023-03-16,Store B,Cheese,Groceries,1768.98,8.0,Credit Card,New York,42.0,Female,13967.31,14151.84,3,2023,Thursday,False,1768.98,High Sale,0.47058823529411764
+2022-12-04,Store B,Milk,Groceries,1676.23,9.0,Online Payment,Houston,47.0,Female,12753.6,15086.07,12,2022,Sunday,True,1676.23,High Sale,0.5686274509803921
+2022-05-24,Store A,Blender,Home & Kitchen,1291.5,7.0,Credit Card,Houston,18.0,Male,10611.5,9040.5,5,2022,Tuesday,False,1291.5,High Sale,0.0
+2022-04-10,Store A,Tennis Racket,Sports,1357.24,2.0,Online Payment,Chicago,53.0,Male,2600.18,2714.48,4,2022,Sunday,True,1357.24,High Sale,0.6862745098039216
+2023-11-07,Store A,Eggs,Groceries,1109.94,4.0,Cash,Los Angeles,66.0,Female,3685.77,4439.76,11,2023,Tuesday,False,1109.94,High Sale,0.9411764705882353
+2022-09-13,Store B,Milk,Groceries,26.38,1.0,Online Payment,Los Angeles,44.752631578947366,Female,23.44,26.38,9,2022,Tuesday,False,26.38,Low Sale,0.5245614035087719
+2022-04-06,Store B,Coffee Maker,Home & Kitchen,200.98,6.0,Debit Card,Houston,56.0,Female,1408.95,1205.8799999999999,4,2022,Wednesday,False,200.98,High Sale,0.7450980392156863
+2022-12-07,Store C,Cheese,Groceries,1560.14,2.0,Online Payment,New York,28.0,Female,2812.73,3120.28,12,2022,Wednesday,False,1560.14,High Sale,0.19607843137254902
+2022-08-02,Store C,Cheese,Groceries,1499.58,9.0,Credit Card,Los Angeles,49.0,Female,12103.65,13496.22,8,2022,Tuesday,False,1499.58,High Sale,0.6078431372549019
+2023-10-10,Store C,Vacuum,Home & Kitchen,16.02,3.0,Online Payment,Los Angeles,50.0,Female,52.04,48.06,10,2023,Tuesday,False,16.02,Low Sale,0.6274509803921569
+2022-05-23,Store B,Coffee Maker,Home & Kitchen,1984.36,5.0,Credit Card,Phoenix,66.0,Female,9489.38,9921.8,5,2022,Monday,False,1984.36,High Sale,0.9411764705882353
+2023-07-04,Store A,Jeans,Clothing,769.65,4.0,Debit Card,Houston,63.0,Male,3611.46,3078.6,7,2023,Tuesday,False,769.65,High Sale,0.8823529411764706
+2023-01-06,Store A,Eggs,Groceries,1944.15,9.0,Cash,Chicago,21.0,Female,15278.79,17497.350000000002,1,2023,Friday,False,1944.1500000000003,High Sale,0.058823529411764705
+2022-02-23,Store B,Laptop,Electronics,681.85,5.0,Debit Card,Chicago,64.0,Female,2970.88,3409.25,2,2022,Wednesday,False,681.85,High Sale,0.9019607843137255
+2022-08-14,Store D,Cheese,Groceries,374.63,8.0,Cash,Phoenix,27.0,Female,3026.89,2997.04,8,2022,Sunday,True,374.63,High Sale,0.17647058823529413
+2023-06-25,Store C,Basketball,Sports,461.45,7.0,Cash,Phoenix,19.0,Female,2958.5,3230.15,6,2023,Sunday,True,461.45,High Sale,0.0196078431372549
+2022-07-26,Store D,Eggs,Groceries,1557.16,7.0,Credit Card,Phoenix,54.0,Male,13007.36,10900.12,7,2022,Tuesday,False,1557.16,High Sale,0.7058823529411765
+2022-01-13,Store B,Milk,Groceries,430.01,9.0,Cash,New York,47.0,Female,3225.78,3870.09,1,2022,Thursday,False,430.01,High Sale,0.5686274509803921
+2023-08-28,Store C,Football,Sports,140.88,2.0,Credit Card,Los Angeles,42.0,Female,318.49,281.76,8,2023,Monday,False,140.88,Low Sale,0.47058823529411764
+2022-06-02,Store D,Milk,Groceries,264.23,5.0,Debit Card,Houston,42.0,Female,1111.1,1321.15,6,2022,Thursday,False,264.23,High Sale,0.47058823529411764
+2022-01-12,Store B,Sneakers,Clothing,399.39,2.0,Cash,New York,49.0,Female,870.05,798.78,1,2022,Wednesday,False,399.39,High Sale,0.6078431372549019
+2023-03-15,Store A,Coffee Maker,Home & Kitchen,1398.57,9.0,Credit Card,New York,62.0,Male,12656.87,12587.13,3,2023,Wednesday,False,1398.57,High Sale,0.8627450980392157
+2022-07-11,Store A,Coffee Maker,Home & Kitchen,360.94,2.0,Cash,Phoenix,47.0,Male,672.17,721.88,7,2022,Monday,False,360.94,High Sale,0.5686274509803921
+2022-01-12,Store A,Laptop,Electronics,1086.09,8.0,Online Payment,Houston,34.0,Male,9586.76,8688.72,1,2022,Wednesday,False,1086.09,High Sale,0.3137254901960784
+2022-01-25,Store B,Smartwatch,Electronics,242.82,2.0,Cash,Los Angeles,40.0,Female,466.66,485.64,1,2022,Tuesday,False,242.82,Low Sale,0.43137254901960786
+2023-04-12,Store C,Blender,Home & Kitchen,1232.18,9.0,Debit Card,Phoenix,40.0,Female,10949.14,11089.62,4,2023,Wednesday,False,1232.18,High Sale,0.43137254901960786
+2023-03-14,Store C,Yoga Mat,Sports,1160.45,5.0,Credit Card,New York,66.0,Male,5308.85,5802.25,3,2023,Tuesday,False,1160.45,High Sale,0.9411764705882353
+2022-12-08,Store D,Bread,Groceries,1895.85,9.0,Debit Card,Houston,45.0,Female,19385.55,17062.649999999998,12,2022,Thursday,False,1895.8499999999997,High Sale,0.5294117647058824
+2023-06-13,Store C,Microwave,Home & Kitchen,1898.48,4.0,Credit Card,New York,53.0,Female,8698.22,7593.92,6,2023,Tuesday,False,1898.48,High Sale,0.6862745098039216
+2022-12-18,Store A,Jeans,Clothing,718.83,2.0,Cash,Los Angeles,44.752631578947366,Female,1481.13,1437.66,12,2022,Sunday,True,718.83,High Sale,0.5245614035087719
+2023-09-12,Store A,Jacket,Clothing,761.19,7.0,Credit Card,Chicago,32.0,Female,5329.35,5328.33,9,2023,Tuesday,False,761.1899999999999,High Sale,0.27450980392156865
+2023-08-17,Store C,Football,Sports,46.62,3.0,Credit Card,Chicago,58.0,Male,124.67,139.85999999999999,8,2023,Thursday,False,46.62,Low Sale,0.7843137254901961
+2023-11-13,Store D,Vacuum,Home & Kitchen,1617.2,9.0,Cash,New York,61.0,Female,12258.02,14554.800000000001,11,2023,Monday,False,1617.2,High Sale,0.8431372549019608
+2023-11-19,Store D,Eggs,Groceries,439.7,6.0,Debit Card,Los Angeles,62.0,Female,2589.66,2638.2,11,2023,Sunday,True,439.7,High Sale,0.8627450980392157
+2022-03-16,Store C,Smartwatch,Electronics,69.78,5.0,Online Payment,Chicago,65.0,Female,383.18,348.9,3,2022,Wednesday,False,69.78,Low Sale,0.9215686274509803
+2022-10-14,Store B,Coffee Maker,Home & Kitchen,1319.48,5.0,Debit Card,Chicago,45.0,Female,7038.03,6597.4,10,2022,Friday,False,1319.48,High Sale,0.5294117647058824
+2023-01-15,Store B,Laptop,Electronics,1477.65,4.0,Debit Card,Chicago,29.0,Male,6449.92,5910.6,1,2023,Sunday,True,1477.65,High Sale,0.21568627450980393
+2023-03-02,Store B,Laptop,Electronics,1656.6,8.0,Cash,New York,38.0,Male,11981.37,13252.8,3,2023,Thursday,False,1656.6,High Sale,0.39215686274509803
+2023-03-11,Store B,Basketball,Sports,1173.25,4.972807017543859,Cash,Chicago,44.0,Male,7338.06,5834.345833333333,3,2023,Saturday,True,1173.25,High Sale,0.5098039215686274
+2023-05-14,Store C,Yoga Mat,Sports,374.47,5.0,Cash,Chicago,25.0,Male,1909.51,1872.3500000000001,5,2023,Sunday,True,374.47,High Sale,0.13725490196078433
+2023-01-02,Store D,Tennis Racket,Sports,598.09,7.0,Online Payment,New York,69.0,Male,3535.42,4186.63,1,2023,Monday,False,598.09,High Sale,1.0
+2022-11-22,Store D,Laptop,Electronics,1936.15,4.0,Online Payment,Los Angeles,66.0,Female,7513.61,7744.6,11,2022,Tuesday,False,1936.15,High Sale,0.9411764705882353
+2022-03-20,Store B,Coffee Maker,Home & Kitchen,1327.74,2.0,Credit Card,New York,62.0,Female,2991.22,2655.48,3,2022,Sunday,True,1327.74,High Sale,0.8627450980392157
+2023-09-18,Store A,Jacket,Clothing,693.8,8.0,Credit Card,Houston,68.0,Female,6398.45,5550.4,9,2023,Monday,False,693.8,High Sale,0.9803921568627451
+2022-05-06,Store C,Yoga Mat,Sports,987.79,2.0,Debit Card,Phoenix,45.0,Male,1950.81,1975.58,5,2022,Friday,False,987.79,High Sale,0.5294117647058824
+2023-03-31,Store D,Eggs,Groceries,1005.6578684210526,6.0,Cash,New York,44.0,Female,10446.12,6033.947210526316,3,2023,Friday,False,1005.6578684210526,High Sale,0.5098039215686274
+2023-01-14,Store C,Jeans,Clothing,1677.91,3.0,Online Payment,Chicago,68.0,Female,4635.73,5033.7300000000005,1,2023,Saturday,True,1677.91,High Sale,0.9803921568627451
+2022-08-19,Store B,Smartphone,Electronics,1005.6578684210526,9.0,Cash,New York,21.0,Female,1903.86,9050.920815789474,8,2022,Friday,False,1005.6578684210526,High Sale,0.058823529411764705
+2023-08-02,Store B,Milk,Groceries,142.51,1.0,Cash,Phoenix,44.752631578947366,Female,149.36,142.51,8,2023,Wednesday,False,142.51,Low Sale,0.5245614035087719
+2022-08-03,Store D,Blender,Home & Kitchen,1666.9,7.0,Online Payment,Los Angeles,43.0,Male,13606.59,11668.300000000001,8,2022,Wednesday,False,1666.9,High Sale,0.49019607843137253
+2022-05-24,Store B,Laptop,Electronics,1405.65,1.0,Debit Card,New York,55.0,Male,1394.51,1405.65,5,2022,Tuesday,False,1405.65,High Sale,0.7254901960784313
+2023-02-05,Store D,Coffee Maker,Home & Kitchen,1389.56,2.0,Online Payment,Los Angeles,23.0,Female,2543.66,2779.12,2,2023,Sunday,True,1389.56,High Sale,0.09803921568627451
+2023-11-13,Store C,Eggs,Groceries,1502.34,9.0,Credit Card,Houston,50.0,Male,11603.87,13521.06,11,2023,Monday,False,1502.34,High Sale,0.6274509803921569
